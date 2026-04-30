@@ -1,0 +1,2647 @@
+{
+  "props": {
+    "initialProps": {
+      "pageProps": {
+        "isMobile": false,
+        "contentType": null,
+        "adsTargeting": null
+      }
+    },
+    "initialState": {
+      "timer": {
+        "lastUpdate": 0,
+        "light": false
+      },
+      "seo": {
+        "Id": null,
+        "Type": null,
+        "Title": null,
+        "Canonical": "http://yemek.comundefined",
+        "Metas": [],
+        "stickyBanner": "0",
+        "redirect": null,
+        "loaded": true,
+        "loading": false,
+        "is404": true,
+        "twitter": [],
+        "HasAMP": false,
+        "is410": false,
+        "pageType": "",
+        "FacetType": "",
+        "FacetTypeName": "",
+        "RecipeCategory": "",
+        "RecipeCategoryUrl": "",
+        "Description": null
+      },
+      "home": {
+        "loading": true,
+        "loaded": false
+      },
+      "recent": {
+        "loaded": false,
+        "loading": true,
+        "page": 0,
+        "data": [],
+        "nextUrl": "/post/recent?start=0&limit=12&format=json"
+      },
+      "contact": {
+        "loading": false,
+        "postStatus": false,
+        "messages": "",
+        "error": false
+      },
+      "content": {
+        "ContentTitle": "",
+        "FeaturedImage": "",
+        "FeaturedImageAlt": "",
+        "FeaturedImageTitle": "",
+        "MaxImage": "",
+        "SchemaImages": null,
+        "ContentText": "",
+        "ContentDate": "",
+        "Author": "",
+        "CategoryId": 0,
+        "CategoryName": "",
+        "PostId": 0,
+        "RatePoint": 0,
+        "Breadcrumbs": [],
+        "FromUsers": false,
+        "isFullImage": true,
+        "Permalink": "",
+        "loaded": false,
+        "loading": true,
+        "PerServingCalories": 0,
+        "ViewCount": 1,
+        "ContentYoutubeId": "",
+        "ContentYoutubeTitle": "",
+        "NutritionalValue": "",
+        "CaloriesContent": "",
+        "ContentYoutubeShortsTitle": "",
+        "ContentYoutubeShortsId": "",
+        "ContentInstagramReelsTitle": "",
+        "ContentInstagramReelsUrl": "",
+        "PostType": null,
+        "PostLists": null,
+        "SEOs": null,
+        "Caution": null,
+        "TotalCommentCount": 0,
+        "RamadanPostList": null,
+        "SpecialDayType": null,
+        "AdsTargeting": null,
+        "ShortTitle": "",
+        "Details": [],
+        "ServingUnit": "",
+        "Servings": "",
+        "PrepTime": null,
+        "PrepTimeUnit": null,
+        "CookTime": null,
+        "CookTimeUnit": null,
+        "IngredientGroups": [],
+        "Trick": null,
+        "InstructionGroups": [],
+        "CookingProposal": null,
+        "ServiceProposal": null,
+        "YemekVideoName": null,
+        "YemekVideoPoster": null,
+        "YemekVideoSource": null,
+        "YemekVideoDuration": 0,
+        "YemekVideoDescription": "",
+        "YemekVideoUploadDate": null,
+        "YemekVideoPosterMedium": null,
+        "YemekVideoPosterLarge": null,
+        "FeaturedImageMedium": null,
+        "IsVideoSponsored": false,
+        "SponsoredCategory": null,
+        "DisableAdsExceptMastheadAndCoupling": false,
+        "HasVideo": false,
+        "IsSponsored": false
+      },
+      "dahaDaha": {
+        "recipes": [],
+        "loaded": false,
+        "loading": false,
+        "error": null
+      },
+      "dictionary": {
+        "loaded": false,
+        "loading": false,
+        "data": []
+      },
+      "dictionaryCategory": {
+        "categoryData": {},
+        "loading": false,
+        "loaded": false,
+        "postLoaded": false,
+        "postLoading": false,
+        "postsData": [],
+        "nextUrl": "",
+        "Total": 0
+      },
+      "editorBlog": {
+        "createBlogLoaded": false,
+        "createBlogLoading": false,
+        "updateBlogLoaded": false,
+        "updateBlogLoading": false,
+        "blogLoaded": false,
+        "blogLoading": false,
+        "deleteDraftLoaded": false,
+        "deleteDraftLoading": false,
+        "blogData": {},
+        "error": ""
+      },
+      "editorPublish": {
+        "editorPublishLoaded": false,
+        "editorPublishLoading": false,
+        "editorPublishData": false,
+        "error": ""
+      },
+      "forgotPassword": {
+        "status": false,
+        "error": false,
+        "errorMessage": "",
+        "successMessage": "",
+        "isSuccess": false
+      },
+      "changePassword": {
+        "status": false,
+        "error": false,
+        "errorMessage": "",
+        "successMessage": "",
+        "isSuccess": false
+      },
+      "mostViewed": {
+        "loaded": false,
+        "loading": true,
+        "mostViewed": []
+      },
+      "navigation": {
+        "loaded": false,
+        "loading": true,
+        "data": [],
+        "navigationLinksData": [],
+        "active": 0,
+        "status": false
+      },
+      "relatedMore": {
+        "loaded": false,
+        "loading": true,
+        "data": []
+      },
+      "comment": {
+        "loaded": false,
+        "loading": true,
+        "data": [],
+        "nextUrl": "",
+        "totalCount": 0,
+        "commentId": 0,
+        "commentPosted": false,
+        "commentImageAdded": false,
+        "commentImageId": null,
+        "commentImageUploading": false
+      },
+      "category": {
+        "loaded": false,
+        "loading": true,
+        "postsLoaded": false,
+        "postsLoading": false,
+        "data": {},
+        "postsData": [],
+        "nextUrl": "",
+        "prevUrl": "",
+        "breadcrumb": [],
+        "total": 0,
+        "childs": [],
+        "adsTargeting": null,
+        "categoryId": null,
+        "disableAdsExceptMastheadAndCoupling": false
+      },
+      "contentInfinite": {
+        "loaded": false,
+        "loading": true,
+        "data": [],
+        "nextUrl": ""
+      },
+      "grow": {
+        "loaded": false,
+        "loading": true,
+        "featuredImage": "",
+        "description": "",
+        "howToGrowData": [],
+        "plantCareData": [],
+        "benefitsData": [],
+        "breadcrumbs": [
+          {
+            "ColorHexValue": null,
+            "Label": "Yemek",
+            "Url": "/"
+          },
+          {
+            "ColorHexValue": null,
+            "Label": "Yeti\u015ftir",
+            "Url": "/yetistir"
+          }
+        ]
+      },
+      "search": {
+        "loaded": false,
+        "loading": true,
+        "posts": null,
+        "recipes": null,
+        "recipeCount": 0,
+        "total": 0,
+        "nextUrl": "",
+        "term": "",
+        "referrerUrl": ""
+      },
+      "settings": {
+        "error": false,
+        "errorMessage": "",
+        "successMessage": "",
+        "cityError": false,
+        "cityErrorMessage": "",
+        "cityData": [],
+        "loaded": false,
+        "loading": false,
+        "cityLoaded": false,
+        "cityLoading": false,
+        "settingsDataDisplayName": "",
+        "settingsDataDescription": "",
+        "settingsDataBirthday": "01-01-1970",
+        "settingsDataJob": "",
+        "settingsDataBlog": "",
+        "settingsDataFacebook": "",
+        "settingsDataTwitter": "",
+        "settingsDataInstagram": "",
+        "settingsDataGoogle": "",
+        "settingsDataYoutube": "",
+        "settingsDataBulletin": false,
+        "settingsDataGender": "",
+        "settingsDataCity": "",
+        "settingsDataUserName": "",
+        "settingsDataEmail": "",
+        "HasThirdPartyConsent": false,
+        "PhoneNumber": "",
+        "updateConsentLoading": false,
+        "updatePhoneLoading": false
+      },
+      "liveWell": {
+        "loading": true,
+        "loaded": false,
+        "diets": [],
+        "nutritions": [],
+        "exercises": [],
+        "featuredImage": "",
+        "description": "",
+        "breadcrumbs": [
+          {
+            "ColorHexValue": null,
+            "Label": "Yemek",
+            "Url": "/"
+          },
+          {
+            "ColorHexValue": null,
+            "Label": "\u0130yi Ya\u015fa",
+            "Url": "/iyi-yasa"
+          }
+        ]
+      },
+      "goesWell": {
+        "loaded": false,
+        "loading": true,
+        "goesWell": {}
+      },
+      "author": {
+        "loaded": false,
+        "loading": true,
+        "followLoaded": false,
+        "followLoading": false,
+        "CoverImageUrl": "",
+        "DisplayName": "",
+        "Description": "",
+        "AvatarImageUrl": "",
+        "FollowerCount": 0,
+        "PostCount": 0,
+        "RecipeCount": 0,
+        "YoutubeUrl": "",
+        "InstagramUrl": "",
+        "TwitterUrl": "",
+        "FacebookUrl": "",
+        "PinterestUrl": "",
+        "TiktokUrl": "",
+        "BlogUrl": "",
+        "Follow": [],
+        "AuthorType": 0,
+        "Id": 0,
+        "Permalink": "",
+        "AuthorRole": null
+      },
+      "authorFavorites": {
+        "loaded": false,
+        "loading": true,
+        "data": [],
+        "nextUrl": ""
+      },
+      "authorPosts": {
+        "loaded": false,
+        "loading": true,
+        "data": [],
+        "nextUrl": ""
+      },
+      "authorRecipes": {
+        "loaded": false,
+        "loading": true,
+        "data": [],
+        "nextUrl": ""
+      },
+      "authorRecipeBook": {
+        "loaded": false,
+        "loading": true,
+        "data": [],
+        "nextUrl": ""
+      },
+      "authorAvatar": {
+        "loaded": false,
+        "loading": true,
+        "image": null,
+        "error": null
+      },
+      "login": {
+        "status": false,
+        "isLoggedIn": false,
+        "avatar": "",
+        "error": false,
+        "errorMessage": "",
+        "contractPermission": true,
+        "username": "",
+        "email": "",
+        "password": "",
+        "token": "",
+        "accesskey": "",
+        "socialname": "",
+        "uniquekey": "",
+        "socialtype": "",
+        "logintype": 0,
+        "refreshToken": "",
+        "isLoginModalVisible": false,
+        "id": 0,
+        "displayName": "",
+        "isAgreementModalVisible": false,
+        "followedAuthors": []
+      },
+      "rating": {
+        "ratingStatus": false,
+        "apiRatePoint": {},
+        "error": ""
+      },
+      "register": {
+        "status": false,
+        "error": false,
+        "errorMessage": "",
+        "isRegister": false,
+        "RecommendedAuthors": [],
+        "username": "",
+        "email": "",
+        "password": "",
+        "contractPermission": false,
+        "emailPermission": false,
+        "isRegisterModalVisible": false,
+        "isWelcomeModalVisible": false,
+        "permissionStatus": false
+      },
+      "recipeSearch": {
+        "loaded": false,
+        "loading": true,
+        "recipeData": [],
+        "recipeCount": 0,
+        "nextUrl": "",
+        "prevUrl": "",
+        "categories": {},
+        "categoryLength": 0,
+        "types": {},
+        "typesLength": 0,
+        "error": false,
+        "contentTypes": {},
+        "contentTypesLength": 0,
+        "sortType": [
+          {
+            "Title": "Alfabetik",
+            "Value": "title_sortable",
+            "DefaultSort": 1,
+            "Label": "alfabetik"
+          },
+          {
+            "Title": "Puana g\u00f6re",
+            "Value": "recipe_rating_order_point",
+            "DefaultSort": 2,
+            "Label": "puana-gore"
+          },
+          {
+            "Title": "Pop\u00fclerli\u011fe g\u00f6re",
+            "Value": "view_count",
+            "DefaultSort": 2,
+            "Label": "populerlige-gore"
+          },
+          {
+            "Title": "Tarihe g\u00f6re",
+            "Value": "date",
+            "DefaultSort": 2,
+            "Label": "tarihe-gore"
+          },
+          {
+            "Title": "Yap\u0131l\u0131\u015f s\u00fcresine g\u00f6re",
+            "Value": "recipe_prep_time",
+            "DefaultSort": 1,
+            "Label": "yapilis-suresine-gore"
+          },
+          {
+            "Title": "\u0130lgili Sonu\u00e7lar",
+            "Value": "",
+            "DefaultSort": ""
+          }
+        ],
+        "breadcrumbs": [],
+        "banner": {},
+        "seoPostData": [],
+        "recipeCuisines": {},
+        "recipeCity": {},
+        "recipeDiet": {},
+        "isCategoryPage": false,
+        "recipeCategoryName": null,
+        "recipeCategoryUrl": null,
+        "recipeMealTypeDisplay": {},
+        "recipeCookTypeDisplay": {},
+        "recipeSpecialCaseDisplay": {},
+        "recipeSeason": {},
+        "adsTargeting": null
+      },
+      "ourTeam": {
+        "loaded": false,
+        "loading": false,
+        "popularAuthorsTotal": 0,
+        "popularAuthors": [],
+        "newAuthorsTotal": 0,
+        "newAuthors": [],
+        "ourTeam": [],
+        "popularNextUrl": "",
+        "newNextUrl": "",
+        "ourTeamNextUrl": ""
+      },
+      "follow": {
+        "status": false,
+        "remove": false,
+        "loaded": false,
+        "loading": true,
+        "followerCount": 0,
+        "followedId": 0
+      },
+      "favorite": {
+        "remove": false,
+        "loaded": false,
+        "loading": true
+      },
+      "adManagement": {
+        "loaded": false,
+        "loading": true,
+        "pageSkinData": {},
+        "isShowPageSkinAd": false
+      },
+      "editorRecipe": {
+        "cookTimeTypesLoaded": false,
+        "cookTimeTypesLoading": false,
+        "cookTimeTypes": [],
+        "prepTimeTypesLoaded": false,
+        "prepTimeTypesLoading": false,
+        "prepTimeTypes": [],
+        "servingTypesLoaded": false,
+        "servingTypesLoading": false,
+        "servingTypes": [],
+        "createRecipeLoaded": false,
+        "createRecipeLoading": false,
+        "updateRecipeLoaded": false,
+        "updateRecipeLoading": false,
+        "updateRecipeResult": [],
+        "getRecipeLoaded": false,
+        "getRecipeLoading": false,
+        "getRecipeError": false,
+        "editorRecipeData": {}
+      },
+      "inheritedRecipe": {
+        "cookTimeTypesLoaded": false,
+        "cookTimeTypesLoading": false,
+        "cookTimeTypes": [],
+        "prepTimeTypesLoaded": false,
+        "prepTimeTypesLoading": false,
+        "prepTimeTypes": [],
+        "servingTypesLoaded": false,
+        "servingTypesLoading": false,
+        "servingTypes": [],
+        "createRecipeLoaded": false,
+        "createRecipeLoading": false,
+        "updateRecipeLoaded": false,
+        "updateRecipeLoading": false,
+        "updateRecipeResult": [],
+        "getRecipeLoaded": false,
+        "getRecipeLoading": false,
+        "getRecipeError": false,
+        "editorRecipeData": {},
+        "dahaDahaEditorDraftLoaded": false,
+        "dahaDahaEditorDrafts": []
+      },
+      "editorUpload": {
+        "uploadFromUrlLoaded": false,
+        "uploadFromUrlLoading": false,
+        "uploadFromUrlData": {},
+        "error": ""
+      },
+      "editor": {
+        "getEditorCountLoaded": false,
+        "getEditorCountLoading": false,
+        "editorCount": 0
+      },
+      "editorDraft": {
+        "getEditorDraftLoaded": false,
+        "getEditorDraftLoading": false,
+        "editorDraftData": []
+      },
+      "adBanner": {
+        "loaded": false,
+        "loading": true,
+        "mobileMasthead": null,
+        "ampMasthead": null,
+        "desktopMasthead": null,
+        "stickyBanner": null,
+        "contentMobilePostBanner": null,
+        "contentDesktopPostBanner": null,
+        "contentAmpPostBanner": null,
+        "recipeAmpPostBanner": null,
+        "recipeMobilePostBanner": null,
+        "recipeDesktopPostBanner": null,
+        "endOfContentDesktopBanner": null,
+        "endOfContentAmpBanner": null,
+        "endOfContentMobileBanner": null,
+        "recipeEntryDesktopBanner": null,
+        "recipeEntryMobileBanner": null,
+        "recipeEntryAmpBanner": null,
+        "mobileHomePageBanner": null,
+        "mobileAboveCommentBanner": null,
+        "contentMobilePopupBanner": null,
+        "contentDesktopPopupBanner": null,
+        "contentPopupBannerStatus": false,
+        "contentMobilePopupBannerStatus": false
+      },
+      "city": {
+        "cities": [],
+        "loaded": false,
+        "loading": true
+      },
+      "prayerTimes": {
+        "Now": "",
+        "DateTime": "",
+        "Eta": 0,
+        "City": "",
+        "Type": 0,
+        "loaded": false,
+        "loading": true
+      },
+      "keyboardIsOpen": {
+        "isOpen": false
+      },
+      "republic": {
+        "status": false
+      },
+      "ramadanTableMap": {
+        "ramadanTableMapData": "",
+        "loading": true
+      },
+      "footer": {
+        "data": [],
+        "loaded": false,
+        "loading": true
+      },
+      "header": {
+        "ItemList": [],
+        "loaded": false,
+        "loading": true,
+        "SubItemList": [],
+        "CategorySponsorList": []
+      },
+      "dahaDahaRating": {
+        "ratingStatus": false,
+        "apiRatePoint": {},
+        "error": ""
+      }
+    },
+    "__N_SSP": true,
+    "pageProps": {
+      "initialState": {
+        "timer": {
+          "lastUpdate": 0,
+          "light": false
+        },
+        "seo": {
+          "Id": null,
+          "Type": null,
+          "Title": null,
+          "Canonical": "http://yemek.comundefined",
+          "Metas": [],
+          "stickyBanner": "0",
+          "redirect": null,
+          "loaded": true,
+          "loading": false,
+          "is404": true,
+          "twitter": [],
+          "HasAMP": false,
+          "is410": false,
+          "pageType": "",
+          "FacetType": "",
+          "FacetTypeName": "",
+          "RecipeCategory": "",
+          "RecipeCategoryUrl": "",
+          "Description": null
+        },
+        "home": {
+          "loading": true,
+          "loaded": false
+        },
+        "recent": {
+          "loaded": false,
+          "loading": true,
+          "page": 0,
+          "data": [],
+          "nextUrl": "/post/recent?start=0&limit=12&format=json"
+        },
+        "contact": {
+          "loading": false,
+          "postStatus": false,
+          "messages": "",
+          "error": false
+        },
+        "content": {
+          "ContentTitle": "",
+          "FeaturedImage": "",
+          "FeaturedImageAlt": "",
+          "FeaturedImageTitle": "",
+          "MaxImage": "",
+          "SchemaImages": null,
+          "ContentText": "",
+          "ContentDate": "",
+          "Author": "",
+          "CategoryId": 0,
+          "CategoryName": "",
+          "PostId": 0,
+          "RatePoint": 0,
+          "Breadcrumbs": [],
+          "FromUsers": false,
+          "isFullImage": true,
+          "Permalink": "",
+          "loaded": false,
+          "loading": true,
+          "PerServingCalories": 0,
+          "ViewCount": 1,
+          "ContentYoutubeId": "",
+          "ContentYoutubeTitle": "",
+          "NutritionalValue": "",
+          "CaloriesContent": "",
+          "ContentYoutubeShortsTitle": "",
+          "ContentYoutubeShortsId": "",
+          "ContentInstagramReelsTitle": "",
+          "ContentInstagramReelsUrl": "",
+          "PostType": null,
+          "PostLists": null,
+          "SEOs": null,
+          "Caution": null,
+          "TotalCommentCount": 0,
+          "RamadanPostList": null,
+          "SpecialDayType": null,
+          "AdsTargeting": null,
+          "ShortTitle": "",
+          "Details": [],
+          "ServingUnit": "",
+          "Servings": "",
+          "PrepTime": null,
+          "PrepTimeUnit": null,
+          "CookTime": null,
+          "CookTimeUnit": null,
+          "IngredientGroups": [],
+          "Trick": null,
+          "InstructionGroups": [],
+          "CookingProposal": null,
+          "ServiceProposal": null,
+          "YemekVideoName": null,
+          "YemekVideoPoster": null,
+          "YemekVideoSource": null,
+          "YemekVideoDuration": 0,
+          "YemekVideoDescription": "",
+          "YemekVideoUploadDate": null,
+          "YemekVideoPosterMedium": null,
+          "YemekVideoPosterLarge": null,
+          "FeaturedImageMedium": null,
+          "IsVideoSponsored": false,
+          "SponsoredCategory": null,
+          "DisableAdsExceptMastheadAndCoupling": false,
+          "HasVideo": false,
+          "IsSponsored": false
+        },
+        "dahaDaha": {
+          "recipes": [],
+          "loaded": false,
+          "loading": false,
+          "error": null
+        },
+        "dictionary": {
+          "loaded": false,
+          "loading": false,
+          "data": []
+        },
+        "dictionaryCategory": {
+          "categoryData": {},
+          "loading": false,
+          "loaded": false,
+          "postLoaded": false,
+          "postLoading": false,
+          "postsData": [],
+          "nextUrl": "",
+          "Total": 0
+        },
+        "editorBlog": {
+          "createBlogLoaded": false,
+          "createBlogLoading": false,
+          "updateBlogLoaded": false,
+          "updateBlogLoading": false,
+          "blogLoaded": false,
+          "blogLoading": false,
+          "deleteDraftLoaded": false,
+          "deleteDraftLoading": false,
+          "blogData": {},
+          "error": ""
+        },
+        "editorPublish": {
+          "editorPublishLoaded": false,
+          "editorPublishLoading": false,
+          "editorPublishData": false,
+          "error": ""
+        },
+        "forgotPassword": {
+          "status": false,
+          "error": false,
+          "errorMessage": "",
+          "successMessage": "",
+          "isSuccess": false
+        },
+        "changePassword": {
+          "status": false,
+          "error": false,
+          "errorMessage": "",
+          "successMessage": "",
+          "isSuccess": false
+        },
+        "mostViewed": {
+          "loaded": false,
+          "loading": true,
+          "mostViewed": []
+        },
+        "navigation": {
+          "loaded": false,
+          "loading": true,
+          "data": [],
+          "navigationLinksData": [],
+          "active": 0,
+          "status": false
+        },
+        "relatedMore": {
+          "loaded": false,
+          "loading": true,
+          "data": []
+        },
+        "comment": {
+          "loaded": false,
+          "loading": true,
+          "data": [],
+          "nextUrl": "",
+          "totalCount": 0,
+          "commentId": 0,
+          "commentPosted": false,
+          "commentImageAdded": false,
+          "commentImageId": null,
+          "commentImageUploading": false
+        },
+        "category": {
+          "loaded": false,
+          "loading": true,
+          "postsLoaded": false,
+          "postsLoading": false,
+          "data": {},
+          "postsData": [],
+          "nextUrl": "",
+          "prevUrl": "",
+          "breadcrumb": [],
+          "total": 0,
+          "childs": [],
+          "adsTargeting": null,
+          "categoryId": null,
+          "disableAdsExceptMastheadAndCoupling": false
+        },
+        "contentInfinite": {
+          "loaded": false,
+          "loading": true,
+          "data": [],
+          "nextUrl": ""
+        },
+        "grow": {
+          "loaded": false,
+          "loading": true,
+          "featuredImage": "",
+          "description": "",
+          "howToGrowData": [],
+          "plantCareData": [],
+          "benefitsData": [],
+          "breadcrumbs": [
+            {
+              "ColorHexValue": null,
+              "Label": "Yemek",
+              "Url": "/"
+            },
+            {
+              "ColorHexValue": null,
+              "Label": "Yeti\u015ftir",
+              "Url": "/yetistir"
+            }
+          ]
+        },
+        "search": {
+          "loaded": false,
+          "loading": true,
+          "posts": null,
+          "recipes": null,
+          "recipeCount": 0,
+          "total": 0,
+          "nextUrl": "",
+          "term": "",
+          "referrerUrl": ""
+        },
+        "settings": {
+          "error": false,
+          "errorMessage": "",
+          "successMessage": "",
+          "cityError": false,
+          "cityErrorMessage": "",
+          "cityData": [],
+          "loaded": false,
+          "loading": false,
+          "cityLoaded": false,
+          "cityLoading": false,
+          "settingsDataDisplayName": "",
+          "settingsDataDescription": "",
+          "settingsDataBirthday": "01-01-1970",
+          "settingsDataJob": "",
+          "settingsDataBlog": "",
+          "settingsDataFacebook": "",
+          "settingsDataTwitter": "",
+          "settingsDataInstagram": "",
+          "settingsDataGoogle": "",
+          "settingsDataYoutube": "",
+          "settingsDataBulletin": false,
+          "settingsDataGender": "",
+          "settingsDataCity": "",
+          "settingsDataUserName": "",
+          "settingsDataEmail": "",
+          "HasThirdPartyConsent": false,
+          "PhoneNumber": "",
+          "updateConsentLoading": false,
+          "updatePhoneLoading": false
+        },
+        "liveWell": {
+          "loading": true,
+          "loaded": false,
+          "diets": [],
+          "nutritions": [],
+          "exercises": [],
+          "featuredImage": "",
+          "description": "",
+          "breadcrumbs": [
+            {
+              "ColorHexValue": null,
+              "Label": "Yemek",
+              "Url": "/"
+            },
+            {
+              "ColorHexValue": null,
+              "Label": "\u0130yi Ya\u015fa",
+              "Url": "/iyi-yasa"
+            }
+          ]
+        },
+        "goesWell": {
+          "loaded": false,
+          "loading": true,
+          "goesWell": {}
+        },
+        "author": {
+          "loaded": false,
+          "loading": true,
+          "followLoaded": false,
+          "followLoading": false,
+          "CoverImageUrl": "",
+          "DisplayName": "",
+          "Description": "",
+          "AvatarImageUrl": "",
+          "FollowerCount": 0,
+          "PostCount": 0,
+          "RecipeCount": 0,
+          "YoutubeUrl": "",
+          "InstagramUrl": "",
+          "TwitterUrl": "",
+          "FacebookUrl": "",
+          "PinterestUrl": "",
+          "TiktokUrl": "",
+          "BlogUrl": "",
+          "Follow": [],
+          "AuthorType": 0,
+          "Id": 0,
+          "Permalink": "",
+          "AuthorRole": null
+        },
+        "authorFavorites": {
+          "loaded": false,
+          "loading": true,
+          "data": [],
+          "nextUrl": ""
+        },
+        "authorPosts": {
+          "loaded": false,
+          "loading": true,
+          "data": [],
+          "nextUrl": ""
+        },
+        "authorRecipes": {
+          "loaded": false,
+          "loading": true,
+          "data": [],
+          "nextUrl": ""
+        },
+        "authorRecipeBook": {
+          "loaded": false,
+          "loading": true,
+          "data": [],
+          "nextUrl": ""
+        },
+        "authorAvatar": {
+          "loaded": false,
+          "loading": true,
+          "image": null,
+          "error": null
+        },
+        "login": {
+          "status": false,
+          "isLoggedIn": false,
+          "avatar": "",
+          "error": false,
+          "errorMessage": "",
+          "contractPermission": true,
+          "username": "",
+          "email": "",
+          "password": "",
+          "token": "",
+          "accesskey": "",
+          "socialname": "",
+          "uniquekey": "",
+          "socialtype": "",
+          "logintype": 0,
+          "refreshToken": "",
+          "isLoginModalVisible": false,
+          "id": 0,
+          "displayName": "",
+          "isAgreementModalVisible": false,
+          "followedAuthors": []
+        },
+        "rating": {
+          "ratingStatus": false,
+          "apiRatePoint": {},
+          "error": ""
+        },
+        "register": {
+          "status": false,
+          "error": false,
+          "errorMessage": "",
+          "isRegister": false,
+          "RecommendedAuthors": [],
+          "username": "",
+          "email": "",
+          "password": "",
+          "contractPermission": false,
+          "emailPermission": false,
+          "isRegisterModalVisible": false,
+          "isWelcomeModalVisible": false,
+          "permissionStatus": false
+        },
+        "recipeSearch": {
+          "loaded": false,
+          "loading": true,
+          "recipeData": [],
+          "recipeCount": 0,
+          "nextUrl": "",
+          "prevUrl": "",
+          "categories": {},
+          "categoryLength": 0,
+          "types": {},
+          "typesLength": 0,
+          "error": false,
+          "contentTypes": {},
+          "contentTypesLength": 0,
+          "sortType": [
+            {
+              "Title": "Alfabetik",
+              "Value": "title_sortable",
+              "DefaultSort": 1,
+              "Label": "alfabetik"
+            },
+            {
+              "Title": "Puana g\u00f6re",
+              "Value": "recipe_rating_order_point",
+              "DefaultSort": 2,
+              "Label": "puana-gore"
+            },
+            {
+              "Title": "Pop\u00fclerli\u011fe g\u00f6re",
+              "Value": "view_count",
+              "DefaultSort": 2,
+              "Label": "populerlige-gore"
+            },
+            {
+              "Title": "Tarihe g\u00f6re",
+              "Value": "date",
+              "DefaultSort": 2,
+              "Label": "tarihe-gore"
+            },
+            {
+              "Title": "Yap\u0131l\u0131\u015f s\u00fcresine g\u00f6re",
+              "Value": "recipe_prep_time",
+              "DefaultSort": 1,
+              "Label": "yapilis-suresine-gore"
+            },
+            {
+              "Title": "\u0130lgili Sonu\u00e7lar",
+              "Value": "",
+              "DefaultSort": ""
+            }
+          ],
+          "breadcrumbs": [],
+          "banner": {},
+          "seoPostData": [],
+          "recipeCuisines": {},
+          "recipeCity": {},
+          "recipeDiet": {},
+          "isCategoryPage": false,
+          "recipeCategoryName": null,
+          "recipeCategoryUrl": null,
+          "recipeMealTypeDisplay": {},
+          "recipeCookTypeDisplay": {},
+          "recipeSpecialCaseDisplay": {},
+          "recipeSeason": {},
+          "adsTargeting": null
+        },
+        "ourTeam": {
+          "loaded": false,
+          "loading": false,
+          "popularAuthorsTotal": 0,
+          "popularAuthors": [],
+          "newAuthorsTotal": 0,
+          "newAuthors": [],
+          "ourTeam": [],
+          "popularNextUrl": "",
+          "newNextUrl": "",
+          "ourTeamNextUrl": ""
+        },
+        "follow": {
+          "status": false,
+          "remove": false,
+          "loaded": false,
+          "loading": true,
+          "followerCount": 0,
+          "followedId": 0
+        },
+        "favorite": {
+          "remove": false,
+          "loaded": false,
+          "loading": true
+        },
+        "adManagement": {
+          "loaded": false,
+          "loading": true,
+          "pageSkinData": {},
+          "isShowPageSkinAd": false
+        },
+        "editorRecipe": {
+          "cookTimeTypesLoaded": false,
+          "cookTimeTypesLoading": false,
+          "cookTimeTypes": [],
+          "prepTimeTypesLoaded": false,
+          "prepTimeTypesLoading": false,
+          "prepTimeTypes": [],
+          "servingTypesLoaded": false,
+          "servingTypesLoading": false,
+          "servingTypes": [],
+          "createRecipeLoaded": false,
+          "createRecipeLoading": false,
+          "updateRecipeLoaded": false,
+          "updateRecipeLoading": false,
+          "updateRecipeResult": [],
+          "getRecipeLoaded": false,
+          "getRecipeLoading": false,
+          "getRecipeError": false,
+          "editorRecipeData": {}
+        },
+        "inheritedRecipe": {
+          "cookTimeTypesLoaded": false,
+          "cookTimeTypesLoading": false,
+          "cookTimeTypes": [],
+          "prepTimeTypesLoaded": false,
+          "prepTimeTypesLoading": false,
+          "prepTimeTypes": [],
+          "servingTypesLoaded": false,
+          "servingTypesLoading": false,
+          "servingTypes": [],
+          "createRecipeLoaded": false,
+          "createRecipeLoading": false,
+          "updateRecipeLoaded": false,
+          "updateRecipeLoading": false,
+          "updateRecipeResult": [],
+          "getRecipeLoaded": false,
+          "getRecipeLoading": false,
+          "getRecipeError": false,
+          "editorRecipeData": {},
+          "dahaDahaEditorDraftLoaded": false,
+          "dahaDahaEditorDrafts": []
+        },
+        "editorUpload": {
+          "uploadFromUrlLoaded": false,
+          "uploadFromUrlLoading": false,
+          "uploadFromUrlData": {},
+          "error": ""
+        },
+        "editor": {
+          "getEditorCountLoaded": false,
+          "getEditorCountLoading": false,
+          "editorCount": 0
+        },
+        "editorDraft": {
+          "getEditorDraftLoaded": false,
+          "getEditorDraftLoading": false,
+          "editorDraftData": []
+        },
+        "adBanner": {
+          "loaded": false,
+          "loading": true,
+          "mobileMasthead": null,
+          "ampMasthead": null,
+          "desktopMasthead": null,
+          "stickyBanner": null,
+          "contentMobilePostBanner": null,
+          "contentDesktopPostBanner": null,
+          "contentAmpPostBanner": null,
+          "recipeAmpPostBanner": null,
+          "recipeMobilePostBanner": null,
+          "recipeDesktopPostBanner": null,
+          "endOfContentDesktopBanner": null,
+          "endOfContentAmpBanner": null,
+          "endOfContentMobileBanner": null,
+          "recipeEntryDesktopBanner": null,
+          "recipeEntryMobileBanner": null,
+          "recipeEntryAmpBanner": null,
+          "mobileHomePageBanner": null,
+          "mobileAboveCommentBanner": null,
+          "contentMobilePopupBanner": null,
+          "contentDesktopPopupBanner": null,
+          "contentPopupBannerStatus": false,
+          "contentMobilePopupBannerStatus": false
+        },
+        "city": {
+          "cities": [],
+          "loaded": false,
+          "loading": true
+        },
+        "prayerTimes": {
+          "Now": "",
+          "DateTime": "",
+          "Eta": 0,
+          "City": "",
+          "Type": 0,
+          "loaded": false,
+          "loading": true
+        },
+        "keyboardIsOpen": {
+          "isOpen": false
+        },
+        "republic": {
+          "status": false
+        },
+        "ramadanTableMap": {
+          "ramadanTableMapData": "",
+          "loading": true
+        },
+        "footer": {
+          "data": [
+            {
+              "Id": 13281,
+              "Title": "Kurumsal",
+              "Url": null,
+              "Children": [
+                {
+                  "Id": 13282,
+                  "Title": "Hakk\u0131m\u0131zda",
+                  "Url": "/hakkimizda/",
+                  "Children": []
+                },
+                {
+                  "Id": 13283,
+                  "Title": "\u0130leti\u015fim",
+                  "Url": "/iletisim/",
+                  "Children": []
+                },
+                {
+                  "Id": 13284,
+                  "Title": "Kullan\u0131m Ko\u015fullar\u0131",
+                  "Url": "/kullanim-kosullari/",
+                  "Children": []
+                },
+                {
+                  "Id": 13285,
+                  "Title": "\u00c7erez Politikas\u0131",
+                  "Url": "/cerez-politikasi/",
+                  "Children": []
+                },
+                {
+                  "Id": 13286,
+                  "Title": "Gizlilik Politikas\u0131",
+                  "Url": "/gizlilik-politikasi/",
+                  "Children": []
+                },
+                {
+                  "Id": 13287,
+                  "Title": "Ayd\u0131nlatma Metni",
+                  "Url": "/aydinlatma-metni/",
+                  "Children": []
+                },
+                {
+                  "Id": 13288,
+                  "Title": "Yazarlar",
+                  "Url": "/yazarlar/",
+                  "Children": []
+                }
+              ]
+            },
+            {
+              "Id": 13289,
+              "Title": "En Pop\u00fcler Tarifler",
+              "Url": null,
+              "Children": [
+                {
+                  "Id": 13290,
+                  "Title": "K\u0131s\u0131r Tarifi",
+                  "Url": "/tarif/kisir/",
+                  "Children": []
+                },
+                {
+                  "Id": 13291,
+                  "Title": "Mercimek K\u00f6ftesi Tarifi",
+                  "Url": "/tarif/mercimek-koftesi/",
+                  "Children": []
+                },
+                {
+                  "Id": 13292,
+                  "Title": "Tencerede Sufle Tarifi",
+                  "Url": "/tarif/tencerede-sufle/",
+                  "Children": []
+                },
+                {
+                  "Id": 13293,
+                  "Title": "Bisk\u00fcvili Pasta Tarifi",
+                  "Url": "/tarif/petiborlu-biskuvili-pasta/",
+                  "Children": []
+                },
+                {
+                  "Id": 13294,
+                  "Title": "S\u00fctl\u00fc \u0130rmik Tatl\u0131s\u0131 Tarifi",
+                  "Url": "/tarif/sutlu-irmik-tatlisi/",
+                  "Children": []
+                },
+                {
+                  "Id": 13295,
+                  "Title": "Pizza Tarifi",
+                  "Url": "/tarif/ev-usulu-pizza/",
+                  "Children": []
+                },
+                {
+                  "Id": 13296,
+                  "Title": "Kremal\u0131 K\u00f6rili Makarna Tarifi",
+                  "Url": "/tarif/kremali-korili-makarna/",
+                  "Children": []
+                },
+                {
+                  "Id": 13297,
+                  "Title": "Mantarl\u0131 Tavuk Sote Tarifi",
+                  "Url": "/tarif/mantarli-tavuk-sote/",
+                  "Children": []
+                },
+                {
+                  "Id": 13298,
+                  "Title": "Tereya\u011fl\u0131 Pilav Tarifi",
+                  "Url": "/tarif/tereyagli-pilav/",
+                  "Children": []
+                },
+                {
+                  "Id": 13299,
+                  "Title": "Kuru Fasulye Tarifi",
+                  "Url": "/tarif/kuru-fasulye/",
+                  "Children": []
+                }
+              ]
+            },
+            {
+              "Id": 13300,
+              "Title": "Pop\u00fcler Bahar Tarifleri",
+              "Url": null,
+              "Children": [
+                {
+                  "Id": 13301,
+                  "Title": "M\u00fccver",
+                  "Url": "/tarif/mucver/",
+                  "Children": []
+                },
+                {
+                  "Id": 13302,
+                  "Title": "Taze Fasulye",
+                  "Url": "/tarif/taze-fasulye/",
+                  "Children": []
+                },
+                {
+                  "Id": 13303,
+                  "Title": "Bakla",
+                  "Url": "/tarif/bakla/",
+                  "Children": []
+                },
+                {
+                  "Id": 13304,
+                  "Title": "Ayran A\u015f\u0131 \u00c7orbas\u0131",
+                  "Url": "/tarif/ayran-corbasi/",
+                  "Children": []
+                },
+                {
+                  "Id": 13305,
+                  "Title": "Limonata",
+                  "Url": "/tarif/ev-yapimi-limonata/",
+                  "Children": []
+                },
+                {
+                  "Id": 13306,
+                  "Title": "Mozaik Pasta",
+                  "Url": "/tarif/mozaik-pasta/",
+                  "Children": []
+                },
+                {
+                  "Id": 13307,
+                  "Title": "Enginar Dolmas\u0131",
+                  "Url": "/tarif/enginar-dolmasi/",
+                  "Children": []
+                },
+                {
+                  "Id": 13308,
+                  "Title": "Deniz B\u00f6r\u00fclcesi",
+                  "Url": "/tarif/deniz-borulcesi/",
+                  "Children": []
+                },
+                {
+                  "Id": 13309,
+                  "Title": "Zeytinya\u011fl\u0131 Enginar",
+                  "Url": "/tarif/enginar/",
+                  "Children": []
+                },
+                {
+                  "Id": 13310,
+                  "Title": "Patl\u0131can Musakka",
+                  "Url": "/tarif/patlican-musakka/",
+                  "Children": []
+                }
+              ]
+            },
+            {
+              "Id": 13311,
+              "Title": "Pop\u00fcler Tarif Kategorileri",
+              "Url": null,
+              "Children": [
+                {
+                  "Id": 13312,
+                  "Title": "Kurabiye Tarifleri",
+                  "Url": null,
+                  "Children": [
+                    {
+                      "Id": 13313,
+                      "Title": "Elmal\u0131 Kurabiye",
+                      "Url": "/tarif/elmali-kurabiye/",
+                      "Children": []
+                    },
+                    {
+                      "Id": 13314,
+                      "Title": "Un Kurabiyesi",
+                      "Url": "/tarif/un-kurabiyesi/",
+                      "Children": []
+                    },
+                    {
+                      "Id": 13315,
+                      "Title": "Islak Kurabiye",
+                      "Url": "/tarif/islak-kurabiye/",
+                      "Children": []
+                    },
+                    {
+                      "Id": 13316,
+                      "Title": "Kakaolu \u00c7atlak Kurabiye",
+                      "Url": "/tarif/kakaolu-catlak-kurabiye/",
+                      "Children": []
+                    },
+                    {
+                      "Id": 13317,
+                      "Title": "Damla \u00c7ikolatal\u0131 Kurabiye",
+                      "Url": "/tarif/damla-cikolatali-kurabiye/",
+                      "Children": []
+                    },
+                    {
+                      "Id": 13318,
+                      "Title": "Kolay Kurabiye",
+                      "Url": "/tarif/kolay-kurabiye/",
+                      "Children": []
+                    },
+                    {
+                      "Id": 13319,
+                      "Title": "Browni Kurabiye",
+                      "Url": "/tarif/browni-kurabiye/",
+                      "Children": []
+                    },
+                    {
+                      "Id": 13320,
+                      "Title": "Mantar Kurabiye",
+                      "Url": "/tarif/pratik-mantar-kurabiye/",
+                      "Children": []
+                    },
+                    {
+                      "Id": 13321,
+                      "Title": "Sirkeli Tuzlu Kurabiye",
+                      "Url": "/tarif/pastane-usulu-sirkeli-tuzlu-kurabiye/",
+                      "Children": []
+                    },
+                    {
+                      "Id": 13322,
+                      "Title": "Starbucks Kurabiyesi",
+                      "Url": "/tarif/starbucks-kurabiyesi/",
+                      "Children": []
+                    }
+                  ]
+                },
+                {
+                  "Id": 13323,
+                  "Title": "Kek Tarifleri",
+                  "Url": null,
+                  "Children": [
+                    {
+                      "Id": 13324,
+                      "Title": "Kakaolu Islak Kek",
+                      "Url": "/tarif/kakaolu-islak-kek/",
+                      "Children": []
+                    },
+                    {
+                      "Id": 13325,
+                      "Title": "Havu\u00e7lu Kek",
+                      "Url": "/tarif/havuclu-kek/",
+                      "Children": []
+                    },
+                    {
+                      "Id": 13326,
+                      "Title": "Browni",
+                      "Url": "/tarif/gercek-browni/",
+                      "Children": []
+                    },
+                    {
+                      "Id": 13327,
+                      "Title": "Kakaolu Kek",
+                      "Url": "/tarif/kakaolu-kek/",
+                      "Children": []
+                    },
+                    {
+                      "Id": 13328,
+                      "Title": "Limonlu Kek",
+                      "Url": "/tarif/limonlu-kek/",
+                      "Children": []
+                    },
+                    {
+                      "Id": 13329,
+                      "Title": "Portakall\u0131 Kek",
+                      "Url": "/tarif/portakalli-kek/",
+                      "Children": []
+                    },
+                    {
+                      "Id": 13330,
+                      "Title": "Sade Kek",
+                      "Url": "/tarif/sade-kek/",
+                      "Children": []
+                    },
+                    {
+                      "Id": 13331,
+                      "Title": "Kakaolu Cupcake",
+                      "Url": "/tarif/kakaolu-cupcake/",
+                      "Children": []
+                    },
+                    {
+                      "Id": 13332,
+                      "Title": "Pandispanya",
+                      "Url": "/tarif/pandispanya/",
+                      "Children": []
+                    },
+                    {
+                      "Id": 13333,
+                      "Title": "Mermer Kek",
+                      "Url": "/tarif/mermer-kek/",
+                      "Children": []
+                    }
+                  ]
+                },
+                {
+                  "Id": 13334,
+                  "Title": "Tatl\u0131 Tarifleri",
+                  "Url": null,
+                  "Children": [
+                    {
+                      "Id": 13335,
+                      "Title": "Spoonful",
+                      "Url": "/tarif/spoonful/",
+                      "Children": []
+                    },
+                    {
+                      "Id": 13336,
+                      "Title": "Mozaik Pasta",
+                      "Url": "/tarif/mozaik-pasta/",
+                      "Children": []
+                    },
+                    {
+                      "Id": 13337,
+                      "Title": "\u00c7ikolatal\u0131 Sufle",
+                      "Url": "/tarif/cikolatali-sufle/",
+                      "Children": []
+                    },
+                    {
+                      "Id": 13338,
+                      "Title": "\u0130rmik Helvas\u0131",
+                      "Url": "/tarif/irmik-helvasi/",
+                      "Children": []
+                    },
+                    {
+                      "Id": 13339,
+                      "Title": "F\u0131r\u0131n S\u00fctla\u00e7",
+                      "Url": "/tarif/firin-sutlac/",
+                      "Children": []
+                    },
+                    {
+                      "Id": 13340,
+                      "Title": "Profiterol",
+                      "Url": "/tarif/profiterol/",
+                      "Children": []
+                    },
+                    {
+                      "Id": 13341,
+                      "Title": "Revani",
+                      "Url": "/tarif/revani/",
+                      "Children": []
+                    },
+                    {
+                      "Id": 13342,
+                      "Title": "Magnolia",
+                      "Url": "/tarif/magnolia/",
+                      "Children": []
+                    },
+                    {
+                      "Id": 13343,
+                      "Title": "S\u00fctla\u00e7",
+                      "Url": "/tarif/sutlac/",
+                      "Children": []
+                    },
+                    {
+                      "Id": 13344,
+                      "Title": "Tiramisu",
+                      "Url": "/tarif/kedi-dilli-tiramisu/",
+                      "Children": []
+                    }
+                  ]
+                },
+                {
+                  "Id": 13345,
+                  "Title": "Po\u011fa\u00e7a Tarifleri",
+                  "Url": null,
+                  "Children": [
+                    {
+                      "Id": 13346,
+                      "Title": "Dereotlu Po\u011fa\u00e7a",
+                      "Url": "/tarif/dereotlu-pogaca/",
+                      "Children": []
+                    },
+                    {
+                      "Id": 13347,
+                      "Title": "Mayal\u0131 Po\u011fa\u00e7a",
+                      "Url": "/tarif/mayali-pogaca/",
+                      "Children": []
+                    },
+                    {
+                      "Id": 13348,
+                      "Title": "Pastane Po\u011fa\u00e7as\u0131",
+                      "Url": "/tarif/pastane-pogacasi/",
+                      "Children": []
+                    },
+                    {
+                      "Id": 13349,
+                      "Title": "Karak\u00f6y Po\u011fa\u00e7as\u0131",
+                      "Url": "/tarif/pastane-tadinda-karakoy-pogacasi/",
+                      "Children": []
+                    },
+                    {
+                      "Id": 13350,
+                      "Title": "Mayas\u0131z Po\u011fa\u00e7a",
+                      "Url": "/tarif/mayasiz-pogaca/",
+                      "Children": []
+                    },
+                    {
+                      "Id": 13351,
+                      "Title": "Bayatlamayan Po\u011fa\u00e7a",
+                      "Url": "/tarif/bayatlamayan-pogaca/",
+                      "Children": []
+                    },
+                    {
+                      "Id": 13352,
+                      "Title": "Sakall\u0131 Po\u011fa\u00e7a",
+                      "Url": "/tarif/sakalli-pogaca/",
+                      "Children": []
+                    },
+                    {
+                      "Id": 13353,
+                      "Title": "Yumu\u015fak Po\u011fa\u00e7a",
+                      "Url": "/tarif/yumusak-pogaca/",
+                      "Children": []
+                    },
+                    {
+                      "Id": 13354,
+                      "Title": "Kuru Mayal\u0131 Po\u011fa\u00e7a",
+                      "Url": "/tarif/sicacik-kuru-mayali-pogaca/",
+                      "Children": []
+                    },
+                    {
+                      "Id": 13355,
+                      "Title": "Patatesli Po\u011fa\u00e7a",
+                      "Url": "/tarif/patatesli-pogaca/",
+                      "Children": []
+                    }
+                  ]
+                },
+                {
+                  "Id": 13356,
+                  "Title": "Kahvalt\u0131l\u0131k Tarifler",
+                  "Url": null,
+                  "Children": [
+                    {
+                      "Id": 13357,
+                      "Title": "Pancake",
+                      "Url": "/tarif/pancake/",
+                      "Children": []
+                    },
+                    {
+                      "Id": 13358,
+                      "Title": "Krep",
+                      "Url": "/tarif/krep/",
+                      "Children": []
+                    },
+                    {
+                      "Id": 13359,
+                      "Title": "Pi\u015fi",
+                      "Url": "/tarif/pisi/",
+                      "Children": []
+                    },
+                    {
+                      "Id": 13360,
+                      "Title": "Kuymak",
+                      "Url": "/tarif/kuymak/",
+                      "Children": []
+                    },
+                    {
+                      "Id": 13361,
+                      "Title": "Kaygana",
+                      "Url": "/tarif/kaygana/",
+                      "Children": []
+                    },
+                    {
+                      "Id": 13362,
+                      "Title": "Kahvalt\u0131l\u0131k Sos",
+                      "Url": "/tarif/kahvaltilik-sos/",
+                      "Children": []
+                    },
+                    {
+                      "Id": 13363,
+                      "Title": "Menemen",
+                      "Url": "/tarif/domates-biber-soganli-menemen/",
+                      "Children": []
+                    },
+                    {
+                      "Id": 13364,
+                      "Title": "Muhlama",
+                      "Url": "/tarif/muhlama/",
+                      "Children": []
+                    },
+                    {
+                      "Id": 13365,
+                      "Title": "Yumurtal\u0131 Ekmek",
+                      "Url": "/tarif/anne-usulu-yumurtali-ekmek/",
+                      "Children": []
+                    },
+                    {
+                      "Id": 13366,
+                      "Title": "Omlet",
+                      "Url": "/tarif/omlet/",
+                      "Children": []
+                    }
+                  ]
+                },
+                {
+                  "Id": 13367,
+                  "Title": "B\u00f6rek Tarifleri",
+                  "Url": null,
+                  "Children": [
+                    {
+                      "Id": 13368,
+                      "Title": "Sigara B\u00f6re\u011fi",
+                      "Url": "/tarif/sigara-boregi/",
+                      "Children": []
+                    },
+                    {
+                      "Id": 13369,
+                      "Title": "Pa\u00e7anga B\u00f6re\u011fi",
+                      "Url": "/tarif/pacanga-boregi/",
+                      "Children": []
+                    },
+                    {
+                      "Id": 13370,
+                      "Title": "\u00c7ib\u00f6rek",
+                      "Url": "/tarif/yag-cekmeyen-cig-borek/",
+                      "Children": []
+                    },
+                    {
+                      "Id": 13371,
+                      "Title": "Patatesli B\u00f6rek",
+                      "Url": "/tarif/patatesli-borek/",
+                      "Children": []
+                    },
+                    {
+                      "Id": 13372,
+                      "Title": "Avc\u0131 B\u00f6re\u011fi",
+                      "Url": "/tarif/avci-boregi/",
+                      "Children": []
+                    },
+                    {
+                      "Id": 13373,
+                      "Title": "Ispanakl\u0131 B\u00f6rek",
+                      "Url": "/tarif/hazir-yufkadan-ispanakli-borek/",
+                      "Children": []
+                    },
+                    {
+                      "Id": 13374,
+                      "Title": "Puf B\u00f6re\u011fi",
+                      "Url": "/tarif/puf-boregi/",
+                      "Children": []
+                    },
+                    {
+                      "Id": 13375,
+                      "Title": "Kol B\u00f6re\u011fi",
+                      "Url": "/tarif/kol-boregi/",
+                      "Children": []
+                    },
+                    {
+                      "Id": 13376,
+                      "Title": "G\u00fcl B\u00f6re\u011fi",
+                      "Url": "/tarif/patatesli-gul-boregi/",
+                      "Children": []
+                    },
+                    {
+                      "Id": 13377,
+                      "Title": "P\u0131rasal\u0131 B\u00f6rek",
+                      "Url": "/tarif/pirasali-borek/",
+                      "Children": []
+                    }
+                  ]
+                },
+                {
+                  "Id": 13378,
+                  "Title": "\u00c7orba Tarifleri",
+                  "Url": null,
+                  "Children": [
+                    {
+                      "Id": 13379,
+                      "Title": "Mercimek \u00c7orbas\u0131",
+                      "Url": "/tarif/mercimek-corbasi/",
+                      "Children": []
+                    },
+                    {
+                      "Id": 13380,
+                      "Title": "Tarhana \u00c7orbas\u0131",
+                      "Url": "/tarif/tarhana-corbasi/",
+                      "Children": []
+                    },
+                    {
+                      "Id": 13381,
+                      "Title": "Ezogelin \u00c7orbas\u0131",
+                      "Url": "/tarif/ezogelin-corbasi/",
+                      "Children": []
+                    },
+                    {
+                      "Id": 13382,
+                      "Title": "Yayla \u00c7orbas\u0131",
+                      "Url": "/tarif/yayla-corbasi/",
+                      "Children": []
+                    },
+                    {
+                      "Id": 13383,
+                      "Title": "Brokoli \u00c7orbas\u0131",
+                      "Url": "/tarif/brokoli-corbasi/",
+                      "Children": []
+                    },
+                    {
+                      "Id": 13384,
+                      "Title": "Bal Kaba\u011f\u0131 \u00c7orbas\u0131",
+                      "Url": "/tarif/bal-kabagi-corbasi/",
+                      "Children": []
+                    },
+                    {
+                      "Id": 13385,
+                      "Title": "\u015eehriye \u00c7orbas\u0131",
+                      "Url": "/tarif/sehriye-corbasi/",
+                      "Children": []
+                    },
+                    {
+                      "Id": 13386,
+                      "Title": "Tavuk Suyu \u00c7orbas\u0131",
+                      "Url": "/tarif/tavuk-suyu-corbasi/",
+                      "Children": []
+                    },
+                    {
+                      "Id": 13387,
+                      "Title": "Domates \u00c7orbas\u0131",
+                      "Url": "/tarif/domates-corbasi/",
+                      "Children": []
+                    },
+                    {
+                      "Id": 13388,
+                      "Title": "Yo\u011furt \u00c7orbas\u0131",
+                      "Url": "/tarif/yogurtlu-corba/",
+                      "Children": []
+                    }
+                  ]
+                },
+                {
+                  "Id": 13389,
+                  "Title": "Et Tarifleri",
+                  "Url": null,
+                  "Children": [
+                    {
+                      "Id": 13390,
+                      "Title": "H\u00fcnkar Be\u011fendi",
+                      "Url": "/tarif/hunkar-begendi/",
+                      "Children": []
+                    },
+                    {
+                      "Id": 13391,
+                      "Title": "Tas Kebab\u0131",
+                      "Url": "/tarif/tas-kebabi/",
+                      "Children": []
+                    },
+                    {
+                      "Id": 13392,
+                      "Title": "Alinazik",
+                      "Url": "/tarif/alinazik/",
+                      "Children": []
+                    },
+                    {
+                      "Id": 13393,
+                      "Title": "Et Sote",
+                      "Url": "/tarif/et-sote/",
+                      "Children": []
+                    },
+                    {
+                      "Id": 13394,
+                      "Title": "Patl\u0131can Kebab\u0131",
+                      "Url": "/tarif/firinda-patlican-kebabi/",
+                      "Children": []
+                    },
+                    {
+                      "Id": 13395,
+                      "Title": "Orman Kebab\u0131",
+                      "Url": "/tarif/orman-kebabi/",
+                      "Children": []
+                    },
+                    {
+                      "Id": 13396,
+                      "Title": "Tepsi Kebab\u0131",
+                      "Url": "/tarif/tepsi-kebabi-2/",
+                      "Children": []
+                    },
+                    {
+                      "Id": 13397,
+                      "Title": "\u00c7\u00f6kertme Kebab\u0131",
+                      "Url": "/tarif/cokertme-kebabi/",
+                      "Children": []
+                    },
+                    {
+                      "Id": 13398,
+                      "Title": "\u0130slim Kebab\u0131",
+                      "Url": "/tarif/islim-kebabi/",
+                      "Children": []
+                    },
+                    {
+                      "Id": 13399,
+                      "Title": "Haz\u0131r D\u00f6nerden \u0130skender",
+                      "Url": "/tarif/hazir-donerden-iskender/",
+                      "Children": []
+                    }
+                  ]
+                },
+                {
+                  "Id": 13400,
+                  "Title": "K\u00f6fte Tarifleri",
+                  "Url": null,
+                  "Children": [
+                    {
+                      "Id": 13401,
+                      "Title": "F\u0131r\u0131nda K\u00f6fte Patates",
+                      "Url": "/tarif/firinda-kofte-patates/",
+                      "Children": []
+                    },
+                    {
+                      "Id": 13402,
+                      "Title": "Kad\u0131nbudu K\u00f6fte",
+                      "Url": "/tarif/kadinbudu-kofte/",
+                      "Children": []
+                    },
+                    {
+                      "Id": 13403,
+                      "Title": "\u0130zmir K\u00f6fte",
+                      "Url": "/tarif/izmir-kofte/",
+                      "Children": []
+                    },
+                    {
+                      "Id": 13404,
+                      "Title": "\u0130neg\u00f6l K\u00f6fte",
+                      "Url": "/tarif/inegol-kofte/",
+                      "Children": []
+                    },
+                    {
+                      "Id": 13405,
+                      "Title": "Izgara K\u00f6fte",
+                      "Url": "/tarif/izgara-kofte/",
+                      "Children": []
+                    },
+                    {
+                      "Id": 13406,
+                      "Title": "Sulu K\u00f6fte",
+                      "Url": "/tarif/sulu-kofte/",
+                      "Children": []
+                    },
+                    {
+                      "Id": 13407,
+                      "Title": "K\u0131br\u0131s K\u00f6ftesi",
+                      "Url": "/tarif/kibris-koftesi-2/",
+                      "Children": []
+                    },
+                    {
+                      "Id": 13408,
+                      "Title": "Hasanpa\u015fa K\u00f6ftesi",
+                      "Url": "/tarif/hasanpasa-koftesi/",
+                      "Children": []
+                    },
+                    {
+                      "Id": 13409,
+                      "Title": "Ek\u015fili K\u00f6fte",
+                      "Url": "/tarif/eksili-kofte/",
+                      "Children": []
+                    },
+                    {
+                      "Id": 13410,
+                      "Title": "\u0130\u00e7li K\u00f6fte",
+                      "Url": "/tarif/icli-kofte/",
+                      "Children": []
+                    }
+                  ]
+                },
+                {
+                  "Id": 13411,
+                  "Title": "Tavuk Tarifleri",
+                  "Url": null,
+                  "Children": [
+                    {
+                      "Id": 13412,
+                      "Title": "K\u00f6ri Soslu Tavuk",
+                      "Url": "/tarif/kori-soslu-tavuk/",
+                      "Children": []
+                    },
+                    {
+                      "Id": 13413,
+                      "Title": "Tavuk Sote",
+                      "Url": "/tarif/tavuk-sote/",
+                      "Children": []
+                    },
+                    {
+                      "Id": 13414,
+                      "Title": "Tavuk But",
+                      "Url": "/tarif/firinda-tavuk-but/",
+                      "Children": []
+                    },
+                    {
+                      "Id": 13415,
+                      "Title": "\u00c7\u0131t\u0131r Tavuk",
+                      "Url": "/tarif/citir-tavuk/",
+                      "Children": []
+                    },
+                    {
+                      "Id": 13416,
+                      "Title": "Tavuk Tantuni",
+                      "Url": "/tarif/tavuk-tantuni/",
+                      "Children": []
+                    },
+                    {
+                      "Id": 13417,
+                      "Title": "Tavuklu Sultan Kebab\u0131",
+                      "Url": "/tarif/tavuklu-sultan-kebabi/",
+                      "Children": []
+                    },
+                    {
+                      "Id": 13418,
+                      "Title": "F\u0131r\u0131nda Patatesli Tavuk",
+                      "Url": "/tarif/firinda-patatesli-tavuk/",
+                      "Children": []
+                    },
+                    {
+                      "Id": 13419,
+                      "Title": "Tavuk \u015einitzel",
+                      "Url": "/tarif/tavuk-sinitzel/",
+                      "Children": []
+                    },
+                    {
+                      "Id": 13420,
+                      "Title": "Tavuk K\u00f6ftesi",
+                      "Url": "/tarif/tavuk-koftesi/",
+                      "Children": []
+                    },
+                    {
+                      "Id": 13421,
+                      "Title": "Tavuk \u00c7\u00f6kertme",
+                      "Url": "/tarif/tavuklu-cokertme-kebabi-3/",
+                      "Children": []
+                    }
+                  ]
+                },
+                {
+                  "Id": 13422,
+                  "Title": "Sebze Tarifleri",
+                  "Url": null,
+                  "Children": [
+                    {
+                      "Id": 13423,
+                      "Title": "M\u00fccver",
+                      "Url": "/tarif/mucver/",
+                      "Children": []
+                    },
+                    {
+                      "Id": 13424,
+                      "Title": "Karn\u0131yar\u0131k",
+                      "Url": "/tarif/karniyarik/",
+                      "Children": []
+                    },
+                    {
+                      "Id": 13425,
+                      "Title": "Kabak Yeme\u011fi",
+                      "Url": "/tarif/kabak-yemegi/",
+                      "Children": []
+                    },
+                    {
+                      "Id": 13426,
+                      "Title": "Patl\u0131can Musakka",
+                      "Url": "/tarif/patlican-musakka/",
+                      "Children": []
+                    },
+                    {
+                      "Id": 13427,
+                      "Title": "Patates Yeme\u011fi",
+                      "Url": "/tarif/sulu-patates-yemegi/",
+                      "Children": []
+                    },
+                    {
+                      "Id": 13428,
+                      "Title": "Patl\u0131can Yeme\u011fi",
+                      "Url": "/tarif/patlican-yemegi/",
+                      "Children": []
+                    },
+                    {
+                      "Id": 13429,
+                      "Title": "Kabak Graten",
+                      "Url": "/tarif/kabak-graten/",
+                      "Children": []
+                    },
+                    {
+                      "Id": 13430,
+                      "Title": "Ispanak Yeme\u011fi",
+                      "Url": "/tarif/ispanak/",
+                      "Children": []
+                    },
+                    {
+                      "Id": 13431,
+                      "Title": "F\u0131r\u0131nda M\u00fccver",
+                      "Url": "/tarif/firinda-mucver/",
+                      "Children": []
+                    },
+                    {
+                      "Id": 13432,
+                      "Title": "Bezelye Yeme\u011fi",
+                      "Url": "/tarif/bezelye-yemegi/",
+                      "Children": []
+                    }
+                  ]
+                },
+                {
+                  "Id": 13433,
+                  "Title": "Pilav Tarifleri",
+                  "Url": null,
+                  "Children": [
+                    {
+                      "Id": 13434,
+                      "Title": "Pirin\u00e7 Pilav\u0131",
+                      "Url": "/tarif/pirinc-pilavi/",
+                      "Children": []
+                    },
+                    {
+                      "Id": 13435,
+                      "Title": "Bulgur Pilav\u0131",
+                      "Url": "/tarif/bulgur-pilavi/",
+                      "Children": []
+                    },
+                    {
+                      "Id": 13436,
+                      "Title": "Tavuklu Pilav",
+                      "Url": "/tarif/tavuklu-pilav/",
+                      "Children": []
+                    },
+                    {
+                      "Id": 13437,
+                      "Title": "Domatesli Pilav",
+                      "Url": "/tarif/domatesli-pilav/",
+                      "Children": []
+                    },
+                    {
+                      "Id": 13438,
+                      "Title": "Arpa \u015eehriye Pilav\u0131",
+                      "Url": "/tarif/arpa-sehriye-pilavi/",
+                      "Children": []
+                    },
+                    {
+                      "Id": 13439,
+                      "Title": "Nohutlu Pilav",
+                      "Url": "/tarif/nohutlu-pilav/",
+                      "Children": []
+                    },
+                    {
+                      "Id": 13440,
+                      "Title": "Patl\u0131canl\u0131 Pilav",
+                      "Url": "/tarif/patlicanli-pilav/",
+                      "Children": []
+                    },
+                    {
+                      "Id": 13441,
+                      "Title": "Meyhane Pilav\u0131",
+                      "Url": "/tarif/meyhane-pilavi/",
+                      "Children": []
+                    },
+                    {
+                      "Id": 13442,
+                      "Title": "\u00d6zbek Pilav\u0131",
+                      "Url": "/tarif/etli-havuclu-ozbek-pilavi/",
+                      "Children": []
+                    }
+                  ]
+                },
+                {
+                  "Id": 13443,
+                  "Title": "Makarna Tarifleri",
+                  "Url": null,
+                  "Children": [
+                    {
+                      "Id": 13444,
+                      "Title": "Kremal\u0131 Makarna",
+                      "Url": "/tarif/kremali-makarna/",
+                      "Children": []
+                    },
+                    {
+                      "Id": 13445,
+                      "Title": "F\u0131r\u0131nda Makarna",
+                      "Url": "/tarif/firinda-makarna/",
+                      "Children": []
+                    },
+                    {
+                      "Id": 13446,
+                      "Title": "Lazanya",
+                      "Url": "/tarif/lazanya/",
+                      "Children": []
+                    },
+                    {
+                      "Id": 13447,
+                      "Title": "Sal\u00e7al\u0131 Makarna",
+                      "Url": "/tarif/salcali-makarna/",
+                      "Children": []
+                    },
+                    {
+                      "Id": 13448,
+                      "Title": "Domatesli Makarna",
+                      "Url": "/tarif/demleme-domatesli-makarna/",
+                      "Children": []
+                    },
+                    {
+                      "Id": 13449,
+                      "Title": "K\u0131ymal\u0131 Makarna",
+                      "Url": "/tarif/kiymali-makarna/",
+                      "Children": []
+                    },
+                    {
+                      "Id": 13450,
+                      "Title": "Napoliten Soslu Makarna",
+                      "Url": "/tarif/napoliten-soslu-makarna/",
+                      "Children": []
+                    },
+                    {
+                      "Id": 13451,
+                      "Title": "Bolonez Soslu Spagetti",
+                      "Url": "/tarif/bolonez-soslu-spagetti/",
+                      "Children": []
+                    },
+                    {
+                      "Id": 13452,
+                      "Title": "K\u00f6ri Soslu Makarna",
+                      "Url": "/tarif/kori-soslu-makarna/",
+                      "Children": []
+                    }
+                  ]
+                },
+                {
+                  "Id": 13453,
+                  "Title": "Meze Tarifleri",
+                  "Url": null,
+                  "Children": [
+                    {
+                      "Id": 13454,
+                      "Title": "Etsiz \u00c7i\u011f K\u00f6fte",
+                      "Url": "/tarif/etsiz-cig-kofte/",
+                      "Children": []
+                    },
+                    {
+                      "Id": 13455,
+                      "Title": "Haydari",
+                      "Url": "/tarif/haydari/",
+                      "Children": []
+                    },
+                    {
+                      "Id": 13456,
+                      "Title": "Humus",
+                      "Url": "/tarif/humus/",
+                      "Children": []
+                    },
+                    {
+                      "Id": 13457,
+                      "Title": "Fava",
+                      "Url": "/tarif/zeytinyagli-fava/",
+                      "Children": []
+                    },
+                    {
+                      "Id": 13458,
+                      "Title": "K\u00f6zlenmi\u015f Patl\u0131can Salatas\u0131",
+                      "Url": "/tarif/kozlenmis-patlican-salatasi/",
+                      "Children": []
+                    },
+                    {
+                      "Id": 13459,
+                      "Title": "Yo\u011furtlu Patl\u0131can Salatas\u0131",
+                      "Url": "/tarif/yogurtlu-patlican-salatasi/",
+                      "Children": []
+                    },
+                    {
+                      "Id": 13460,
+                      "Title": "Babagannu\u015f",
+                      "Url": "/tarif/babagannus/",
+                      "Children": []
+                    },
+                    {
+                      "Id": 13461,
+                      "Title": "Havu\u00e7 Tarator",
+                      "Url": "/tarif/havuc-tarator/",
+                      "Children": []
+                    },
+                    {
+                      "Id": 13462,
+                      "Title": "\u00c7erkez Tavu\u011fu",
+                      "Url": "/tarif/cerkez-tavugu/",
+                      "Children": []
+                    },
+                    {
+                      "Id": 13463,
+                      "Title": "Atom Meze",
+                      "Url": "/tarif/atom-meze/",
+                      "Children": []
+                    },
+                    {
+                      "Id": 13464,
+                      "Title": "Girit Ezmesi",
+                      "Url": "/tarif/orijinal-girit-ezmesi/",
+                      "Children": []
+                    }
+                  ]
+                },
+                {
+                  "Id": 13465,
+                  "Title": "Salata Tarifleri",
+                  "Url": null,
+                  "Children": [
+                    {
+                      "Id": 13466,
+                      "Title": "Makarna Salatas\u0131",
+                      "Url": "/tarif/makarna-salatasi/",
+                      "Children": []
+                    },
+                    {
+                      "Id": 13467,
+                      "Title": "Gavurda\u011f\u0131 Salatas\u0131",
+                      "Url": "/tarif/gavurdagi-salatasi/",
+                      "Children": []
+                    },
+                    {
+                      "Id": 13468,
+                      "Title": "Patates Salatas\u0131",
+                      "Url": "/tarif/patates-salatasi/",
+                      "Children": []
+                    },
+                    {
+                      "Id": 13469,
+                      "Title": "Rus Salatas\u0131",
+                      "Url": "/tarif/rus-salatasi/",
+                      "Children": []
+                    },
+                    {
+                      "Id": 13470,
+                      "Title": "Kabak Salatas\u0131",
+                      "Url": "/tarif/kabak-salatasi/",
+                      "Children": []
+                    },
+                    {
+                      "Id": 13471,
+                      "Title": "Coleslaw",
+                      "Url": "/tarif/coleslaw/",
+                      "Children": []
+                    },
+                    {
+                      "Id": 13472,
+                      "Title": "Semizotu Salatas\u0131",
+                      "Url": "/tarif/semizotu-salatasi/",
+                      "Children": []
+                    },
+                    {
+                      "Id": 13473,
+                      "Title": "Amerikan Salatas\u0131",
+                      "Url": "/tarif/amerikan-salatasi/",
+                      "Children": []
+                    },
+                    {
+                      "Id": 13474,
+                      "Title": "Piyaz",
+                      "Url": "/tarif/piyaz/",
+                      "Children": []
+                    },
+                    {
+                      "Id": 13475,
+                      "Title": "Roka Salatas\u0131",
+                      "Url": "/tarif/roka-salatasi/",
+                      "Children": []
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "Id": 13476,
+              "Title": "Pop\u00fcler Tarif Listeleri",
+              "Url": null,
+              "Children": [
+                {
+                  "Id": 13477,
+                  "Title": "\u00c7al\u0131\u015fanlar \u0130\u00e7in Pratik Tarifler",
+                  "Url": "/calisanlar-icin-pratik-tarifler/",
+                  "Children": []
+                },
+                {
+                  "Id": 13478,
+                  "Title": "Bug\u00fcn Ne Pi\u015firsem?",
+                  "Url": "/bugun-ne-pisirsem/",
+                  "Children": []
+                },
+                {
+                  "Id": 13479,
+                  "Title": "Pratik Kahvalt\u0131 Tarifleri",
+                  "Url": "/pratik-kahvalti-tarifleri/",
+                  "Children": []
+                },
+                {
+                  "Id": 13480,
+                  "Title": "K\u0131ymal\u0131 Yemek Tarifleri",
+                  "Url": "/kiymali-yemek-tarifleri/",
+                  "Children": []
+                },
+                {
+                  "Id": 13481,
+                  "Title": "Kabak Yemekleri",
+                  "Url": "/kabak-yemekleri/",
+                  "Children": []
+                },
+                {
+                  "Id": 13482,
+                  "Title": "Ton Bal\u0131kl\u0131 Salata Tarifleri",
+                  "Url": "/ton-balikli-salata-tarifleri/",
+                  "Children": []
+                },
+                {
+                  "Id": 13483,
+                  "Title": "Airfryer Tarifleri",
+                  "Url": "/airfryer-tarifleri/",
+                  "Children": []
+                },
+                {
+                  "Id": 13484,
+                  "Title": "G\u00fcn Men\u00fcleri",
+                  "Url": "/gun-menuleri/",
+                  "Children": []
+                },
+                {
+                  "Id": 13485,
+                  "Title": "Makarna Soslar\u0131",
+                  "Url": "/makarna-soslari-tarifleri/",
+                  "Children": []
+                },
+                {
+                  "Id": 13486,
+                  "Title": "Pilav\u0131n Yan\u0131na Ne \u0130yi Gider?",
+                  "Url": "/pilavin-yanina-ne-iyi-gider/",
+                  "Children": []
+                }
+              ]
+            },
+            {
+              "Id": 13487,
+              "Title": "Pop\u00fcler Mekan Yaz\u0131lar\u0131",
+              "Url": null,
+              "Children": [
+                {
+                  "Id": 13488,
+                  "Title": "En \u0130yi Kebap\u00e7\u0131lar",
+                  "Url": "/en-iyi-kebap-mekanlari/",
+                  "Children": []
+                },
+                {
+                  "Id": 13489,
+                  "Title": "En \u0130yi D\u00f6nerciler",
+                  "Url": "/en-iyi-donerciler/",
+                  "Children": []
+                },
+                {
+                  "Id": 13490,
+                  "Title": "En \u0130yi Lahmacuncular",
+                  "Url": "/istanbul-en-iyi-lahmacun-mekanlari/",
+                  "Children": []
+                },
+                {
+                  "Id": 13491,
+                  "Title": "En \u0130yi Baklavac\u0131lar",
+                  "Url": "/en-iyi-baklavacilar/",
+                  "Children": []
+                },
+                {
+                  "Id": 13492,
+                  "Title": "Bodrum'un En \u0130yi Bal\u0131k\u00e7\u0131lar\u0131",
+                  "Url": "/bodrum-en-iyi-balikcilar/",
+                  "Children": []
+                },
+                {
+                  "Id": 13493,
+                  "Title": "Ankara En \u0130yi Sushi Restoranlar\u0131",
+                  "Url": "/ankara-en-iyi-sushi-restoranlari/",
+                  "Children": []
+                },
+                {
+                  "Id": 13494,
+                  "Title": "Ba\u011fdat Caddesi Hamburgerciler",
+                  "Url": "/bagdat-caddesi-hamburgerciler/",
+                  "Children": []
+                },
+                {
+                  "Id": 13495,
+                  "Title": "Kad\u0131k\u00f6y En \u0130yi Makarnac\u0131lar",
+                  "Url": "/kadikoy-en-iyi-makarnacilar/",
+                  "Children": []
+                },
+                {
+                  "Id": 13496,
+                  "Title": "Ankara En \u0130yi Pizzac\u0131lar",
+                  "Url": "/ankara-en-iyi-pizzacilar/",
+                  "Children": []
+                }
+              ]
+            }
+          ],
+          "loaded": true,
+          "loading": false
+        },
+        "header": {
+          "ItemList": [],
+          "loaded": false,
+          "loading": true,
+          "SubItemList": [],
+          "CategorySponsorList": []
+        },
+        "dahaDahaRating": {
+          "ratingStatus": false,
+          "apiRatePoint": {},
+          "error": ""
+        }
+      }
+    }
+  },
+  "page": "/ara",
+  "query": {
+    "q": "kuru fasulye"
+  },
+  "buildId": "ipI59X7EAXLwtdUk4mGzE",
+  "runtimeConfig": {
+    "host": "localhost",
+    "apiClientHost": "https://zagorapi.yemek.com",
+    "apiClientPort": "443",
+    "apiServerHost": "https://zagorapi.yemek.com",
+    "apiServerPort": "80",
+    "apiBrandBoard": "https://brandboardapi.yemek.com",
+    "apiBrandBoardInternal": "https://brandboardapi.yemek.com",
+    "brandImpressionApi": "https://brand.yemek.com",
+    "isProd": "Prod",
+    "gtm": "GTM-K2GS93",
+    "recaptchaKey": "6LetQqYfAAAAAGeLaKQhcGcp5JNECqd8KIiRsIvr",
+    "cdn": {
+      "baseUrl": "https://cdn.yemek.com"
+    },
+    "app": {
+      "title": "Pratik, Nefis ve Lezzetli Yemek Tarifleri",
+      "description": "Denenmi\u015f, ekonomik, nefis ve pratik yemek tarifleri, p\u00fcf noktalar\u0131, videolar, g\u00fcld\u00fcr\u00fcrken yediren ve \u00f6\u011freten i\u00e7erikler, mekan \u00f6nerileri...",
+      "head": {
+        "titleTemplate": "%s - Yemek.com",
+        "title": "Pratik, Nefis ve Lezzetli Yemek Tarifleri",
+        "description": "Denenmi\u015f, ekonomik, nefis ve pratik yemek tarifleri, p\u00fcf noktalar\u0131, videolar, g\u00fcld\u00fcr\u00fcrken yediren ve \u00f6\u011freten i\u00e7erikler, mekan \u00f6nerileri...",
+        "meta": [
+          {
+            "name": "description",
+            "content": "Denenmi\u015f, ekonomik, nefis ve pratik yemek tarifleri, p\u00fcf noktalar\u0131, videolar, g\u00fcld\u00fcr\u00fcrken yediren ve \u00f6\u011freten i\u00e7erikler, mekan \u00f6nerileri..."
+          },
+          {
+            "property": "og:site_name",
+            "content": "Yemek.com"
+          },
+          {
+            "property": "og:image",
+            "content": "https://cdn.yemek.com/mnresize/1200/630/uploads/2022/09/YemekCom_Site_Onizleme_1200x630.jpg"
+          },
+          {
+            "property": "og:locale",
+            "content": "tr_TR"
+          },
+          {
+            "property": "og:title",
+            "content": "Yemek.com - Pratik, Nefis ve Lezzetli Yemek Tarifleri"
+          },
+          {
+            "property": "og:description",
+            "content": "Denenmi\u015f, ekonomik, nefis ve pratik yemek tarifleri, p\u00fcf noktalar\u0131, videolar, g\u00fcld\u00fcr\u00fcrken yediren ve \u00f6\u011freten i\u00e7erikler, mekan \u00f6nerileri..."
+          },
+          {
+            "property": "og:card",
+            "content": "summary"
+          }
+        ]
+      }
+    }
+  },
+  "isFallback": false,
+  "dynamicIds": [
+    64085
+  ],
+  "gssp": true,
+  "appGip": true,
+  "scriptLoader": []
+}

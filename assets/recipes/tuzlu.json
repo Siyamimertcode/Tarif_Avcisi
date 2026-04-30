@@ -1,0 +1,267 @@
+{
+  "category": "Tuzlu",
+  "recipes": [
+    {
+      "id": "kisir",
+      "name": "Nar Ekşili Kısır",
+      "baseServings": 6,
+      "rating": 4.7,
+      "type": "Tuzlu",
+      "mealType": "Ara Öğün",
+      "category": "Salata & Meze",
+      "difficulty": "Kolay",
+      "prepTimeMinutes": 30,
+      "healthLabels": ["Düşük Kalorili"],
+      "imageUrl": "https://images.unsplash.com/photo-1585238341710-4d3ff484184d?auto=format&fit=crop&w=800&q=80",
+      "ingredients": {
+        "ince bulgur": {"amount": 2, "unit": "su bardağı"},
+        "kaynar su": {"amount": 1.5, "unit": "su bardağı"},
+        "domates salçası": {"amount": 2, "unit": "yemek kaşığı"},
+        "biber salçası": {"amount": 1, "unit": "yemek kaşığı"},
+        "nar ekşisi": {"amount": 3, "unit": "yemek kaşığı"},
+        "limon suyu": {"amount": 2, "unit": "yemek kaşığı"},
+        "zeytinyağı": {"amount": 4, "unit": "yemek kaşığı"},
+        "taze soğan": {"amount": 4, "unit": "dal"},
+        "maydanoz": {"amount": 0.5, "unit": "demet"},
+        "domates": {"amount": 2, "unit": "adet"},
+        "salatalık": {"amount": 1, "unit": "adet"},
+        "tuz": {"amount": 1.5, "unit": "tatlı kaşığı"},
+        "pul biber": {"amount": 1, "unit": "tatlı kaşığı"},
+        "kimyon": {"amount": 0.5, "unit": "tatlı kaşığı"}
+      },
+      "steps": [
+        {"description": "İnce bulguru geniş bir kaseye alın. Üzerine kaynar suyu dökün, kapağını kapatıp 15 dakika şişmesini bekleyin.", "actionType": "rest", "durationInSeconds": 900},
+        {"description": "Şişen bulgura domates ve biber salçasını, zeytinyağını ekleyip elinizle iyice yoğurun. Salçanın bulgura eşit dağılması önemlidir.", "actionType": "mix", "durationInSeconds": 180},
+        {"description": "Nar ekşisi, limon suyu, tuz, pul biber ve kimyonu ekleyip tekrar karıştırın.", "actionType": "mix"},
+        {"description": "Küçük küp doğranmış domates ve salatalığı, ince doğranmış taze soğan ve maydanozu ekleyin.", "actionType": "chop"},
+        {"description": "Tüm malzemeleri nazikçe karıştırın ve buzdolabında 30 dakika dinlendirip servis yapın.", "actionType": "mix"}
+      ],
+      "tips": [
+        "Bulguru şişirirken fazla su koymayın, lapa olmasın. Bulgur tam suyunu çekip parmaklarınızla dağılıyorsa doğru kıvamdadır.",
+        "Salçayı elinizle yoğurmak kısırın renginin homojen olmasını sağlar, kaşıkla karıştırmak aynı etkiyi vermez.",
+        "Yeşillikleri en son ekleyin, aksi halde yoğurma sırasında ezilip kısır bulamaç olur."
+      ]
+    },
+    {
+      "id": "tuzlu-kurabiye",
+      "name": "Tuzlu Kurabiye",
+      "baseServings": 30,
+      "rating": 4.5,
+      "type": "Tuzlu",
+      "mealType": "Ara Öğün",
+      "category": "Kurabiye & Hamur İşi",
+      "difficulty": "Kolay",
+      "prepTimeMinutes": 40,
+      "healthLabels": [],
+      "imageUrl": "https://images.unsplash.com/photo-1558961363-fa8fdf82db35?auto=format&fit=crop&w=800&q=80",
+      "ingredients": {
+        "un": {"amount": 2.5, "unit": "su bardağı"},
+        "tereyağı": {"amount": 125, "unit": "gram"},
+        "yumurta": {"amount": 1, "unit": "adet"},
+        "rendelenmiş kaşar": {"amount": 1, "unit": "su bardağı"},
+        "sıvı yağ": {"amount": 0.5, "unit": "su bardağı"},
+        "kabartma tozu": {"amount": 0.5, "unit": "paket"},
+        "tuz": {"amount": 1, "unit": "tatlı kaşığı"},
+        "çörek otu": {"amount": 1, "unit": "tatlı kaşığı"},
+        "susam": {"amount": 2, "unit": "yemek kaşığı"}
+      },
+      "steps": [
+        {"description": "Tereyağını oda sıcaklığında yumuşatın. Geniş bir kaseye tereyağı, sıvı yağ ve yumurtayı koyup iyice karıştırın.", "actionType": "mix", "durationInSeconds": 120},
+        {"description": "Rendelenmiş kaşar peynirini, tuzu ve çörek otunu ekleyip karıştırın.", "actionType": "mix"},
+        {"description": "Un ve kabartma tozunu eleyerek azar azar ekleyin. Ele yapışmayan yumuşak bir hamur elde edin.", "actionType": "mix", "durationInSeconds": 180},
+        {"description": "Hamurdan ceviz büyüklüğünde parçalar koparıp yuvarlayın. Yağlı kağıt serili tepsiye dizin ve üzerlerine hafifçe bastırarak şekil verin.", "actionType": "arrange"},
+        {"description": "Üzerlerine susam serpin. Önceden ısıtılmış 180 derece fırında üzerleri hafif kızarana kadar 18-20 dakika pişirin.", "actionType": "bake", "durationInSeconds": 1200}
+      ],
+      "tips": [
+        "Tereyağının oda sıcaklığında olması hamurun pürüzsüz olmasını sağlar, soğuk tereyağıyla topak topak olur.",
+        "Kaşar peyniri ne kadar lezzetli olursa kurabiye o kadar güzel olur, taze kaşar yerine eski kaşar tercih edin.",
+        "Fırından çıktığında yumuşak olabilir, soğudukça sertleşip gevrekleşecektir. Fırında fazla bırakmayın."
+      ]
+    },
+    {
+      "id": "mercimek-koftesi",
+      "name": "Mercimek Köftesi",
+      "baseServings": 8,
+      "rating": 4.8,
+      "type": "Tuzlu",
+      "mealType": "Ara Öğün",
+      "category": "Meze",
+      "difficulty": "Kolay",
+      "prepTimeMinutes": 40,
+      "healthLabels": ["Düşük Kalorili"],
+      "imageUrl": "https://images.unsplash.com/photo-1599487488170-d11ec9c172f0?auto=format&fit=crop&w=800&q=80",
+      "ingredients": {
+        "kırmızı mercimek": {"amount": 1, "unit": "su bardağı"},
+        "ince bulgur": {"amount": 1, "unit": "su bardağı"},
+        "kuru soğan": {"amount": 2, "unit": "adet"},
+        "taze soğan": {"amount": 4, "unit": "dal"},
+        "maydanoz": {"amount": 0.5, "unit": "demet"},
+        "domates salçası": {"amount": 2, "unit": "yemek kaşığı"},
+        "zeytinyağı": {"amount": 3, "unit": "yemek kaşığı"},
+        "tuz": {"amount": 1.5, "unit": "tatlı kaşığı"},
+        "kimyon": {"amount": 1, "unit": "tatlı kaşığı"},
+        "pul biber": {"amount": 1, "unit": "tatlı kaşığı"},
+        "su": {"amount": 2, "unit": "su bardağı"}
+      },
+      "steps": [
+        {"description": "Mercimekleri yıkayıp 2 su bardağı su ile tencereye alın. Kaynayıp mercimekler tamamen dağılana kadar pişirin.", "actionType": "boil", "durationInSeconds": 900},
+        {"description": "Dağılan mercimeklerin üzerine ince bulguru ekleyin, kapağını kapatıp ocağı kapayın. 15 dakika şişmeye bırakın.", "actionType": "rest", "durationInSeconds": 900},
+        {"description": "Ayrı bir tavada zeytinyağında ince doğranmış kuru soğanları kavurun. Domates salçasını ekleyip 2 dakika daha kavurun.", "actionType": "fry", "durationInSeconds": 300},
+        {"description": "Kavurduğunuz soğanlı karışımı mercimekli bulgura ekleyin. Tuz, kimyon ve pul biberi ilave edip elinizle iyice yoğurun.", "actionType": "mix", "durationInSeconds": 180},
+        {"description": "İnce doğranmış taze soğan ve maydanozu ekleyip son kez karıştırın. Köfte şekli verip servis yapın.", "actionType": "arrange"}
+      ],
+      "tips": [
+        "Mercimekler tamamen lapa kıvamına gelmelidir, az bile olsa bütün mercimek kalırsa köfte dağılır.",
+        "Bulguru sıcak mercimeğin üzerine ekleyip kapağı kapatmak şişmesini sağlar, ayrıca su eklemeyin.",
+        "Köfteleri şekillendirirken elinizi ıslak tutarsanız hamur yapışmaz ve şekil vermek kolaylaşır."
+      ]
+    },
+    {
+      "id": "sigara-boregi",
+      "name": "Çıtır Sigara Böreği",
+      "baseServings": 12,
+      "rating": 4.6,
+      "type": "Tuzlu",
+      "mealType": "Kahvaltılık",
+      "category": "Börek",
+      "difficulty": "Orta",
+      "prepTimeMinutes": 30,
+      "healthLabels": ["Yüksek Protein"],
+      "imageUrl": "https://images.unsplash.com/photo-1519864600265-abb23847ef2c?auto=format&fit=crop&w=800&q=80",
+      "ingredients": {
+        "yufka": {"amount": 4, "unit": "adet"},
+        "beyaz peynir": {"amount": 200, "unit": "gram"},
+        "maydanoz": {"amount": 0.5, "unit": "demet"},
+        "yumurta": {"amount": 1, "unit": "adet"},
+        "sıvı yağ": {"amount": 2, "unit": "su bardağı"},
+        "un": {"amount": 1, "unit": "yemek kaşığı"},
+        "su": {"amount": 2, "unit": "yemek kaşığı"}
+      },
+      "steps": [
+        {"description": "Peyniri çatalla iyice ezin. İnce doğranmış maydanozu ekleyip karıştırarak iç harç hazırlayın.", "actionType": "mix"},
+        {"description": "Un ve suyu karıştırarak yapıştırıcı hazırlayın. Yufkayı 4 eşit üçgene kesin.", "actionType": "chop"},
+        {"description": "Her üçgenin geniş kenarına bir miktar peynirli harç koyun. Alt kenarlarını katlayıp sıkıca sarın.", "actionType": "arrange"},
+        {"description": "Ucuna un-su karışımı sürerek yapışmasını sağlayın. Tüm börekleri bu şekilde sarın.", "actionType": "arrange"},
+        {"description": "Derin bir tavada yağı kızdırın. Börekleri kızgın yağda her tarafı altın rengi olana kadar kızartın.", "actionType": "fry", "durationInSeconds": 240}
+      ],
+      "tips": [
+        "Yufkaları keserken keskin bir bıçak kullanın, küt bıçak yufkayı yırtar ve börek sarılmaz.",
+        "Yağın sıcaklığını test etmek için küçük bir yufka parçası atın, hemen cızırdıyorsa yağ hazırdır.",
+        "Kızartma sırasında börekleri çok sık çevirmeyin, bir tarafı iyice kızarsın sonra diğer tarafa çevirin."
+      ]
+    },
+    {
+      "id": "patates-salatasi",
+      "name": "Yoğurtlu Patates Salatası",
+      "baseServings": 4,
+      "rating": 4.5,
+      "type": "Tuzlu",
+      "mealType": "Ara Öğün",
+      "category": "Salata & Meze",
+      "difficulty": "Kolay",
+      "prepTimeMinutes": 30,
+      "healthLabels": ["Düşük Kalorili"],
+      "imageUrl": "https://images.unsplash.com/photo-1518977956812-cd3dbadaaf31?auto=format&fit=crop&w=800&q=80",
+      "ingredients": {
+        "patates": {"amount": 4, "unit": "adet"},
+        "yoğurt": {"amount": 3, "unit": "yemek kaşığı"},
+        "mayonez": {"amount": 2, "unit": "yemek kaşığı"},
+        "kornişon turşu": {"amount": 4, "unit": "adet"},
+        "havuç": {"amount": 1, "unit": "adet"},
+        "taze soğan": {"amount": 2, "unit": "dal"},
+        "tuz": {"amount": 1, "unit": "tatlı kaşığı"},
+        "karabiber": {"amount": 0.5, "unit": "tatlı kaşığı"},
+        "dereotu": {"amount": 3, "unit": "dal"}
+      },
+      "steps": [
+        {"description": "Patatesleri ve havucu kabuklu olarak haşlayın. Bıçak kolayca giriyorsa piştir.", "actionType": "boil", "durationInSeconds": 1200},
+        {"description": "Haşlanan sebzeleri soğumaya bırakın. Ilıyınca kabuklarını soyup küp küp doğrayın.", "actionType": "chop"},
+        {"description": "Ayrı bir kasede yoğurt ve mayonezi karıştırın. Tuz ve karabiberi ekleyin.", "actionType": "mix"},
+        {"description": "Küp doğranmış patatesleri, havucu, ince doğranmış turşuları ve taze soğanları sosun içine ekleyin.", "actionType": "mix"},
+        {"description": "Nazikçe karıştırıp üzerine dereotu serpiştirerek buzdolabında 1 saat dinlendirip servis yapın.", "actionType": "sprinkle"}
+      ],
+      "tips": [
+        "Patatesleri sıcakken doğramayın, dağılır. Tamamen soğumasını veya en azından ılımasını bekleyin.",
+        "Sosu çok sıcak patatesin üzerine dökerseniz yoğurt akar ve salata sulu olur.",
+        "Dinlendirmek salatanın tatların birbirine geçmesini sağlar, acele etmeden buzdolabında bekletin."
+      ]
+    },
+    {
+      "id": "akdeniz-salatasi",
+      "name": "Taze Akdeniz Salatası",
+      "baseServings": 2,
+      "rating": 4.5,
+      "type": "Tuzlu",
+      "mealType": "Ara Öğün",
+      "category": "Salata & Meze",
+      "difficulty": "Kolay",
+      "prepTimeMinutes": 10,
+      "healthLabels": ["Düşük Kalorili", "Diyet"],
+      "imageUrl": "https://images.unsplash.com/photo-1540420773420-3366772f4999?auto=format&fit=crop&w=800&q=80",
+      "ingredients": {
+        "kıvırcık marul": {"amount": 0.5, "unit": "demet"},
+        "cherry domates": {"amount": 10, "unit": "adet"},
+        "salatalık": {"amount": 2, "unit": "adet"},
+        "kırmızı soğan": {"amount": 0.5, "unit": "adet"},
+        "siyah zeytin": {"amount": 10, "unit": "adet"},
+        "beyaz peynir": {"amount": 100, "unit": "gram"},
+        "sızma zeytinyağı": {"amount": 3, "unit": "yemek kaşığı"},
+        "limon suyu": {"amount": 2, "unit": "yemek kaşığı"},
+        "tuz": {"amount": 1, "unit": "tatlı kaşığı"},
+        "kuru kekik": {"amount": 1, "unit": "tatlı kaşığı"}
+      },
+      "steps": [
+        {"description": "Yeşillikleri bol suyla yıkayıp kurutun ve iri parçalar halinde elinizle kopararak salata kasesine alın.", "actionType": "chop"},
+        {"description": "Cherry domatesleri ikiye, salatalıkları halka şeklinde doğrayın.", "actionType": "chop"},
+        {"description": "Kırmızı soğanı ince ince doğrayıp ekleyin. Zeytinleri ve küp doğranmış peyniri ilave edin.", "actionType": "chop"},
+        {"description": "Küçük bir kavanozda zeytinyağı, limon suyu, tuz ve kekiği iyice çalkalayarak sos hazırlayın.", "actionType": "mix"},
+        {"description": "Servis yapmadan hemen önce sosu salatanın üzerinde gezdirip narince harmanlayın.", "actionType": "mix"}
+      ],
+      "tips": [
+        "Yeşillikleri bıçakla kesmek yerine elinizle koparmak vitaminleri korur ve daha geç kararmasını sağlar.",
+        "Salata sosunu her zaman en son, servise çıkmadan hemen önce dökün, böylece yeşillikler pörsümez.",
+        "Kırmızı soğanın acısını almak için doğradıktan sonra 5 dakika tuzlu soğuk suda bekletebilirsiniz."
+      ]
+    },
+    {
+      "id": "etsiz-cig-kofte",
+      "name": "Etsiz Çiğ Köfte",
+      "baseServings": 8,
+      "rating": 4.8,
+      "type": "Tuzlu",
+      "mealType": "Ara Öğün",
+      "category": "Meze",
+      "difficulty": "Orta",
+      "prepTimeMinutes": 45,
+      "healthLabels": ["Düşük Kalorili"],
+      "imageUrl": "https://images.unsplash.com/photo-1603360946369-dc9bb6258143?auto=format&fit=crop&w=800&q=80",
+      "ingredients": {
+        "ince bulgur": {"amount": 2, "unit": "su bardağı"},
+        "domates salçası": {"amount": 3, "unit": "yemek kaşığı"},
+        "biber salçası": {"amount": 2, "unit": "yemek kaşığı"},
+        "kuru soğan": {"amount": 2, "unit": "adet"},
+        "zeytinyağı": {"amount": 4, "unit": "yemek kaşığı"},
+        "nar ekşisi": {"amount": 3, "unit": "yemek kaşığı"},
+        "limon suyu": {"amount": 2, "unit": "yemek kaşığı"},
+        "isot": {"amount": 1, "unit": "tatlı kaşığı"},
+        "kimyon": {"amount": 1, "unit": "tatlı kaşığı"},
+        "pul biber": {"amount": 2, "unit": "tatlı kaşığı"},
+        "tuz": {"amount": 1.5, "unit": "tatlı kaşığı"},
+        "taze soğan": {"amount": 4, "unit": "dal"},
+        "marul": {"amount": 1, "unit": "demet"}
+      },
+      "steps": [
+        {"description": "İnce bulguru geniş bir kaseye alıp üzerine 1 su bardağı kaynar su dökün. Kapağını kapatıp 20 dakika şişmeye bırakın.", "actionType": "rest", "durationInSeconds": 1200},
+        {"description": "Kuru soğanları rendeleyin veya robottan geçirin. Suyunu sıkmadan bulgura ekleyin.", "actionType": "grate"},
+        {"description": "Domates salçası, biber salçası, zeytinyağı, nar ekşisi, limon suyu ve tüm baharatları ekleyin.", "actionType": "add"},
+        {"description": "En az 15 dakika boyunca elinizle yoğurun. Hamur pürüzsüz, parlak ve ele yapışmaz hale gelmelidir.", "actionType": "mix", "durationInSeconds": 900},
+        {"description": "İnce doğranmış taze soğanı ekleyip son kez karıştırın. Marul yapraklarının üzerine şekil vererek servis yapın.", "actionType": "arrange"}
+      ],
+      "tips": [
+        "Çiğ köfteyi yoğururken sabırlı olun, en az 15 dakika yoğurmak kıvamın düzgün olmasını sağlar.",
+        "Soğanı rendelemek ve suyuyla birlikte eklemek çiğ köfteye nem verir ve daha kolay şekillenir.",
+        "Servis ederken nar ekşisi, limon ve marul ile sunmak geleneksel ve en lezzetli sunumdur."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,159 @@
+{
+  "category": "İçecek",
+  "recipes": [
+    {
+      "id": "turk-kahvesi",
+      "name": "Geleneksel Türk Kahvesi",
+      "baseServings": 2,
+      "rating": 4.9,
+      "type": "İçecek",
+      "mealType": "Ara Öğün",
+      "category": "Sıcak İçecek",
+      "difficulty": "Orta",
+      "prepTimeMinutes": 10,
+      "healthLabels": [],
+      "imageUrl": "https://images.unsplash.com/photo-1514432324607-a09d9b4aefda?auto=format&fit=crop&w=800&q=80",
+      "ingredients": {
+        "türk kahvesi": {"amount": 2, "unit": "tatlı kaşığı"},
+        "su": {"amount": 2, "unit": "fincan"},
+        "toz şeker": {"amount": 2, "unit": "tatlı kaşığı"}
+      },
+      "steps": [
+        {"description": "Cezveye fincan ile soğuk suyu ölçerek koyun. Her fincan için 1 tatlı kaşığı kahve ekleyin.", "actionType": "pour"},
+        {"description": "İsteğe göre şekeri ekleyin ve karıştırın. Ocağı kısık ateşe ayarlayın.", "actionType": "mix"},
+        {"description": "Kahveyi kısık ateşte yavaş yavaş ısıtın. Kesinlikle karıştırmayın, köpüğün oluşmasını bekleyin.", "actionType": "boil", "durationInSeconds": 240},
+        {"description": "Köpük yükselmeye başlayınca cezveden bir kaşık köpüğü fincanlara paylaştırın.", "actionType": "pour"},
+        {"description": "Cezveyi tekrar ateşe koyun, bir kez daha köpürünce fincanlara yavaşça dökün.", "actionType": "pour"}
+      ],
+      "tips": [
+        "Türk kahvesi asla kaynatılmaz, sadece köpürtülür. Kaynama noktasına gelmeden hemen önce ocaktan alınmalıdır.",
+        "Soğuk su ile başlamak kahvenin aromasının yavaş yavaş açılmasını sağlar, sıcak su kullanmayın.",
+        "Kahveyi servis etmeden önce yanında mutlaka bir bardak su ikram edin, bu gelenek damak temizliği içindir."
+      ]
+    },
+    {
+      "id": "sahlep",
+      "name": "Sıcak Sahlep",
+      "baseServings": 2,
+      "rating": 4.7,
+      "type": "İçecek",
+      "mealType": "Ara Öğün",
+      "category": "Sıcak İçecek",
+      "difficulty": "Kolay",
+      "prepTimeMinutes": 10,
+      "healthLabels": [],
+      "imageUrl": "https://images.unsplash.com/photo-1544787219-7f47ccb76574?auto=format&fit=crop&w=800&q=80",
+      "ingredients": {
+        "süt": {"amount": 2, "unit": "su bardağı"},
+        "sahlep tozu": {"amount": 2, "unit": "tatlı kaşığı"},
+        "toz şeker": {"amount": 2, "unit": "tatlı kaşığı"},
+        "tarçın": {"amount": 0.5, "unit": "tatlı kaşığı"}
+      },
+      "steps": [
+        {"description": "Sütü küçük bir tencereye alın ve orta ateşte ılıtmaya başlayın.", "actionType": "boil", "durationInSeconds": 120},
+        {"description": "Sahlep tozunu ve şekeri az miktarda soğuk sütte eritin, topak kalmamasına dikkat edin.", "actionType": "mix"},
+        {"description": "Ilıyan süte sahlep karışımını azar azar ekleyerek sürekli çırpın.", "actionType": "whisk", "durationInSeconds": 180},
+        {"description": "Koyulaşıp kıvam alana kadar kısık ateşte karıştırmaya devam edin.", "actionType": "mix", "durationInSeconds": 180},
+        {"description": "Fincanlara paylaştırıp üzerine tarçın serperek sıcak servis yapın.", "actionType": "sprinkle"}
+      ],
+      "tips": [
+        "Sahlep tozunu direkt sıcak süte eklerseniz topaklanır. Mutlaka az soğuk sütte eritip sonra ekleyin.",
+        "Kısık ateşte sürekli karıştırmak kıvam almasının ve dibinin tutmamasının tek yoludur.",
+        "Sahlep soğudukça koyulaşır, bu yüzden çok koyu yapmayın, biraz akışkan kaldığında ocaktan alın."
+      ]
+    },
+    {
+      "id": "limonata",
+      "name": "Ev Yapımı Limonata",
+      "baseServings": 4,
+      "rating": 4.9,
+      "type": "İçecek",
+      "mealType": "Ara Öğün",
+      "category": "Soğuk İçecek",
+      "difficulty": "Kolay",
+      "prepTimeMinutes": 10,
+      "healthLabels": ["Düşük Kalorili"],
+      "imageUrl": "https://images.unsplash.com/photo-1621263764928-df1444c5e859?auto=format&fit=crop&w=800&q=80",
+      "ingredients": {
+        "limon": {"amount": 4, "unit": "adet"},
+        "toz şeker": {"amount": 4, "unit": "yemek kaşığı"},
+        "su": {"amount": 1, "unit": "litre"},
+        "taze nane": {"amount": 5, "unit": "yaprak"},
+        "buz": {"amount": 1, "unit": "su bardağı"}
+      },
+      "steps": [
+        {"description": "Limonların kabuklarını beyaz kısımlarına girmeden ince ince rendeleyin.", "actionType": "grate"},
+        {"description": "Rendelenmiş limon kabuklarını ve şekeri bir kasede elinizle iyice ovarak aromanın çıkmasını sağlayın.", "actionType": "mix", "durationInSeconds": 120},
+        {"description": "Limonların suyunu sıkın ve şekerli kabuk karışımına ekleyin.", "actionType": "squeeze"},
+        {"description": "Üzerine soğuk suyu ilave edip şeker tamamen eriyene kadar karıştırın.", "actionType": "pour"},
+        {"description": "Karışımı ince bir süzgeçten geçirerek sürahiye alın. Buz ve taze nane yapraklarıyla servis yapın.", "actionType": "strain"}
+      ],
+      "tips": [
+        "Limon kabuklarını şekerle ovalamak limonata aromasını iki katına çıkarır, bu adımı atlamamaya özen gösterin.",
+        "Kabukların beyaz kısmını rendelerseniz limonatanız acılaşır, sadece sarı kısmı rendeleyin.",
+        "Limonatayı en az 1 saat buzdolabında dinlendirirseniz tatlar birbirine daha iyi karışır."
+      ]
+    },
+    {
+      "id": "cilekli-smoothie",
+      "name": "Çilekli Muzlu Smoothie",
+      "baseServings": 2,
+      "rating": 4.6,
+      "type": "İçecek",
+      "mealType": "Kahvaltılık",
+      "category": "Soğuk İçecek",
+      "difficulty": "Kolay",
+      "prepTimeMinutes": 5,
+      "healthLabels": ["Düşük Kalorili", "Diyet"],
+      "imageUrl": "https://images.unsplash.com/photo-1553530666-ba11a7da3888?auto=format&fit=crop&w=800&q=80",
+      "ingredients": {
+        "çilek": {"amount": 10, "unit": "adet"},
+        "muz": {"amount": 1, "unit": "adet"},
+        "yoğurt": {"amount": 0.5, "unit": "su bardağı"},
+        "süt": {"amount": 0.5, "unit": "su bardağı"},
+        "bal": {"amount": 1, "unit": "yemek kaşığı"}
+      },
+      "steps": [
+        {"description": "Çilekleri yıkayıp saplarını koparın. Muzu dilimleyin.", "actionType": "chop"},
+        {"description": "Tüm malzemeleri blender'a koyun: çilek, muz, yoğurt, süt ve bal.", "actionType": "add"},
+        {"description": "Pürüzsüz bir kıvam alana kadar yaklaşık 1 dakika blender'da çekin.", "actionType": "mix", "durationInSeconds": 60},
+        {"description": "Bardaklara paylaştırın ve isterseniz üzerine çilek dilimi ile süsleyerek servis yapın.", "actionType": "pour"}
+      ],
+      "tips": [
+        "Dondurulmuş meyve kullanırsanız smoothie daha koyu ve dondurma kıvamında olur, buz eklemenize gerek kalmaz.",
+        "Bal yerine hurma kullanarak daha doğal bir tatlandırıcı tercih edebilirsiniz.",
+        "Smoothie'yi hazırladıktan hemen sonra için, bekledikçe rengi koyulaşır ve kıvamı değişir."
+      ]
+    },
+    {
+      "id": "turk-cayi",
+      "name": "Demlikle Türk Çayı",
+      "baseServings": 6,
+      "rating": 4.8,
+      "type": "İçecek",
+      "mealType": "Ara Öğün",
+      "category": "Sıcak İçecek",
+      "difficulty": "Kolay",
+      "prepTimeMinutes": 20,
+      "healthLabels": [],
+      "imageUrl": "https://images.unsplash.com/photo-1576092768241-dec231879fc3?auto=format&fit=crop&w=800&q=80",
+      "ingredients": {
+        "çay": {"amount": 3, "unit": "yemek kaşığı"},
+        "kaynar su": {"amount": 1, "unit": "litre"},
+        "sıcak su": {"amount": 1, "unit": "su bardağı"}
+      },
+      "steps": [
+        {"description": "Çaydanlığın alt kısmına suyu doldurup kaynatın.", "actionType": "boil", "durationInSeconds": 300},
+        {"description": "Üst demliğe çay yapraklarını koyun. Üzerine az miktarda kaynar su döküp çayı yıkayın ve bu suyu dökün.", "actionType": "pour"},
+        {"description": "Kaynar suyu demliğe doldurun. Çaydanlığı kısık ateşe oturtun.", "actionType": "pour"},
+        {"description": "Kısık ateşte 15 dakika demlenmeye bırakın. Kapağı kapalı olsun.", "actionType": "rest", "durationInSeconds": 900},
+        {"description": "İnce belli bardaklara önce demliğin çayından koyun, üzerine çaydanlıktan kaynar su ekleyerek açıklığını ayarlayın.", "actionType": "pour"}
+      ],
+      "tips": [
+        "Çayı yıkamak ilk demlikteki tozu ve acılığı alır, çayınız çok daha berrak ve lezzetli olur.",
+        "Demleme sırasında ateş çok kısık olmalı, çay fokurdayarak kaynarsa acılaşır.",
+        "İyi bir Türk çayının rengi tavşan kanı olarak tabir edilen koyu kırmızı renkte olmalıdır."
+      ]
+    }
+  ]
+}

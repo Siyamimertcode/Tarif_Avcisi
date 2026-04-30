@@ -1,0 +1,441 @@
+{
+  "category": "Çorba",
+  "recipes": [
+    {
+      "id": "mercimek-corbasi",
+      "name": "Lokanta Usulü Mercimek Çorbası",
+      "baseServings": 4,
+      "rating": 4.8,
+      "type": "Çorba",
+      "mealType": "Akşam Yemeği",
+      "category": "Bakliyat Çorbası",
+      "difficulty": "Kolay",
+      "prepTimeMinutes": 40,
+      "healthLabels": [
+        "Düşük Kalorili"
+      ],
+      "imageUrl": "https://images.unsplash.com/photo-1547592166-23ac45744acd?auto=format&fit=crop&w=800&q=80",
+      "ingredients": {
+        "kırmızı mercimek": {
+          "amount": 1.5,
+          "unit": "su bardağı"
+        },
+        "kuru soğan": {
+          "amount": 1,
+          "unit": "adet"
+        },
+        "havuç": {
+          "amount": 1,
+          "unit": "adet"
+        },
+        "patates": {
+          "amount": 1,
+          "unit": "adet"
+        },
+        "tereyağı": {
+          "amount": 2,
+          "unit": "yemek kaşığı"
+        },
+        "sıvı yağ": {
+          "amount": 2,
+          "unit": "yemek kaşığı"
+        },
+        "un": {
+          "amount": 1,
+          "unit": "yemek kaşığı"
+        },
+        "sıcak su": {
+          "amount": 6,
+          "unit": "su bardağı"
+        },
+        "tuz": {
+          "amount": 1.5,
+          "unit": "tatlı kaşığı"
+        },
+        "kimyon": {
+          "amount": 0.5,
+          "unit": "tatlı kaşığı"
+        }
+      },
+      "steps": [
+        {
+          "description": "Geniş bir tencerede sıvı yağı ve 1 yemek kaşığı tereyağını eritin. İri doğradığınız kuru soğanı hafif pembeleşene kadar kavurun.",
+          "actionType": "fry",
+          "durationInSeconds": 180
+        },
+        {
+          "description": "Unu ekleyip kokusu çıkana kadar yaklaşık 2 dakika kavurmaya devam edin.",
+          "actionType": "fry",
+          "durationInSeconds": 120
+        },
+        {
+          "description": "İri doğranmış havuç ve patatesi ilave edip 3 dakika daha soteleyin.",
+          "actionType": "fry",
+          "durationInSeconds": 180
+        },
+        {
+          "description": "Bol suda yıkayıp süzdüğünüz kırmızı mercimekleri tencereye alın. Sıcak suyu ekleyin.",
+          "actionType": "boil"
+        },
+        {
+          "description": "Tuz ve kimyonu ilave ettikten sonra kapağını kapatıp sebzeler ve mercimekler tamamen yumuşayana kadar kısık ateşte pişirin.",
+          "actionType": "boil",
+          "durationInSeconds": 1200
+        },
+        {
+          "description": "Pürüzsüz bir kıvam alana kadar blenderdan geçirin. Kalan tereyağında kızdırılmış toz biber ile servis yapın.",
+          "actionType": "mix"
+        }
+      ],
+      "tips": [
+        "Lokanta usulü kıvamın sırrı un kavurmaktır. Unu kavururken yakmamaya özen gösterin, aksi halde çorba acı bir tat alır.",
+        "Tavuk suyu veya et suyu kullanmak çorbanın lezzetini tamamen değiştirir, sade su yerine mutlaka deneyin.",
+        "Kimyon mercimeğin gazını alır ve çorbaya çok yakışır, ancak fazla koyarsanız tadı acılaşabilir."
+      ]
+    },
+    {
+      "id": "domates-corbasi",
+      "name": "Kremalı Domates Çorbası",
+      "baseServings": 4,
+      "rating": 4.6,
+      "type": "Çorba",
+      "mealType": "Öğle Yemeği",
+      "category": "Sebze Çorbası",
+      "difficulty": "Kolay",
+      "prepTimeMinutes": 30,
+      "healthLabels": [
+        "Düşük Kalorili"
+      ],
+      "imageUrl": "https://images.unsplash.com/photo-1588566565463-180a5b2090d2?auto=format&fit=crop&w=800&q=80",
+      "ingredients": {
+        "olgun domates": {
+          "amount": 6,
+          "unit": "adet"
+        },
+        "kuru soğan": {
+          "amount": 1,
+          "unit": "adet"
+        },
+        "sarımsak": {
+          "amount": 2,
+          "unit": "diş"
+        },
+        "tereyağı": {
+          "amount": 2,
+          "unit": "yemek kaşığı"
+        },
+        "un": {
+          "amount": 1,
+          "unit": "yemek kaşığı"
+        },
+        "süt": {
+          "amount": 1,
+          "unit": "su bardağı"
+        },
+        "sıcak su": {
+          "amount": 3,
+          "unit": "su bardağı"
+        },
+        "tuz": {
+          "amount": 1,
+          "unit": "tatlı kaşığı"
+        },
+        "karabiber": {
+          "amount": 0.5,
+          "unit": "tatlı kaşığı"
+        },
+        "kuru fesleğen": {
+          "amount": 1,
+          "unit": "tatlı kaşığı"
+        }
+      },
+      "steps": [
+        {
+          "description": "Domateslerin kabuklarını soyun: üzerlerine çapraz çizik atıp kaynar suya 1 dakika batırın, soğuk suya alarak kabuklarını kolayca soyun.",
+          "actionType": "boil",
+          "durationInSeconds": 60
+        },
+        {
+          "description": "Tencerede tereyağını eritin. İnce doğranmış soğan ve sarımsağı 3-4 dakika pembeleşene kadar kavurun.",
+          "actionType": "fry",
+          "durationInSeconds": 240
+        },
+        {
+          "description": "Unu ekleyip 1 dakika kavurduktan sonra küp doğranmış domatesleri ilave edin. 5 dakika karıştırarak pişirin.",
+          "actionType": "fry",
+          "durationInSeconds": 360
+        },
+        {
+          "description": "Sıcak suyu ekleyin, kaynayınca kısık ateşte 15 dakika pişirin.",
+          "actionType": "boil",
+          "durationInSeconds": 900
+        },
+        {
+          "description": "Blenderdan geçirip pürüzsüz hale getirin. Sütü, tuzu, karabiberi ve fesleğeni ekleyip 3 dakika daha kaynatın.",
+          "actionType": "mix",
+          "durationInSeconds": 180
+        }
+      ],
+      "tips": [
+        "Domateslerin kabukları soyulmadan pişirilirse çorbada istenmeyen parçalar kalır, mutlaka kabuklarını soyun.",
+        "Sütü çorbaya eklerken çorbanın çok sıcak olmamasına dikkat edin, yoksa süt kesebilir.",
+        "Servis sırasında üzerine kruton ve taze fesleğen eklerseniz hem görsel hem lezzet olarak çok fark yaratır."
+      ]
+    },
+    {
+      "id": "ezogelin-corbasi",
+      "name": "Ezogelin Çorbası",
+      "baseServings": 4,
+      "rating": 4.7,
+      "type": "Çorba",
+      "mealType": "Akşam Yemeği",
+      "category": "Bakliyat Çorbası",
+      "difficulty": "Kolay",
+      "prepTimeMinutes": 35,
+      "healthLabels": [
+        "Düşük Kalorili",
+        "Yüksek Protein"
+      ],
+      "imageUrl": "https://images.unsplash.com/photo-1604152135912-04a022e23696?auto=format&fit=crop&w=800&q=80",
+      "ingredients": {
+        "kırmızı mercimek": {
+          "amount": 1,
+          "unit": "su bardağı"
+        },
+        "bulgur": {
+          "amount": 0.5,
+          "unit": "su bardağı"
+        },
+        "pirinç": {
+          "amount": 2,
+          "unit": "yemek kaşığı"
+        },
+        "kuru soğan": {
+          "amount": 1,
+          "unit": "adet"
+        },
+        "domates salçası": {
+          "amount": 1,
+          "unit": "yemek kaşığı"
+        },
+        "biber salçası": {
+          "amount": 1,
+          "unit": "yemek kaşığı"
+        },
+        "tereyağı": {
+          "amount": 2,
+          "unit": "yemek kaşığı"
+        },
+        "sıcak su": {
+          "amount": 7,
+          "unit": "su bardağı"
+        },
+        "nane": {
+          "amount": 1,
+          "unit": "tatlı kaşığı"
+        },
+        "pul biber": {
+          "amount": 1,
+          "unit": "tatlı kaşığı"
+        },
+        "tuz": {
+          "amount": 1.5,
+          "unit": "tatlı kaşığı"
+        }
+      },
+      "steps": [
+        {
+          "description": "Mercimek, bulgur ve pirinci bol suda yıkayıp süzün.",
+          "actionType": "mix"
+        },
+        {
+          "description": "Tencerede tereyağını eritip ince doğranmış soğanı pembeleşene kadar kavurun.",
+          "actionType": "fry",
+          "durationInSeconds": 180
+        },
+        {
+          "description": "Domates ve biber salçalarını ekleyip 1-2 dakika kavurun. Salçanın kokusu çıksın.",
+          "actionType": "fry",
+          "durationInSeconds": 120
+        },
+        {
+          "description": "Yıkadığınız mercimek, bulgur ve pirinci tencereye alın. Sıcak suyu ekleyin.",
+          "actionType": "boil"
+        },
+        {
+          "description": "Kaynamaya başlayınca kısık ateşte mercimekler dağılıp bulgur yumuşayana kadar yaklaşık 25 dakika pişirin. Ara ara karıştırın.",
+          "actionType": "boil",
+          "durationInSeconds": 1500
+        },
+        {
+          "description": "Tuz, nane ve pul biberi ekleyip karıştırın. 2-3 dakika daha kaynatıp servis yapın.",
+          "actionType": "mix",
+          "durationInSeconds": 180
+        }
+      ],
+      "tips": [
+        "Ezogelin çorbasının kıvamı koyu olmalıdır. Çok sulu kalırsa biraz daha kaynatarak kıvam almasını sağlayın.",
+        "Salçayı kavururken dikkatli olun, yanmaması için sürekli karıştırın, yoksa çorbaya acı bir tat verir.",
+        "Servis ederken üzerine kuru nane ve tereyağında kızdırılmış pul biber gezdirmek geleneksel sunumdur."
+      ]
+    },
+    {
+      "id": "yayla-corbasi",
+      "name": "Yayla Çorbası",
+      "baseServings": 4,
+      "rating": 4.5,
+      "type": "Çorba",
+      "mealType": "Öğle Yemeği",
+      "category": "Yoğurtlu Çorba",
+      "difficulty": "Orta",
+      "prepTimeMinutes": 35,
+      "healthLabels": [
+        "Yüksek Protein"
+      ],
+      "imageUrl": "https://images.unsplash.com/photo-1594756202469-9ff9799b2e4e?auto=format&fit=crop&w=800&q=80",
+      "ingredients": {
+        "yoğurt": {
+          "amount": 2,
+          "unit": "su bardağı"
+        },
+        "pirinç": {
+          "amount": 0.5,
+          "unit": "su bardağı"
+        },
+        "yumurta": {
+          "amount": 1,
+          "unit": "adet"
+        },
+        "un": {
+          "amount": 1,
+          "unit": "yemek kaşığı"
+        },
+        "su": {
+          "amount": 6,
+          "unit": "su bardağı"
+        },
+        "tereyağı": {
+          "amount": 2,
+          "unit": "yemek kaşığı"
+        },
+        "kuru nane": {
+          "amount": 1,
+          "unit": "tatlı kaşığı"
+        },
+        "tuz": {
+          "amount": 1.5,
+          "unit": "tatlı kaşığı"
+        }
+      },
+      "steps": [
+        {
+          "description": "Pirinci bol suda yıkayıp tencereye alın. 4 su bardağı su ekleyip pirinçler yumuşayana kadar haşlayın.",
+          "actionType": "boil",
+          "durationInSeconds": 900
+        },
+        {
+          "description": "Ayrı bir kasede yoğurt, yumurta ve unu iyice çırpın. Topak kalmamalıdır.",
+          "actionType": "whisk",
+          "durationInSeconds": 120
+        },
+        {
+          "description": "Yoğurt karışımına tenceredeki sıcak sudan bir kepçe alıp azar azar ekleyerek ılıştırın. Bu yoğurdun kesilmesini önler.",
+          "actionType": "mix"
+        },
+        {
+          "description": "Ilıştırılmış yoğurt karışımını tencereye ince ince dökerek sürekli karıştırın.",
+          "actionType": "pour"
+        },
+        {
+          "description": "Kısık ateşte sürekli karıştırarak kaynama noktasına getirin. 5-10 dakika kaynatın.",
+          "actionType": "boil",
+          "durationInSeconds": 600
+        },
+        {
+          "description": "Ayrı bir tavada tereyağını eritip kuru naneyi ekleyin. Tereyağlı naneyi çorbanın üzerine gezdirerek servis yapın.",
+          "actionType": "fry",
+          "durationInSeconds": 60
+        }
+      ],
+      "tips": [
+        "Yoğurdu kesinlikle ılıştırmadan tencereye eklemeyin, sıcak farkıyla yoğurt keser ve çorba taneli olur.",
+        "Çorbayı karıştırırken hep aynı yöne doğru karıştırmak yoğurdun kesilme riskini azaltır.",
+        "Naneyi tereyağında çok az kavurun, nane yanarsa acılaşır. Tereyağı eriyip nane kokusu çıkınca hemen ocaktan alın."
+      ]
+    },
+    {
+      "id": "tarhana-corbasi",
+      "name": "Tarhana Çorbası",
+      "baseServings": 4,
+      "rating": 4.7,
+      "type": "Çorba",
+      "mealType": "Kahvaltılık",
+      "category": "Geleneksel Çorba",
+      "difficulty": "Kolay",
+      "prepTimeMinutes": 20,
+      "healthLabels": [],
+      "imageUrl": "https://images.unsplash.com/photo-1583608564477-0dd9217e8c8f?auto=format&fit=crop&w=800&q=80",
+      "ingredients": {
+        "tarhana": {
+          "amount": 4,
+          "unit": "yemek kaşığı"
+        },
+        "su": {
+          "amount": 5,
+          "unit": "su bardağı"
+        },
+        "domates salçası": {
+          "amount": 1,
+          "unit": "tatlı kaşığı"
+        },
+        "tereyağı": {
+          "amount": 1,
+          "unit": "yemek kaşığı"
+        },
+        "tuz": {
+          "amount": 1,
+          "unit": "tatlı kaşığı"
+        },
+        "kuru nane": {
+          "amount": 0.5,
+          "unit": "tatlı kaşığı"
+        },
+        "pul biber": {
+          "amount": 0.5,
+          "unit": "tatlı kaşığı"
+        }
+      },
+      "steps": [
+        {
+          "description": "Tarhanayı 1 su bardağı soğuk suda iyice ezin ve topak kalmayacak şekilde çözün.",
+          "actionType": "mix",
+          "durationInSeconds": 120
+        },
+        {
+          "description": "Tencereye kalan suyu koyup kaynatın. Kaynayan suya çözülmüş tarhana karışımını azar azar ekleyerek sürekli karıştırın.",
+          "actionType": "pour"
+        },
+        {
+          "description": "Domates salçasını ekleyin. Kısık ateşte sürekli karıştırarak 10-12 dakika pişirin.",
+          "actionType": "boil",
+          "durationInSeconds": 720
+        },
+        {
+          "description": "Tuz, nane ve pul biberi ilave edin. 2-3 dakika daha kaynatın.",
+          "actionType": "mix",
+          "durationInSeconds": 180
+        },
+        {
+          "description": "Tereyağını küçük bir tavada eritip çorbanın üzerine gezdirerek sıcak servis yapın.",
+          "actionType": "fry",
+          "durationInSeconds": 60
+        }
+      ],
+      "tips": [
+        "Tarhana soğuk suda iyice çözülmeden tencereye eklenirse topak topak kalır ve bir daha çözülmez.",
+        "Pişirirken sürekli karıştırmak hem topaklanmayı önler hem de çorbanın dibinin tutmasını engeller.",
+        "Yanında mutlaka limon dilimi ile servis yapın, limon tarhananın lezzetini tamamlar."
+      ]
+    }
+  ]
+}

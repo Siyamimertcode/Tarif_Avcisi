@@ -1,0 +1,1264 @@
+{
+  "category": "Ana Yemek",
+  "recipes": [
+    {
+      "id": "penne-arabiata",
+      "name": "Penne Arabiata",
+      "baseServings": 2,
+      "rating": 4.7,
+      "type": "Ana Yemek",
+      "mealType": "Öğle Yemeği",
+      "category": "Makarna",
+      "difficulty": "Orta",
+      "prepTimeMinutes": 20,
+      "healthLabels": [],
+      "imageUrl": "https://images.unsplash.com/photo-1563379926898-05f4575a45d8?auto=format&fit=crop&w=800&q=80",
+      "ingredients": {
+        "penne makarna": {
+          "amount": 250,
+          "unit": "gram"
+        },
+        "domates sosu": {
+          "amount": 1.5,
+          "unit": "su bardağı"
+        },
+        "sarımsak": {
+          "amount": 3,
+          "unit": "diş"
+        },
+        "zeytinyağı": {
+          "amount": 3,
+          "unit": "yemek kaşığı"
+        },
+        "pul biber": {
+          "amount": 1,
+          "unit": "tatlı kaşığı"
+        },
+        "taze fesleğen": {
+          "amount": 4,
+          "unit": "yaprak"
+        },
+        "parmesan": {
+          "amount": 2,
+          "unit": "yemek kaşığı"
+        },
+        "tuz": {
+          "amount": 1,
+          "unit": "tatlı kaşığı"
+        }
+      },
+      "steps": [
+        {
+          "description": "Makarnayı bol tuzlu kaynar suda al dente olacak şekilde haşlayın.",
+          "actionType": "boil",
+          "durationInSeconds": 600
+        },
+        {
+          "description": "Zeytinyağında dilimlenmiş sarımsakları ve pul biberi hafifçe soteleyin.",
+          "actionType": "fry",
+          "durationInSeconds": 120
+        },
+        {
+          "description": "Sarımsaklar pembeleşince domates sosunu ekleyin. Koyulaşana kadar kaynatın.",
+          "actionType": "boil",
+          "durationInSeconds": 300
+        },
+        {
+          "description": "Süzülen makarnayı sosa ekleyin, birkaç dakika çevirin.",
+          "actionType": "mix",
+          "durationInSeconds": 120
+        },
+        {
+          "description": "Taze fesleğen ve parmesan ile servis yapın.",
+          "actionType": "sprinkle"
+        }
+      ],
+      "tips": [
+        "Makarna suyundan yarım kepçe ayırıp sosa eklerseniz makarna sosu çok daha iyi tutar.",
+        "Sarımsakları kavururken ateş harlı olmasın, yanık sarımsak acı tat verir.",
+        "Fesleğeni ocaktan aldıktan sonra ekleyin, pişerse kararıp aromasını kaybeder."
+      ]
+    },
+    {
+      "id": "firinda-somon",
+      "name": "Fırında Sarımsaklı Somon",
+      "baseServings": 2,
+      "rating": 4.6,
+      "type": "Ana Yemek",
+      "mealType": "Akşam Yemeği",
+      "category": "Balık",
+      "difficulty": "Orta",
+      "prepTimeMinutes": 30,
+      "healthLabels": [
+        "Yüksek Protein",
+        "Düşük Kalorili",
+        "Diyet"
+      ],
+      "imageUrl": "https://images.unsplash.com/photo-1519708227418-c8fd9a32b7a2?auto=format&fit=crop&w=800&q=80",
+      "ingredients": {
+        "somon fileto": {
+          "amount": 2,
+          "unit": "dilim"
+        },
+        "zeytinyağı": {
+          "amount": 3,
+          "unit": "yemek kaşığı"
+        },
+        "limon suyu": {
+          "amount": 2,
+          "unit": "yemek kaşığı"
+        },
+        "sarımsak": {
+          "amount": 2,
+          "unit": "diş"
+        },
+        "tuz": {
+          "amount": 1,
+          "unit": "tatlı kaşığı"
+        },
+        "karabiber": {
+          "amount": 0.5,
+          "unit": "tatlı kaşığı"
+        },
+        "biberiye": {
+          "amount": 1,
+          "unit": "dal"
+        }
+      },
+      "steps": [
+        {
+          "description": "Fırını 190 dereceye ısıtın.",
+          "actionType": "bake"
+        },
+        {
+          "description": "Zeytinyağı, limon suyu, ezilmiş sarımsak, tuz ve karabiberi karıştırarak marinasyon hazırlayın.",
+          "actionType": "mix"
+        },
+        {
+          "description": "Somon filetolarını yağlı kağıt üzerine yerleştirip sosu her tarafına sürün.",
+          "actionType": "arrange"
+        },
+        {
+          "description": "Biberiye yapraklarını üzerine serpin.",
+          "actionType": "sprinkle"
+        },
+        {
+          "description": "Fırında 15 dakika pişirin.",
+          "actionType": "bake",
+          "durationInSeconds": 900
+        }
+      ],
+      "tips": [
+        "Somon çabuk kurur, 20 dakikadan fazla tutmayın.",
+        "Balığı sosta 15 dakikadan fazla bekletmeyin, asit dokuyu bozar.",
+        "Yanına limon dilimleri ile servis edin."
+      ]
+    },
+    {
+      "id": "firinda-patates",
+      "name": "Fırında Baharatlı Patates",
+      "baseServings": 3,
+      "rating": 4.8,
+      "type": "Ana Yemek",
+      "mealType": "Öğle Yemeği",
+      "category": "Sebze",
+      "difficulty": "Kolay",
+      "prepTimeMinutes": 45,
+      "healthLabels": [],
+      "imageUrl": "https://images.unsplash.com/photo-1573080496219-bb080dd4f877?auto=format&fit=crop&w=800&q=80",
+      "ingredients": {
+        "patates": {
+          "amount": 4,
+          "unit": "adet"
+        },
+        "zeytinyağı": {
+          "amount": 4,
+          "unit": "yemek kaşığı"
+        },
+        "kırmızı toz biber": {
+          "amount": 1.5,
+          "unit": "tatlı kaşığı"
+        },
+        "pul biber": {
+          "amount": 1,
+          "unit": "tatlı kaşığı"
+        },
+        "kuru kekik": {
+          "amount": 1.5,
+          "unit": "tatlı kaşığı"
+        },
+        "tuz": {
+          "amount": 1.5,
+          "unit": "tatlı kaşığı"
+        },
+        "sarımsak tozu": {
+          "amount": 1,
+          "unit": "tatlı kaşığı"
+        }
+      },
+      "steps": [
+        {
+          "description": "Patatesleri soymadan iri dilimler halinde kesin.",
+          "actionType": "chop"
+        },
+        {
+          "description": "Soğuk suda 15 dakika bekletip nişastasını alın, kurulayın.",
+          "actionType": "rest",
+          "durationInSeconds": 900
+        },
+        {
+          "description": "Zeytinyağı ve tüm baharatları karıştırın.",
+          "actionType": "mix"
+        },
+        {
+          "description": "Patatesleri baharat sosuna bulayın.",
+          "actionType": "mix"
+        },
+        {
+          "description": "Yağlı kağıt serili tepsiye üst üste gelmeyecek şekilde dizin.",
+          "actionType": "arrange"
+        },
+        {
+          "description": "210 derece fırında 35 dakika, dışı çıtır olana kadar pişirin.",
+          "actionType": "bake",
+          "durationInSeconds": 2100
+        }
+      ],
+      "tips": [
+        "Soğuk suda bekletmek ve kurulamak çıtırlığın sırrıdır.",
+        "Tepsiye dizerken birbirine değmesin, yoksa buharda haşlanır.",
+        "Taze sarımsak fırında yanar, sarımsak tozu kullanın."
+      ]
+    },
+    {
+      "id": "tavuk-sote",
+      "name": "Tavuk Sote",
+      "baseServings": 4,
+      "rating": 4.6,
+      "type": "Ana Yemek",
+      "mealType": "Akşam Yemeği",
+      "category": "Tavuk",
+      "difficulty": "Kolay",
+      "prepTimeMinutes": 35,
+      "healthLabels": [],
+      "imageUrl": "https://images.unsplash.com/photo-1604908176997-125f25cc6f3d?auto=format&fit=crop&w=800&q=80",
+      "ingredients": {
+        "tavuk göğsü": {
+          "amount": 500,
+          "unit": "gram"
+        },
+        "kuru soğan": {
+          "amount": 1,
+          "unit": "adet"
+        },
+        "domates": {
+          "amount": 2,
+          "unit": "adet"
+        },
+        "sivri biber": {
+          "amount": 3,
+          "unit": "adet"
+        },
+        "sarımsak": {
+          "amount": 2,
+          "unit": "diş"
+        },
+        "zeytinyağı": {
+          "amount": 3,
+          "unit": "yemek kaşığı"
+        },
+        "domates salçası": {
+          "amount": 1,
+          "unit": "yemek kaşığı"
+        },
+        "tuz": {
+          "amount": 1.5,
+          "unit": "tatlı kaşığı"
+        },
+        "karabiber": {
+          "amount": 0.5,
+          "unit": "tatlı kaşığı"
+        },
+        "pul biber": {
+          "amount": 0.5,
+          "unit": "tatlı kaşığı"
+        }
+      },
+      "steps": [
+        {
+          "description": "Tavuk göğsünü kuşbaşı doğrayın. Zeytinyağında yüksek ateşte mühürleyin.",
+          "actionType": "fry",
+          "durationInSeconds": 300
+        },
+        {
+          "description": "Tavukları kenara alın. Aynı tavada soğan ve biberleri kavurun.",
+          "actionType": "fry",
+          "durationInSeconds": 180
+        },
+        {
+          "description": "Sarımsak ve salçayı ekleyip 1 dakika kavurun.",
+          "actionType": "fry",
+          "durationInSeconds": 60
+        },
+        {
+          "description": "Doğranmış domatesleri ekleyip 5 dakika pişirin.",
+          "actionType": "boil",
+          "durationInSeconds": 300
+        },
+        {
+          "description": "Tavukları geri ekleyin, baharatları ilave edin. Kısık ateşte 10 dakika pişirin.",
+          "actionType": "boil",
+          "durationInSeconds": 600
+        }
+      ],
+      "tips": [
+        "Tavuğu önce yüksek ateşte mühürlemek suyunun içinde kalmasını sağlar.",
+        "Salçayı kavurmak acılığını alır ve rengini koyulaştırır.",
+        "Tavuk soteyi pilavla veya ekmek ile servis edin."
+      ]
+    },
+    {
+      "id": "etli-kuru-fasulye",
+      "name": "Etli Kuru Fasulye",
+      "baseServings": 6,
+      "rating": 4.8,
+      "type": "Ana Yemek",
+      "mealType": "Akşam Yemeği",
+      "category": "Et Yemekleri",
+      "difficulty": "Orta",
+      "prepTimeMinutes": 90,
+      "healthLabels": [
+        "Yüksek Protein"
+      ],
+      "imageUrl": "https://images.unsplash.com/photo-1534939561126-855b8675edd7?auto=format&fit=crop&w=800&q=80",
+      "ingredients": {
+        "kuru fasulye": {
+          "amount": 2,
+          "unit": "su bardağı"
+        },
+        "kuşbaşı et": {
+          "amount": 300,
+          "unit": "gram"
+        },
+        "kuru soğan": {
+          "amount": 1,
+          "unit": "adet"
+        },
+        "domates salçası": {
+          "amount": 2,
+          "unit": "yemek kaşığı"
+        },
+        "biber salçası": {
+          "amount": 1,
+          "unit": "yemek kaşığı"
+        },
+        "sıvı yağ": {
+          "amount": 3,
+          "unit": "yemek kaşığı"
+        },
+        "sıcak su": {
+          "amount": 5,
+          "unit": "su bardağı"
+        },
+        "tuz": {
+          "amount": 2,
+          "unit": "tatlı kaşığı"
+        },
+        "karabiber": {
+          "amount": 0.5,
+          "unit": "tatlı kaşığı"
+        },
+        "pul biber": {
+          "amount": 0.5,
+          "unit": "tatlı kaşığı"
+        }
+      },
+      "steps": [
+        {
+          "description": "Kuru fasulyeleri bir gece önceden bol suda ıslatın.",
+          "actionType": "rest"
+        },
+        {
+          "description": "Eti sıvı yağda yüksek ateşte mühürleyip suyunu çekene kadar kavurun.",
+          "actionType": "fry",
+          "durationInSeconds": 480
+        },
+        {
+          "description": "Doğranmış soğanı ekleyip pembeleşene kadar kavurun.",
+          "actionType": "fry",
+          "durationInSeconds": 180
+        },
+        {
+          "description": "Salçaları ekleyip 2 dakika kavurun.",
+          "actionType": "fry",
+          "durationInSeconds": 120
+        },
+        {
+          "description": "Süzülen fasulyeleri ve sıcak suyu ekleyin. Kaynayınca kısık ateşte 1 saat pişirin.",
+          "actionType": "boil",
+          "durationInSeconds": 3600
+        },
+        {
+          "description": "Tuz ve baharatları ekleyip 10 dakika daha pişirin.",
+          "actionType": "mix",
+          "durationInSeconds": 600
+        }
+      ],
+      "tips": [
+        "Fasulyeleri mutlaka bir gece ıslatın, yoksa saatlerce pişseniz bile sert kalır.",
+        "Sıcak su kullanmak pişme süresini kısaltır, soğuk su eti sertleştirir.",
+        "Pilav ile servis klasik ve en lezzetli kombinasyondur."
+      ]
+    },
+    {
+      "id": "izmir-kofte",
+      "name": "İzmir Köfte",
+      "baseServings": 4,
+      "rating": 4.7,
+      "type": "Ana Yemek",
+      "mealType": "Akşam Yemeği",
+      "category": "Et Yemekleri",
+      "difficulty": "Orta",
+      "prepTimeMinutes": 50,
+      "healthLabels": [],
+      "imageUrl": "https://images.unsplash.com/photo-1529042410759-befb1204b468?auto=format&fit=crop&w=800&q=80",
+      "ingredients": {
+        "kıyma": {
+          "amount": 400,
+          "unit": "gram"
+        },
+        "patates": {
+          "amount": 3,
+          "unit": "adet"
+        },
+        "domates": {
+          "amount": 3,
+          "unit": "adet"
+        },
+        "sivri biber": {
+          "amount": 3,
+          "unit": "adet"
+        },
+        "kuru soğan": {
+          "amount": 1,
+          "unit": "adet"
+        },
+        "galeta unu": {
+          "amount": 3,
+          "unit": "yemek kaşığı"
+        },
+        "yumurta": {
+          "amount": 1,
+          "unit": "adet"
+        },
+        "domates salçası": {
+          "amount": 1,
+          "unit": "yemek kaşığı"
+        },
+        "sıcak su": {
+          "amount": 1,
+          "unit": "su bardağı"
+        },
+        "zeytinyağı": {
+          "amount": 3,
+          "unit": "yemek kaşığı"
+        },
+        "tuz": {
+          "amount": 1.5,
+          "unit": "tatlı kaşığı"
+        },
+        "karabiber": {
+          "amount": 0.5,
+          "unit": "tatlı kaşığı"
+        },
+        "kimyon": {
+          "amount": 0.5,
+          "unit": "tatlı kaşığı"
+        }
+      },
+      "steps": [
+        {
+          "description": "Kıyma, rendelenmiş soğan, galeta unu, yumurta ve baharatları yoğurup köfteler şekillendirin.",
+          "actionType": "mix",
+          "durationInSeconds": 180
+        },
+        {
+          "description": "Köfteleri zeytinyağında her tarafı kızarana kadar pişirin.",
+          "actionType": "fry",
+          "durationInSeconds": 300
+        },
+        {
+          "description": "Patatesleri kalın dilimleyin, biberleri halka kesin. Domatesleri dilimleyin.",
+          "actionType": "chop"
+        },
+        {
+          "description": "Fırın tepsisine patatesleri dizin, üzerine köfteleri ve sebzeleri yerleştirin.",
+          "actionType": "arrange"
+        },
+        {
+          "description": "Salçayı sıcak suda eritip üzerine dökün. 200 derece fırında 30 dakika pişirin.",
+          "actionType": "bake",
+          "durationInSeconds": 1800
+        }
+      ],
+      "tips": [
+        "Köfteleri önceden tavada kızartmak fırında dağılmasını önler.",
+        "Patatesleri kalın kesmek fırında erimesini engeller.",
+        "Sıcak su ile salça karışımı sebzelerin güzelce pişmesini sağlar."
+      ]
+    },
+    {
+      "id": "tavuklu-pilav",
+      "name": "Tavuklu Pilav",
+      "baseServings": 4,
+      "rating": 4.5,
+      "type": "Ana Yemek",
+      "mealType": "Öğle Yemeği",
+      "category": "Tavuk",
+      "difficulty": "Kolay",
+      "prepTimeMinutes": 40,
+      "healthLabels": [],
+      "imageUrl": "https://images.unsplash.com/photo-1596797038530-2c107229654b?auto=format&fit=crop&w=800&q=80",
+      "ingredients": {
+        "pirinç": {
+          "amount": 2,
+          "unit": "su bardağı"
+        },
+        "tavuk göğsü": {
+          "amount": 300,
+          "unit": "gram"
+        },
+        "tereyağı": {
+          "amount": 2,
+          "unit": "yemek kaşığı"
+        },
+        "sıvı yağ": {
+          "amount": 1,
+          "unit": "yemek kaşığı"
+        },
+        "şehriye": {
+          "amount": 1,
+          "unit": "yemek kaşığı"
+        },
+        "tavuk suyu": {
+          "amount": 3.5,
+          "unit": "su bardağı"
+        },
+        "tuz": {
+          "amount": 1.5,
+          "unit": "tatlı kaşığı"
+        },
+        "karabiber": {
+          "amount": 0.5,
+          "unit": "tatlı kaşığı"
+        }
+      },
+      "steps": [
+        {
+          "description": "Pirinci bol suda yıkayıp 20 dakika ılık tuzlu suda bekletin.",
+          "actionType": "rest",
+          "durationInSeconds": 1200
+        },
+        {
+          "description": "Tavuk göğsünü haşlayıp didikleyin. Suyunu ayırın.",
+          "actionType": "boil",
+          "durationInSeconds": 1200
+        },
+        {
+          "description": "Tencerede tereyağı ve sıvı yağda şehriyeleri kavurun.",
+          "actionType": "fry",
+          "durationInSeconds": 120
+        },
+        {
+          "description": "Süzülen pirinci ekleyip 2 dakika kavurun. Tavuk suyunu ekleyin.",
+          "actionType": "boil"
+        },
+        {
+          "description": "Kaynayınca kısık ateşte 15 dakika pişirin. Didiklenmiş tavuğu karıştırıp 5 dakika dinlendirin.",
+          "actionType": "rest",
+          "durationInSeconds": 900
+        }
+      ],
+      "tips": [
+        "Pirinci ılık tuzlu suda bekletmek nişastasını alır, pilavın tane tane olmasını sağlar.",
+        "Tavuk suyu kullanmak pilava inanılmaz bir lezzet katar.",
+        "Pişirdikten sonra kağıt havlu koyup kapağı kapatıp 5 dakika dinlendirin."
+      ]
+    },
+    {
+      "id": "kori-soslu-tavuk",
+      "name": "Köri Soslu Tavuk",
+      "baseServings": 4,
+      "rating": 4.6,
+      "type": "Ana Yemek",
+      "mealType": "Akşam Yemeği",
+      "category": "Tavuk",
+      "difficulty": "Orta",
+      "prepTimeMinutes": 35,
+      "healthLabels": [
+        "Yüksek Protein"
+      ],
+      "imageUrl": "https://images.unsplash.com/photo-1565557623262-b51c2513a641?auto=format&fit=crop&w=800&q=80",
+      "ingredients": {
+        "tavuk göğsü": {
+          "amount": 500,
+          "unit": "gram"
+        },
+        "kuru soğan": {
+          "amount": 1,
+          "unit": "adet"
+        },
+        "sarımsak": {
+          "amount": 2,
+          "unit": "diş"
+        },
+        "krema": {
+          "amount": 1,
+          "unit": "su bardağı"
+        },
+        "köri tozu": {
+          "amount": 2,
+          "unit": "tatlı kaşığı"
+        },
+        "zerdeçal": {
+          "amount": 0.5,
+          "unit": "tatlı kaşığı"
+        },
+        "domates salçası": {
+          "amount": 1,
+          "unit": "yemek kaşığı"
+        },
+        "zeytinyağı": {
+          "amount": 2,
+          "unit": "yemek kaşığı"
+        },
+        "tuz": {
+          "amount": 1,
+          "unit": "tatlı kaşığı"
+        }
+      },
+      "steps": [
+        {
+          "description": "Tavuğu kuşbaşı doğrayıp zeytinyağında yüksek ateşte her tarafını mühürleyin.",
+          "actionType": "fry",
+          "durationInSeconds": 300
+        },
+        {
+          "description": "Tavukları çıkarın. Aynı tavada soğan ve sarımsağı kavurun.",
+          "actionType": "fry",
+          "durationInSeconds": 180
+        },
+        {
+          "description": "Köri, zerdeçal ve salçayı ekleyip 1 dakika kavurun.",
+          "actionType": "fry",
+          "durationInSeconds": 60
+        },
+        {
+          "description": "Kremayı ekleyip karıştırın. Tavukları geri koyun.",
+          "actionType": "pour"
+        },
+        {
+          "description": "Kısık ateşte sos koyulaşana kadar 15 dakika pişirin.",
+          "actionType": "boil",
+          "durationInSeconds": 900
+        }
+      ],
+      "tips": [
+        "Köri tozunu yağda kavurmak aromasının açılmasını sağlar, direkt kremaya eklemeyin.",
+        "Tavuğu önceden mühürlemek suyunu içinde tutar, yumuşak ve sulu kalır.",
+        "Basmati pilavı ile servis edin, köri sosu pilavla harika uyum sağlar."
+      ]
+    },
+    {
+      "id": "karniyarik",
+      "name": "Karnıyarık",
+      "baseServings": 4,
+      "rating": 4.8,
+      "type": "Ana Yemek",
+      "mealType": "Akşam Yemeği",
+      "category": "Et Yemekleri",
+      "difficulty": "Orta",
+      "prepTimeMinutes": 60,
+      "healthLabels": [],
+      "imageUrl": "https://images.unsplash.com/photo-1583224874284-3309c4b01411?auto=format&fit=crop&w=800&q=80",
+      "ingredients": {
+        "patlıcan": {
+          "amount": 4,
+          "unit": "adet"
+        },
+        "kıyma": {
+          "amount": 300,
+          "unit": "gram"
+        },
+        "kuru soğan": {
+          "amount": 1,
+          "unit": "adet"
+        },
+        "domates": {
+          "amount": 3,
+          "unit": "adet"
+        },
+        "sivri biber": {
+          "amount": 2,
+          "unit": "adet"
+        },
+        "sarımsak": {
+          "amount": 2,
+          "unit": "diş"
+        },
+        "domates salçası": {
+          "amount": 1,
+          "unit": "yemek kaşığı"
+        },
+        "sıvı yağ": {
+          "amount": 1,
+          "unit": "su bardağı"
+        },
+        "tuz": {
+          "amount": 1.5,
+          "unit": "tatlı kaşığı"
+        },
+        "karabiber": {
+          "amount": 0.5,
+          "unit": "tatlı kaşığı"
+        }
+      },
+      "steps": [
+        {
+          "description": "Patlıcanları alacalı soyup tuzlu suda 20 dakika bekletin.",
+          "actionType": "rest",
+          "durationInSeconds": 1200
+        },
+        {
+          "description": "Patlıcanları kurulayıp kızgın yağda kızartın. Kağıt havluya alın.",
+          "actionType": "fry",
+          "durationInSeconds": 600
+        },
+        {
+          "description": "İç harç: Soğanı kavurun, kıymayı ekleyip suyunu çekene kadar pişirin.",
+          "actionType": "fry",
+          "durationInSeconds": 480
+        },
+        {
+          "description": "Salça, doğranmış domates ve baharatları ekleyip 5 dakika pişirin.",
+          "actionType": "boil",
+          "durationInSeconds": 300
+        },
+        {
+          "description": "Patlıcanları ortadan yarın, iç harcı doldurun. Üzerine domates ve biber dizin.",
+          "actionType": "arrange"
+        },
+        {
+          "description": "Tepsiye yerleştirip 180 derece fırında 25 dakika pişirin.",
+          "actionType": "bake",
+          "durationInSeconds": 1500
+        }
+      ],
+      "tips": [
+        "Patlıcanları tuzlu suda bekletmek hem acılığını alır hem yağ emmesini azaltır.",
+        "Kıymalı harcın suyunu tamamen çekmesi gerekir, sulu kalırsa patlıcan yumuşar.",
+        "Fırına vermeden üzerine biraz sıcak su eklemek patlıcanların kurumadan pişmesini sağlar."
+      ]
+    },
+    {
+      "id": "sebzeli-makarna",
+      "name": "Sebzeli Makarna",
+      "baseServings": 4,
+      "rating": 4.4,
+      "type": "Ana Yemek",
+      "mealType": "Öğle Yemeği",
+      "category": "Makarna",
+      "difficulty": "Kolay",
+      "prepTimeMinutes": 25,
+      "healthLabels": [],
+      "imageUrl": "https://images.unsplash.com/photo-1473093295043-cdd812d0e601?auto=format&fit=crop&w=800&q=80",
+      "ingredients": {
+        "spagetti": {
+          "amount": 300,
+          "unit": "gram"
+        },
+        "kabak": {
+          "amount": 1,
+          "unit": "adet"
+        },
+        "kırmızı biber": {
+          "amount": 1,
+          "unit": "adet"
+        },
+        "mantar": {
+          "amount": 6,
+          "unit": "adet"
+        },
+        "sarımsak": {
+          "amount": 2,
+          "unit": "diş"
+        },
+        "zeytinyağı": {
+          "amount": 3,
+          "unit": "yemek kaşığı"
+        },
+        "tuz": {
+          "amount": 1,
+          "unit": "tatlı kaşığı"
+        },
+        "karabiber": {
+          "amount": 0.5,
+          "unit": "tatlı kaşığı"
+        },
+        "parmesan": {
+          "amount": 2,
+          "unit": "yemek kaşığı"
+        }
+      },
+      "steps": [
+        {
+          "description": "Makarnayı tuzlu kaynar suda al dente haşlayın. 1 kepçe makarna suyu ayırın.",
+          "actionType": "boil",
+          "durationInSeconds": 600
+        },
+        {
+          "description": "Sebzeleri julyen doğrayın. Zeytinyağında sarımsak ve mantarları kavurun.",
+          "actionType": "fry",
+          "durationInSeconds": 180
+        },
+        {
+          "description": "Kabak ve biberi ekleyip 3-4 dakika soteleyin.",
+          "actionType": "fry",
+          "durationInSeconds": 240
+        },
+        {
+          "description": "Makarnayı süzüp sebzeli tavaya ekleyin. Makarna suyundan ekleyip harmanlayın.",
+          "actionType": "mix",
+          "durationInSeconds": 120
+        },
+        {
+          "description": "Parmesan ve karabiber ile servis yapın.",
+          "actionType": "sprinkle"
+        }
+      ],
+      "tips": [
+        "Sebzeleri çok pişirmeyin, hafif çıtır kalmaları hem lezzet hem doku açısından önemlidir.",
+        "Makarna suyu nişasta içerir, sosun makarnaya yapışmasını sağlar.",
+        "Parmesan yerine lor veya ricotta peyniri de kullanabilirsiniz."
+      ]
+    },
+    {
+      "id": "karnabahar-graten",
+      "name": "Karnabahar Graten",
+      "baseServings": 4,
+      "rating": 4.5,
+      "type": "Ana Yemek",
+      "mealType": "Akşam Yemeği",
+      "category": "Sebze",
+      "difficulty": "Orta",
+      "prepTimeMinutes": 40,
+      "healthLabels": [],
+      "imageUrl": "https://images.unsplash.com/photo-1588165171080-c89acfa5ee83?auto=format&fit=crop&w=800&q=80",
+      "ingredients": {
+        "karnabahar": {
+          "amount": 1,
+          "unit": "adet"
+        },
+        "süt": {
+          "amount": 2,
+          "unit": "su bardağı"
+        },
+        "un": {
+          "amount": 2,
+          "unit": "yemek kaşığı"
+        },
+        "tereyağı": {
+          "amount": 2,
+          "unit": "yemek kaşığı"
+        },
+        "kaşar peyniri": {
+          "amount": 100,
+          "unit": "gram"
+        },
+        "tuz": {
+          "amount": 1,
+          "unit": "tatlı kaşığı"
+        },
+        "karabiber": {
+          "amount": 0.5,
+          "unit": "tatlı kaşığı"
+        },
+        "muskat": {
+          "amount": 0.25,
+          "unit": "tatlı kaşığı"
+        }
+      },
+      "steps": [
+        {
+          "description": "Karnabaharı çiçeklere ayırıp tuzlu suda 5 dakika haşlayın. Sert kalmalı.",
+          "actionType": "boil",
+          "durationInSeconds": 300
+        },
+        {
+          "description": "Beşamel: Tereyağında unu kavurun, sütü azar azar ekleyerek koyulaşana kadar pişirin.",
+          "actionType": "mix",
+          "durationInSeconds": 300
+        },
+        {
+          "description": "Tuz, karabiber ve muskat ekleyin. Yarısı kaşarı ilave edin.",
+          "actionType": "mix"
+        },
+        {
+          "description": "Karnabaharları fırın kabına dizin, üzerine beşamel dökün.",
+          "actionType": "pour"
+        },
+        {
+          "description": "Kalan kaşarı serpin. 200 derece fırında 20 dakika kızarana kadar pişirin.",
+          "actionType": "bake",
+          "durationInSeconds": 1200
+        }
+      ],
+      "tips": [
+        "Karnabaharı çok haşlamayın, fırında da pişeceği için yarı pişmiş bırakın.",
+        "Beşamel yaparken sütü soğuk ekleyin ve sürekli çırpın, topaklanmaz.",
+        "Üzerine galeta unu serpmek ekstra çıtırlık katar."
+      ]
+    },
+    {
+      "id": "etli-nohut",
+      "name": "Etli Nohut Yemeği",
+      "baseServings": 6,
+      "rating": 4.5,
+      "type": "Ana Yemek",
+      "mealType": "Akşam Yemeği",
+      "category": "Et Yemekleri",
+      "difficulty": "Orta",
+      "prepTimeMinutes": 80,
+      "healthLabels": [
+        "Yüksek Protein"
+      ],
+      "imageUrl": "https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=800&q=80",
+      "ingredients": {
+        "nohut": {
+          "amount": 2,
+          "unit": "su bardağı"
+        },
+        "kuşbaşı et": {
+          "amount": 300,
+          "unit": "gram"
+        },
+        "kuru soğan": {
+          "amount": 1,
+          "unit": "adet"
+        },
+        "domates salçası": {
+          "amount": 1,
+          "unit": "yemek kaşığı"
+        },
+        "tereyağı": {
+          "amount": 2,
+          "unit": "yemek kaşığı"
+        },
+        "sıcak su": {
+          "amount": 5,
+          "unit": "su bardağı"
+        },
+        "tuz": {
+          "amount": 2,
+          "unit": "tatlı kaşığı"
+        },
+        "karabiber": {
+          "amount": 0.5,
+          "unit": "tatlı kaşığı"
+        }
+      },
+      "steps": [
+        {
+          "description": "Nohutu bir gece önceden ıslatın.",
+          "actionType": "rest"
+        },
+        {
+          "description": "Eti tereyağında yüksek ateşte mühürleyip kavurun.",
+          "actionType": "fry",
+          "durationInSeconds": 480
+        },
+        {
+          "description": "Doğranmış soğanı ekleyip kavurun. Salçayı ilave edip 1 dakika kavurun.",
+          "actionType": "fry",
+          "durationInSeconds": 180
+        },
+        {
+          "description": "Süzülen nohutu ve sıcak suyu ekleyin. Kaynayınca kısık ateşte yumuşayana kadar pişirin.",
+          "actionType": "boil",
+          "durationInSeconds": 3600
+        },
+        {
+          "description": "Tuz ve baharatları ekleyip 10 dakika daha pişirin.",
+          "actionType": "mix",
+          "durationInSeconds": 600
+        }
+      ],
+      "tips": [
+        "Nohutu mutlaka bir gece ıslatın, pişme süresini yarıya indirir.",
+        "Etin suyunu tamamen çekmesi gerekir, su çekmeden nohut eklemeyin.",
+        "Pilavla veya ekmek ile servis edin."
+      ]
+    },
+    {
+      "id": "sebzeli-levrek",
+      "name": "Fırında Sebzeli Levrek",
+      "baseServings": 2,
+      "rating": 4.7,
+      "type": "Ana Yemek",
+      "mealType": "Akşam Yemeği",
+      "category": "Balık",
+      "difficulty": "Orta",
+      "prepTimeMinutes": 35,
+      "healthLabels": [
+        "Yüksek Protein",
+        "Düşük Kalorili",
+        "Diyet"
+      ],
+      "imageUrl": "https://images.unsplash.com/photo-1534604973900-c43ab4c2e0ab?auto=format&fit=crop&w=800&q=80",
+      "ingredients": {
+        "levrek": {
+          "amount": 1,
+          "unit": "adet"
+        },
+        "patates": {
+          "amount": 2,
+          "unit": "adet"
+        },
+        "domates": {
+          "amount": 2,
+          "unit": "adet"
+        },
+        "sivri biber": {
+          "amount": 2,
+          "unit": "adet"
+        },
+        "limon": {
+          "amount": 1,
+          "unit": "adet"
+        },
+        "zeytinyağı": {
+          "amount": 3,
+          "unit": "yemek kaşığı"
+        },
+        "sarımsak": {
+          "amount": 2,
+          "unit": "diş"
+        },
+        "tuz": {
+          "amount": 1,
+          "unit": "tatlı kaşığı"
+        },
+        "karabiber": {
+          "amount": 0.5,
+          "unit": "tatlı kaşığı"
+        },
+        "kekik": {
+          "amount": 1,
+          "unit": "tatlı kaşığı"
+        }
+      },
+      "steps": [
+        {
+          "description": "Fırını 190 dereceye ısıtın. Patatesleri ince dilimleyin, fırın kabının tabanına dizin.",
+          "actionType": "arrange"
+        },
+        {
+          "description": "Levreği temizleyip karın boşluğuna limon dilimleri ve sarımsak koyun.",
+          "actionType": "arrange"
+        },
+        {
+          "description": "Balığı patateslerin üzerine yerleştirin. Etrafına domates ve biber dilimlerini dizin.",
+          "actionType": "arrange"
+        },
+        {
+          "description": "Zeytinyağı, tuz, karabiber ve kekik ile her yeri gezdirin.",
+          "actionType": "sprinkle"
+        },
+        {
+          "description": "Fırında 25-30 dakika pişirin.",
+          "actionType": "bake",
+          "durationInSeconds": 1800
+        }
+      ],
+      "tips": [
+        "Balığın gözü beyazlaşmışsa piştir demektir, fazla pişirmeyin kurutur.",
+        "Patatesleri ince kesmek balıkla aynı anda pişmesini sağlar.",
+        "Fırından çıkınca üzerine taze limon sıkarak servis edin."
+      ]
+    },
+    {
+      "id": "firinda-tavuk-baget",
+      "name": "Fırında Soslu Tavuk Baget",
+      "baseServings": 4,
+      "rating": 4.7,
+      "type": "Ana Yemek",
+      "mealType": "Akşam Yemeği",
+      "category": "Tavuk",
+      "difficulty": "Kolay",
+      "prepTimeMinutes": 50,
+      "healthLabels": [
+        "Yüksek Protein"
+      ],
+      "imageUrl": "https://images.unsplash.com/photo-1598103442097-8b74394b95c6?auto=format&fit=crop&w=800&q=80",
+      "ingredients": {
+        "tavuk baget": {
+          "amount": 8,
+          "unit": "adet"
+        },
+        "zeytinyağı": {
+          "amount": 3,
+          "unit": "yemek kaşığı"
+        },
+        "soya sosu": {
+          "amount": 2,
+          "unit": "yemek kaşığı"
+        },
+        "bal": {
+          "amount": 2,
+          "unit": "yemek kaşığı"
+        },
+        "sarımsak": {
+          "amount": 3,
+          "unit": "diş"
+        },
+        "tuz": {
+          "amount": 1,
+          "unit": "tatlı kaşığı"
+        },
+        "karabiber": {
+          "amount": 0.5,
+          "unit": "tatlı kaşığı"
+        },
+        "kekik": {
+          "amount": 1,
+          "unit": "tatlı kaşığı"
+        }
+      },
+      "steps": [
+        {
+          "description": "Zeytinyağı, soya sosu, bal, ezilmiş sarımsak ve baharatları karıştırarak marinasyon hazırlayın.",
+          "actionType": "mix"
+        },
+        {
+          "description": "Bagetleri marine edip en az 30 dakika buzdolabında dinlendirin.",
+          "actionType": "rest",
+          "durationInSeconds": 1800
+        },
+        {
+          "description": "Fırın tepsisine yağlı kağıt serin, bagetleri dizin.",
+          "actionType": "arrange"
+        },
+        {
+          "description": "200 derece fırında 20 dakika pişirin, çevirip 15 dakika daha pişirin.",
+          "actionType": "bake",
+          "durationInSeconds": 2100
+        },
+        {
+          "description": "Son 5 dakika ızgaraya alıp üstünü kızartın.",
+          "actionType": "bake",
+          "durationInSeconds": 300
+        }
+      ],
+      "tips": [
+        "Marine etme süresi ne kadar uzun olursa tavuk o kadar lezzetli olur, ideal 2-4 saattir.",
+        "Pişirme sırasında bagetleri bir kez çevirmek her tarafının eşit kızarmasını sağlar.",
+        "Bal yanmaya meyillidir, fırının son 10 dakikasında kontrol edin."
+      ]
+    },
+    {
+      "id": "yaprak-sarma",
+      "name": "Zeytinyağlı Yaprak Sarma",
+      "baseServings": 8,
+      "rating": 4.8,
+      "type": "Ana Yemek",
+      "mealType": "Akşam Yemeği",
+      "category": "Sebze",
+      "difficulty": "Zor",
+      "prepTimeMinutes": 90,
+      "healthLabels": [
+        "Düşük Kalorili"
+      ],
+      "imageUrl": "https://images.unsplash.com/photo-1529006557810-274b9b2fc783?auto=format&fit=crop&w=800&q=80",
+      "ingredients": {
+        "asma yaprağı": {
+          "amount": 40,
+          "unit": "adet"
+        },
+        "pirinç": {
+          "amount": 1,
+          "unit": "su bardağı"
+        },
+        "kuru soğan": {
+          "amount": 3,
+          "unit": "adet"
+        },
+        "domates salçası": {
+          "amount": 1,
+          "unit": "yemek kaşığı"
+        },
+        "zeytinyağı": {
+          "amount": 0.5,
+          "unit": "su bardağı"
+        },
+        "limon suyu": {
+          "amount": 3,
+          "unit": "yemek kaşığı"
+        },
+        "taze nane": {
+          "amount": 0.25,
+          "unit": "demet"
+        },
+        "taze dereotu": {
+          "amount": 0.25,
+          "unit": "demet"
+        },
+        "tuz": {
+          "amount": 1.5,
+          "unit": "tatlı kaşığı"
+        },
+        "karabiber": {
+          "amount": 0.5,
+          "unit": "tatlı kaşığı"
+        },
+        "şeker": {
+          "amount": 1,
+          "unit": "tatlı kaşığı"
+        }
+      },
+      "steps": [
+        {
+          "description": "Asma yapraklarını kaynar suda 3 dakika haşlayıp soğuk suya alın.",
+          "actionType": "boil",
+          "durationInSeconds": 180
+        },
+        {
+          "description": "Pirinci yıkayın. Soğanları çok ince doğrayıp zeytinyağında kavurun. Pirinci ekleyip 2 dakika kavurun.",
+          "actionType": "fry",
+          "durationInSeconds": 300
+        },
+        {
+          "description": "Salça, doğranmış nane, dereotu, tuz, karabiber ve şekeri ekleyip karıştırın. Soğutun.",
+          "actionType": "mix"
+        },
+        {
+          "description": "Her yaprağın pürüzsüz yüzüne 1 tatlı kaşığı harç koyup sıkıca sarın.",
+          "actionType": "arrange"
+        },
+        {
+          "description": "Tencereye tabak ters koyup üzerine sarmaları sıkıca dizin. Limon suyu ve sıcak su ekleyin.",
+          "actionType": "arrange"
+        },
+        {
+          "description": "Üzerine tabak basın, kısık ateşte 50 dakika pişirin. Soğuyunca servis yapın.",
+          "actionType": "boil",
+          "durationInSeconds": 3000
+        }
+      ],
+      "tips": [
+        "Yaprakları çok haşlamayın, yumuşak olması yeterli. Fazla haşlanan yaprak yırtılır.",
+        "Sarmaları çok sıkı sarmayın, pirinç pişerken şişecektir.",
+        "Zeytinyağlı sarmalar soğuk servis edilir, en az 2 saat soğumasını bekleyin."
+      ]
+    }
+  ]
+}

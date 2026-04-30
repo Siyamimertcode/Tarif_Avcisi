@@ -1,0 +1,349 @@
+{
+  "category": "Kahvaltılık",
+  "recipes": [
+    {
+      "id": "klasik-menemen",
+      "name": "Klasik Menemen",
+      "baseServings": 2,
+      "rating": 4.8,
+      "type": "Ana Yemek",
+      "mealType": "Kahvaltılık",
+      "category": "Yumurta Yemekleri",
+      "difficulty": "Kolay",
+      "prepTimeMinutes": 15,
+      "healthLabels": ["Yüksek Protein", "Düşük Kalorili"],
+      "imageUrl": "https://images.unsplash.com/photo-1590947132615-395f48c7c5e1?auto=format&fit=crop&w=800&q=80",
+      "ingredients": {
+        "yumurta": {"amount": 3, "unit": "adet"},
+        "domates": {"amount": 3, "unit": "adet"},
+        "sivri biber": {"amount": 2, "unit": "adet"},
+        "kuru soğan": {"amount": 0.5, "unit": "adet"},
+        "zeytinyağı": {"amount": 2, "unit": "yemek kaşığı"},
+        "tereyağı": {"amount": 1, "unit": "tatlı kaşığı"},
+        "tuz": {"amount": 1, "unit": "tatlı kaşığı"},
+        "karabiber": {"amount": 0.5, "unit": "tatlı kaşığı"}
+      },
+      "steps": [
+        {"description": "İnce doğranmış soğan ve ince dilimlenmiş sivri biberleri zeytinyağında yumuşayana kadar orta ateşte kavurun.", "actionType": "fry", "durationInSeconds": 180},
+        {"description": "Kabukları soyulmuş ve küp doğranmış domatesleri ekleyin. Kısık ateşte domatesler suyunu çekip ezilene kadar pişirin.", "actionType": "boil", "durationInSeconds": 300},
+        {"description": "Tereyağını, tuzu ve karabiberi ekleyip karıştırın.", "actionType": "mix"},
+        {"description": "Yumurtaları doğrudan tavaya kırın. Sarılarını hafifçe dağıtarak sulu kalacak şekilde pişirin.", "actionType": "fry", "durationInSeconds": 120}
+      ],
+      "tips": [
+        "Domateslerin çekirdekli sulu kısımlarını fazla koymayın, menemeniniz fazla sulanmaz.",
+        "Yumurtaları eklemeden hemen önce tereyağı eklemek menemene inanılmaz bir lezzet ve parlaklık katar.",
+        "Yumurtaların tamamen katılaşmasını beklemeyin, hafif sulu kalması lezzetini artırır."
+      ]
+    },
+    {
+      "id": "peynirli-omlet",
+      "name": "Peynirli Omlet",
+      "baseServings": 1,
+      "rating": 4.5,
+      "type": "Ana Yemek",
+      "mealType": "Kahvaltılık",
+      "category": "Yumurta Yemekleri",
+      "difficulty": "Kolay",
+      "prepTimeMinutes": 10,
+      "healthLabels": ["Yüksek Protein"],
+      "imageUrl": "https://images.unsplash.com/photo-1525351484163-7529414344d8?auto=format&fit=crop&w=800&q=80",
+      "ingredients": {
+        "yumurta": {"amount": 3, "unit": "adet"},
+        "kaşar peyniri": {"amount": 40, "unit": "gram"},
+        "süt": {"amount": 2, "unit": "yemek kaşığı"},
+        "tereyağı": {"amount": 1, "unit": "yemek kaşığı"},
+        "tuz": {"amount": 0.5, "unit": "tatlı kaşığı"},
+        "karabiber": {"amount": 0.25, "unit": "tatlı kaşığı"},
+        "maydanoz": {"amount": 2, "unit": "dal"}
+      },
+      "steps": [
+        {"description": "Yumurtaları bir kaseye kırın. Süt, tuz ve karabiberi ekleyip çatalla iyice çırpın.", "actionType": "whisk"},
+        {"description": "Yapışmaz tavada tereyağını orta ateşte eritin. Tava yüzeyini tamamen kaplamalı.", "actionType": "fry", "durationInSeconds": 60},
+        {"description": "Yumurta karışımını tavaya dökün. Kenarlar pişmeye başlayınca spatulayla kenardan merkeze doğru itin.", "actionType": "fry", "durationInSeconds": 120},
+        {"description": "Üst kısmı henüz hafif nemli iken rendelenmiş kaşar peynirini yarısına serpin.", "actionType": "sprinkle"},
+        {"description": "Diğer yarısını katlayıp 30 saniye daha pişirin. Tabağa alıp maydanoz ile servis yapın.", "actionType": "fry", "durationInSeconds": 30}
+      ],
+      "tips": [
+        "Omlet yapmanın sırrı düşük-orta ateştir. Yüksek ateşte altı yanar üstü çiğ kalır.",
+        "Süt eklemek omleti kabarık ve yumuşak yapar, ancak çok fazla eklemeyin yoksa dağılır.",
+        "Peyniri omleti katlayacağınız ana kadar eklemeyin, erken eklerseniz peynir tavaya yapışır."
+      ]
+    },
+    {
+      "id": "sucuklu-yumurta",
+      "name": "Sucuklu Yumurta",
+      "baseServings": 2,
+      "rating": 4.7,
+      "type": "Ana Yemek",
+      "mealType": "Kahvaltılık",
+      "category": "Yumurta Yemekleri",
+      "difficulty": "Kolay",
+      "prepTimeMinutes": 10,
+      "healthLabels": ["Yüksek Protein"],
+      "imageUrl": "https://images.unsplash.com/photo-1608039829572-9b1234ef8d8d?auto=format&fit=crop&w=800&q=80",
+      "ingredients": {
+        "sucuk": {"amount": 100, "unit": "gram"},
+        "yumurta": {"amount": 3, "unit": "adet"},
+        "tereyağı": {"amount": 1, "unit": "tatlı kaşığı"},
+        "karabiber": {"amount": 0.25, "unit": "tatlı kaşığı"}
+      },
+      "steps": [
+        {"description": "Sucuğu yarım parmak kalınlığında yuvarlak dilimler halinde kesin.", "actionType": "chop"},
+        {"description": "Kuru tavayı orta ateşte ısıtıp sucuk dilimlerini yağ çıkarana kadar her iki tarafını kızartın.", "actionType": "fry", "durationInSeconds": 180},
+        {"description": "Tereyağını ekleyin. Yumurtaları sucukların aralarına kırın.", "actionType": "crack_egg"},
+        {"description": "Karabiber serpin. Yumurtaların beyazı donana kadar kısık ateşte kapağı kapalı pişirin.", "actionType": "fry", "durationInSeconds": 120}
+      ],
+      "tips": [
+        "Sucuğu yağ kullanmadan kuru tavada kızartın, sucuğun kendi yağı çıkacaktır. Ekstra yağ sucuğu yağlı yapar.",
+        "Yumurtaları kırmadan önce sucukları biraz kenara toplayıp araya kırmak daha güzel bir görüntü sağlar.",
+        "Sucuğu çok ince kesmeyin, kızartırken küçülür ve kururlar. Yarım parmak kalınlığı idealdir."
+      ]
+    },
+    {
+      "id": "peynirli-gozleme",
+      "name": "Peynirli Ispanaklı Gözleme",
+      "baseServings": 4,
+      "rating": 4.6,
+      "type": "Ana Yemek",
+      "mealType": "Kahvaltılık",
+      "category": "Hamur İşi",
+      "difficulty": "Orta",
+      "prepTimeMinutes": 40,
+      "healthLabels": [],
+      "imageUrl": "https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?auto=format&fit=crop&w=800&q=80",
+      "ingredients": {
+        "un": {"amount": 3, "unit": "su bardağı"},
+        "su": {"amount": 1, "unit": "su bardağı"},
+        "tuz": {"amount": 1, "unit": "tatlı kaşığı"},
+        "beyaz peynir": {"amount": 200, "unit": "gram"},
+        "ıspanak": {"amount": 1, "unit": "demet"},
+        "kuru soğan": {"amount": 1, "unit": "adet"},
+        "tereyağı": {"amount": 2, "unit": "yemek kaşığı"}
+      },
+      "steps": [
+        {"description": "Un, su ve tuzu yoğurarak yumuşak bir hamur elde edin. 15 dakika dinlendirin.", "actionType": "mix", "durationInSeconds": 300},
+        {"description": "Ispanakları yıkayıp ince doğrayın. Soğanı kavurup ıspanağı ekleyip suyunu salıp çekene kadar pişirin.", "actionType": "fry", "durationInSeconds": 300},
+        {"description": "Ezilmiş peynir ile soğumuş ıspanağı karıştırarak iç harç hazırlayın.", "actionType": "mix"},
+        {"description": "Hamuru 4 bezeye bölün. Her bezeyi oklava ile çok ince açın. Yarısına harç yayıp diğer yarısını kapatın.", "actionType": "arrange"},
+        {"description": "Kuru ve sıcak sacda veya tavada her iki tarafını da tereyağı sürerek kızartın.", "actionType": "fry", "durationInSeconds": 240}
+      ],
+      "tips": [
+        "Hamuru ne kadar ince açarsanız gözleme o kadar çıtır olur. Şeffaflaşacak kadar ince açmaya çalışın.",
+        "Ispanağı kavururken çok az tuz ekleyin, peynirin tuzu yeterli olacaktır.",
+        "Tavayı yağlamadan kuru olarak ısıtın, tereyağını gözlemenin üstüne sürün. Bu daha çıtır sonuç verir."
+      ]
+    },
+    {
+      "id": "cilbir",
+      "name": "Çılbır",
+      "baseServings": 2,
+      "rating": 4.7,
+      "type": "Ana Yemek",
+      "mealType": "Kahvaltılık",
+      "category": "Yumurta Yemekleri",
+      "difficulty": "Orta",
+      "prepTimeMinutes": 15,
+      "healthLabels": ["Yüksek Protein"],
+      "imageUrl": "https://images.unsplash.com/photo-1525351159099-81893194469e?auto=format&fit=crop&w=800&q=80",
+      "ingredients": {
+        "yumurta": {"amount": 4, "unit": "adet"},
+        "süzme yoğurt": {"amount": 1, "unit": "su bardağı"},
+        "sarımsak": {"amount": 1, "unit": "diş"},
+        "tereyağı": {"amount": 2, "unit": "yemek kaşığı"},
+        "pul biber": {"amount": 1, "unit": "tatlı kaşığı"},
+        "sirke": {"amount": 1, "unit": "yemek kaşığı"},
+        "tuz": {"amount": 0.5, "unit": "tatlı kaşığı"}
+      },
+      "steps": [
+        {"description": "Süzme yoğurdu bir kaseye alıp ezilmiş sarımsak ve tuz ile karıştırın. Servis tabağına yayın.", "actionType": "mix"},
+        {"description": "Geniş bir tencereye su doldurup kaynatın. Sirkesini ekleyin. Suyu kaşıkla çevirerek girdap oluşturun.", "actionType": "boil", "durationInSeconds": 300},
+        {"description": "Yumurtaları birer birer girdabın ortasına nazikçe kırın. 3 dakika poşe edin.", "actionType": "crack_egg", "durationInSeconds": 180},
+        {"description": "Poşe yumurtaları kevgirle çıkarıp yoğurdun üzerine yerleştirin.", "actionType": "arrange"},
+        {"description": "Küçük bir tavada tereyağını eritip pul biberi ekleyin. Köpüren tereyağını yumurtaların üzerine gezdirin.", "actionType": "fry", "durationInSeconds": 60}
+      ],
+      "tips": [
+        "Suya sirke eklemek yumurtanın beyazının dağılmadan pişmesini sağlar, atlamamaya dikkat edin.",
+        "Yoğurdun soğuk olması önemlidir, sıcak yumurta ile soğuk yoğurdun kontrastı çılbırın lezzetini oluşturur.",
+        "Tereyağını köpürene kadar kızdırın ama yakmayın, kızaran tereyağı acı bir tat verir."
+      ]
+    },
+    {
+      "id": "tuzlu-pankek",
+      "name": "Tuzlu Pankek",
+      "baseServings": 3,
+      "rating": 4.4,
+      "type": "Tuzlu",
+      "mealType": "Kahvaltılık",
+      "category": "Hamur İşi",
+      "difficulty": "Kolay",
+      "prepTimeMinutes": 20,
+      "healthLabels": [],
+      "imageUrl": "https://images.unsplash.com/photo-1567620905732-2d1ec7ab7445?auto=format&fit=crop&w=800&q=80",
+      "ingredients": {
+        "un": {"amount": 1.5, "unit": "su bardağı"},
+        "süt": {"amount": 1, "unit": "su bardağı"},
+        "yumurta": {"amount": 2, "unit": "adet"},
+        "beyaz peynir": {"amount": 80, "unit": "gram"},
+        "taze kaşar peyniri": {"amount": 40, "unit": "gram"},
+        "taze soğan": {"amount": 2, "unit": "dal"},
+        "maydanoz": {"amount": 0.25, "unit": "demet"},
+        "kabartma tozu": {"amount": 1, "unit": "paket"},
+        "sıvı yağ": {"amount": 2, "unit": "yemek kaşığı"},
+        "tuz": {"amount": 0.5, "unit": "tatlı kaşığı"}
+      },
+      "steps": [
+        {"description": "Yumurtaları geniş bir çırpma kabına kırın. Sütü ilave edip pürüzsüz olana kadar çırpın.", "actionType": "whisk"},
+        {"description": "Un, kabartma tozu ve tuzu ekleyerek topak kalmayacak şekilde karıştırın.", "actionType": "mix"},
+        {"description": "Ezilmiş peynir, rendelenmiş kaşar, ince doğranmış maydanoz ve taze soğanı ilave edin.", "actionType": "add"},
+        {"description": "Yapışmaz tavayı hafif yağlayıp kızdırın. Hamurdan bir kepçe dökün.", "actionType": "oil"},
+        {"description": "Üzeri göz göz olunca spatulayla çevirip diğer yüzünü de kızartın.", "actionType": "fry", "durationInSeconds": 180}
+      ],
+      "tips": [
+        "Un eklendikten sonra sadece malzemeler karışana kadar çırpın, fazla çırpmak pankekleri sertleştirir.",
+        "Tavayı bolca yağlamayın, sadece nemlendirin. Fazla yağ pankek yerine kızarmış hamur yapar.",
+        "Peynirlerin tuzu yüksekse ekstra tuz eklerken dikkatli olun."
+      ]
+    },
+    {
+      "id": "meyveli-yulaf",
+      "name": "Meyveli Yulaf Kasesi",
+      "baseServings": 1,
+      "rating": 4.7,
+      "type": "Tatlı",
+      "mealType": "Kahvaltılık",
+      "category": "Sağlıklı Kahvaltı",
+      "difficulty": "Kolay",
+      "prepTimeMinutes": 5,
+      "healthLabels": ["Diyet", "Düşük Kalorili"],
+      "imageUrl": "https://images.unsplash.com/photo-1517673132405-a56a62b18caf?auto=format&fit=crop&w=800&q=80",
+      "ingredients": {
+        "yulaf ezmesi": {"amount": 4, "unit": "yemek kaşığı"},
+        "süt": {"amount": 1, "unit": "su bardağı"},
+        "muz": {"amount": 1, "unit": "adet"},
+        "taze çilek": {"amount": 4, "unit": "adet"},
+        "bal": {"amount": 1, "unit": "tatlı kaşığı"},
+        "chia tohumu": {"amount": 1, "unit": "tatlı kaşığı"},
+        "tarçın": {"amount": 0.5, "unit": "tatlı kaşığı"}
+      },
+      "steps": [
+        {"description": "Yulaf ezmesi ve sütü sos tenceresine alın. Orta ateşte karıştırarak yulaflar sütü çekene kadar pişirin.", "actionType": "boil", "durationInSeconds": 180},
+        {"description": "Tarçını ve ezilmiş yarım muzu ilave edip karıştırın.", "actionType": "mix"},
+        {"description": "Pişen yulafı servis kasesine aktarın.", "actionType": "pour"},
+        {"description": "Üzerini dilimlenmiş muz, doğranmış çilekler ve chia tohumu ile süsleyin.", "actionType": "arrange"},
+        {"description": "Balı gezdirip sıcak veya ılık servis yapın.", "actionType": "pour"}
+      ],
+      "tips": [
+        "Geceden sütün içine koyup dolapta bekletirseniz pişirmeden de hazırlayabilirsiniz (overnight oats).",
+        "Bir çimdik tuz yulafın ve meyvelerin doğal şeker tadını ortaya çıkarır.",
+        "Fıstık ezmesi veya kırılmış ceviz ekleyerek protein değerini artırabilirsiniz."
+      ]
+    },
+    {
+      "id": "avokadolu-tost",
+      "name": "Avokadolu Tost",
+      "baseServings": 2,
+      "rating": 4.6,
+      "type": "Ana Yemek",
+      "mealType": "Kahvaltılık",
+      "category": "Sağlıklı Kahvaltı",
+      "difficulty": "Kolay",
+      "prepTimeMinutes": 10,
+      "healthLabels": ["Yüksek Protein", "Diyet"],
+      "imageUrl": "https://images.unsplash.com/photo-1541519227354-08fa5d50c44d?auto=format&fit=crop&w=800&q=80",
+      "ingredients": {
+        "ekşi mayalı ekmek": {"amount": 2, "unit": "dilim"},
+        "avokado": {"amount": 1, "unit": "adet"},
+        "yumurta": {"amount": 2, "unit": "adet"},
+        "cherry domates": {"amount": 4, "unit": "adet"},
+        "limon suyu": {"amount": 1, "unit": "tatlı kaşığı"},
+        "zeytinyağı": {"amount": 1, "unit": "tatlı kaşığı"},
+        "tuz": {"amount": 0.5, "unit": "tatlı kaşığı"},
+        "pul biber": {"amount": 0.5, "unit": "tatlı kaşığı"},
+        "susam": {"amount": 1, "unit": "tatlı kaşığı"}
+      },
+      "steps": [
+        {"description": "Ekmek dilimlerini tost makinesinde veya kuru tavada iki tarafı altın rengi olana kadar kızartın.", "actionType": "fry", "durationInSeconds": 120},
+        {"description": "Avokadoyu ikiye kesip çekirdeğini çıkarın. Çatalla ezin, limon suyu ve tuz ekleyip karıştırın.", "actionType": "mix"},
+        {"description": "Yumurtaları kaynar sirkeli suda 3 dakika poşe edin veya tavada yağda pişirin.", "actionType": "fry", "durationInSeconds": 180},
+        {"description": "Kızarmış ekmeklerin üzerine avokado karışımını yayın. Poşe yumurtayı yerleştirin.", "actionType": "arrange"},
+        {"description": "İkiye kesilmiş cherry domatesleri, pul biber, susam ve zeytinyağı ile süsleyerek servis yapın.", "actionType": "sprinkle"}
+      ],
+      "tips": [
+        "Avokadonun kararmasını önlemek için limon suyunu hemen ekleyin, limonun asidi okside olmayı önler.",
+        "Ekşi mayalı ekmek avokado ile en iyi uyumu sağlar, beyaz ekmek kullanmamaya çalışın.",
+        "Yumurtanın sarısını kıstığınızda akıyorsa mükemmel pişmiş demektir, tam pişmiş yumurta bu tarife uymaz."
+      ]
+    },
+    {
+      "id": "peynirli-borek",
+      "name": "Tepsi Böreği",
+      "baseServings": 8,
+      "rating": 4.8,
+      "type": "Ana Yemek",
+      "mealType": "Kahvaltılık",
+      "category": "Hamur İşi",
+      "difficulty": "Orta",
+      "prepTimeMinutes": 50,
+      "healthLabels": [],
+      "imageUrl": "https://images.unsplash.com/photo-1600352712536-1fee1d05e927?auto=format&fit=crop&w=800&q=80",
+      "ingredients": {
+        "yufka": {"amount": 5, "unit": "adet"},
+        "beyaz peynir": {"amount": 300, "unit": "gram"},
+        "yumurta": {"amount": 3, "unit": "adet"},
+        "süt": {"amount": 0.5, "unit": "su bardağı"},
+        "sıvı yağ": {"amount": 0.5, "unit": "su bardağı"},
+        "maydanoz": {"amount": 0.5, "unit": "demet"},
+        "tereyağı": {"amount": 50, "unit": "gram"}
+      },
+      "steps": [
+        {"description": "Peyniri çatalla ezin. 1 yumurta ve ince doğranmış maydanozu ekleyip iç harç hazırlayın.", "actionType": "mix"},
+        {"description": "2 yumurta, süt ve sıvı yağı çırparak ıslak karışımı hazırlayın.", "actionType": "whisk"},
+        {"description": "Tepsiye tereyağı sürün. İlk yufkayı sererek ıslak karışımdan gezdirin.", "actionType": "oil"},
+        {"description": "2 yufka daha sererek aralarına ıslak karışım sürün. Peynirli harcı yayın. Kalan yufkaları aynı şekilde serin.", "actionType": "arrange"},
+        {"description": "Kalan ıslak karışımı üzerine dökün. Dilimleyin. 180 derece fırında üzeri kızarana kadar 35-40 dakika pişirin.", "actionType": "bake", "durationInSeconds": 2400}
+      ],
+      "tips": [
+        "Yufkaları sererken kuru kalmamasına dikkat edin, her yufkaya mutlaka ıslak karışım sürün.",
+        "Fırına vermeden önce dilimlemek hem kolay kesmenizi sağlar hem de dilimlerin ayrı ayrı kızarmasını sağlar.",
+        "Eritilmiş tereyağını fırından çıkınca üzerine gezdirmek böreğin daha parlak ve lezzetli olmasını sağlar."
+      ]
+    },
+    {
+      "id": "pogaca",
+      "name": "Peynirli Poğaça",
+      "baseServings": 15,
+      "rating": 4.7,
+      "type": "Ana Yemek",
+      "mealType": "Kahvaltılık",
+      "category": "Hamur İşi",
+      "difficulty": "Orta",
+      "prepTimeMinutes": 50,
+      "healthLabels": [],
+      "imageUrl": "https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=800&q=80",
+      "ingredients": {
+        "un": {"amount": 4, "unit": "su bardağı"},
+        "yoğurt": {"amount": 1, "unit": "su bardağı"},
+        "sıvı yağ": {"amount": 0.5, "unit": "su bardağı"},
+        "tereyağı": {"amount": 100, "unit": "gram"},
+        "yaş maya": {"amount": 0.5, "unit": "paket"},
+        "toz şeker": {"amount": 1, "unit": "tatlı kaşığı"},
+        "tuz": {"amount": 1, "unit": "tatlı kaşığı"},
+        "beyaz peynir": {"amount": 200, "unit": "gram"},
+        "yumurta sarısı": {"amount": 1, "unit": "adet"},
+        "çörek otu": {"amount": 1, "unit": "yemek kaşığı"}
+      },
+      "steps": [
+        {"description": "Mayayı ılık su ve şekerle karıştırıp 10 dakika aktifleşmesini bekleyin.", "actionType": "rest", "durationInSeconds": 600},
+        {"description": "Un, yoğurt, eritilmiş tereyağı, sıvı yağ, tuz ve mayayı karıştırarak yumuşak hamur yoğurun. 30 dakika mayalanmaya bırakın.", "actionType": "mix", "durationInSeconds": 300},
+        {"description": "Ezilmiş beyaz peynirden iç harç hazırlayın.", "actionType": "mix"},
+        {"description": "Hamurdan ceviz büyüklüğünde bezeler koparıp yassılaştırın. Ortasına peynir koyup kapatıp yuvarlayın. Tepsiye dizin.", "actionType": "arrange"},
+        {"description": "Üzerlerine yumurta sarısı sürüp çörek otu serpin. 180 derece fırında 25 dakika pişirin.", "actionType": "bake", "durationInSeconds": 1500}
+      ],
+      "tips": [
+        "Maya çok sıcak suyla öldürülebilir, ılık su kullanın. Parmağınızı soktuğunuzda sıcak hissetmeyecek kadar ılık olmalı.",
+        "Hamuru fazla yoğurmayın, yumuşak ve ele yapışmayan kıvama gelince bırakın. Fazla yoğurmak poğaçayı sertleştirir.",
+        "Poğaçaları tepsiye dizerken aralarında en az 3 cm boşluk bırakın, mayalanınca genişleyeceklerdir."
+      ]
+    }
+  ]
+}

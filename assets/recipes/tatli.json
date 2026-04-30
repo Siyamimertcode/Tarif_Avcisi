@@ -1,0 +1,287 @@
+{
+  "category": "Tatlı",
+  "recipes": [
+    {
+      "id": "cikolatali-sufle",
+      "name": "Çikolatalı Sufle",
+      "baseServings": 2,
+      "rating": 4.9,
+      "type": "Tatlı",
+      "mealType": "Ara Öğün",
+      "category": "Çikolatalı Tatlılar",
+      "difficulty": "Orta",
+      "prepTimeMinutes": 25,
+      "healthLabels": [],
+      "imageUrl": "https://images.unsplash.com/photo-1624353365286-3f8d62daad51?auto=format&fit=crop&w=800&q=80",
+      "ingredients": {
+        "bitter çikolata": {"amount": 120, "unit": "gram"},
+        "tereyağı": {"amount": 50, "unit": "gram"},
+        "yumurta": {"amount": 3, "unit": "adet"},
+        "toz şeker": {"amount": 3, "unit": "yemek kaşığı"},
+        "un": {"amount": 2.5, "unit": "yemek kaşığı"},
+        "tuz": {"amount": 0.25, "unit": "tatlı kaşığı"},
+        "pudra şekeri": {"amount": 1, "unit": "yemek kaşığı"}
+      },
+      "steps": [
+        {"description": "Fırını önceden 200 dereceye ısıtın. Sufle kaplarının içini tereyağı ile yağlayıp hafifçe kakao veya un serpin.", "actionType": "oil"},
+        {"description": "Bitter çikolata ve tereyağını cam bir kaseye alın, kaynayan suyun üzerine oturtarak benmari usulü tamamen eritin.", "actionType": "melt", "durationInSeconds": 300},
+        {"description": "Ayrı bir kapta yumurtaları ve toz şekeri krema kıvamına gelip rengi açılana kadar mikserle çırpın.", "actionType": "whisk", "durationInSeconds": 180},
+        {"description": "Erimiş çikolata karışımını yumurtalı karışıma yavaşça ekleyerek spatula ile alttan üste doğru nazikçe karıştırın.", "actionType": "mix"},
+        {"description": "Elenmiş unu ve tuzu ilave edip hamuru söndürmeden pürüzsüz olana kadar karıştırın.", "actionType": "mix"},
+        {"description": "Hamuru sufle kaplarına paylaştırın. Önceden ısıtılmış fırında tam 11 dakika pişirin. Pudra şekeri serpip bekletmeden servis yapın.", "actionType": "bake", "durationInSeconds": 660}
+      ],
+      "tips": [
+        "Yumurta ve şekeri ne kadar iyi çırparsanız sufleniz fırında o kadar güzel kabaracaktır.",
+        "Suflenin içinin akışkan kalmasını istiyorsanız fırın süresini kesinlikle geçirmeyin, ortası hafif sallanmalıdır.",
+        "Sufle kaplarını yağladıktan sonra kakao serpmek pişerken kenarlara tutunup daha eşit kabarmasını sağlar."
+      ]
+    },
+    {
+      "id": "sutlac",
+      "name": "Fırın Sütlaç",
+      "baseServings": 6,
+      "rating": 4.8,
+      "type": "Tatlı",
+      "mealType": "Ara Öğün",
+      "category": "Sütlü Tatlılar",
+      "difficulty": "Orta",
+      "prepTimeMinutes": 50,
+      "healthLabels": [],
+      "imageUrl": "https://images.unsplash.com/photo-1615478503562-ec2d8aa0e24e?auto=format&fit=crop&w=800&q=80",
+      "ingredients": {
+        "pirinç": {"amount": 0.5, "unit": "su bardağı"},
+        "su": {"amount": 1, "unit": "su bardağı"},
+        "süt": {"amount": 1, "unit": "litre"},
+        "toz şeker": {"amount": 1, "unit": "su bardağı"},
+        "pirinç unu": {"amount": 2, "unit": "yemek kaşığı"},
+        "vanilya": {"amount": 1, "unit": "paket"}
+      },
+      "steps": [
+        {"description": "Pirinci yıkayıp 1 su bardağı su ile tencereye alın. Pirinçler yumuşayana ve suyunu çekene kadar haşlayın.", "actionType": "boil", "durationInSeconds": 900},
+        {"description": "Sütü ekleyin, kısık ateşte sürekli karıştırarak kaynamasını bekleyin.", "actionType": "boil", "durationInSeconds": 600},
+        {"description": "Pirinç ununu az sütte eritip tencereye ekleyin. Şekeri de ilave edip koyulaşana kadar pişirin.", "actionType": "mix", "durationInSeconds": 600},
+        {"description": "Vanilya ekleyip ocaktan alın. Fırın güveçlerine paylaştırın.", "actionType": "pour"},
+        {"description": "Önceden ısıtılmış 200 derece fırında üzeri kızarana kadar yaklaşık 15-20 dakika pişirin. Soğutup buzdolabında dinlendirin.", "actionType": "bake", "durationInSeconds": 1200}
+      ],
+      "tips": [
+        "Pirinci iyice haşlamak sütlacın kıvamını belirler, pirinç sert kalırsa sütlaç pütürlü olur.",
+        "Karıştırırken tahta kaşık kullanın ve sürekli karıştırın, dibinin tutmaması için kısık ateş şarttır.",
+        "Sütlacı en az 4 saat buzdolabında dinlendirin, soğudukça kıvam alır ve lezzeti oturur."
+      ]
+    },
+    {
+      "id": "revani",
+      "name": "Şerbetli Revani",
+      "baseServings": 12,
+      "rating": 4.6,
+      "type": "Tatlı",
+      "mealType": "Ara Öğün",
+      "category": "Şerbetli Tatlılar",
+      "difficulty": "Orta",
+      "prepTimeMinutes": 50,
+      "healthLabels": [],
+      "imageUrl": "https://images.unsplash.com/photo-1571115177098-24ec42ed204d?auto=format&fit=crop&w=800&q=80",
+      "ingredients": {
+        "yumurta": {"amount": 3, "unit": "adet"},
+        "toz şeker": {"amount": 1, "unit": "su bardağı"},
+        "un": {"amount": 1, "unit": "su bardağı"},
+        "irmik": {"amount": 1, "unit": "su bardağı"},
+        "yoğurt": {"amount": 1, "unit": "su bardağı"},
+        "sıvı yağ": {"amount": 0.5, "unit": "su bardağı"},
+        "kabartma tozu": {"amount": 1, "unit": "paket"},
+        "limon kabuğu rendesi": {"amount": 1, "unit": "tatlı kaşığı"},
+        "şerbet suyu": {"amount": 2, "unit": "su bardağı"},
+        "şerbet şekeri": {"amount": 2, "unit": "su bardağı"},
+        "limon suyu": {"amount": 1, "unit": "yemek kaşığı"}
+      },
+      "steps": [
+        {"description": "Önce şerbeti hazırlayın: Şeker ve suyu kaynatın, limon suyunu ekleyip 5 dakika daha kaynatıp soğumaya bırakın.", "actionType": "boil", "durationInSeconds": 600},
+        {"description": "Yumurta ve şekeri beyazlaşıp kabarana kadar çırpın.", "actionType": "whisk", "durationInSeconds": 180},
+        {"description": "Yoğurt ve sıvı yağı ekleyip karıştırın. Un, irmik, kabartma tozu ve limon rendesi ekleyip pürüzsüz hamur yapın.", "actionType": "mix"},
+        {"description": "Yağlanmış fırın tepsisine dökün. Önceden ısıtılmış 180 derece fırında üzeri kızarana kadar 30-35 dakika pişirin.", "actionType": "bake", "durationInSeconds": 2100},
+        {"description": "Sıcak revani üzerine soğuk şerbeti yavaş yavaş gezdirin. Şerbeti iyice çekmesini bekleyin.", "actionType": "pour"}
+      ],
+      "tips": [
+        "Şerbetli tatlılarda altın kural: Biri sıcak biri soğuk olmalıdır. Sıcak tatlıya soğuk şerbet dökün.",
+        "İrmik tatlıya harika bir doku katar ama fazla konursa kum gibi bir his verir, ölçüye dikkat edin.",
+        "Şerbeti döktükten sonra en az 2 saat dinlendirin, böylece şerbet tatlının her yerine eşit dağılır."
+      ]
+    },
+    {
+      "id": "kazandibi",
+      "name": "Kazandibi",
+      "baseServings": 6,
+      "rating": 4.7,
+      "type": "Tatlı",
+      "mealType": "Ara Öğün",
+      "category": "Sütlü Tatlılar",
+      "difficulty": "Zor",
+      "prepTimeMinutes": 45,
+      "healthLabels": [],
+      "imageUrl": "https://images.unsplash.com/photo-1625869935137-7a498ff27c45?auto=format&fit=crop&w=800&q=80",
+      "ingredients": {
+        "süt": {"amount": 1, "unit": "litre"},
+        "toz şeker": {"amount": 1, "unit": "su bardağı"},
+        "nişasta": {"amount": 4, "unit": "yemek kaşığı"},
+        "un": {"amount": 2, "unit": "yemek kaşığı"},
+        "tereyağı": {"amount": 30, "unit": "gram"},
+        "vanilya": {"amount": 1, "unit": "paket"},
+        "toz şeker (karamelize)": {"amount": 3, "unit": "yemek kaşığı"}
+      },
+      "steps": [
+        {"description": "Nişasta ve unu 1 su bardağı soğuk sütte iyice çözün, topak kalmamasına dikkat edin.", "actionType": "mix"},
+        {"description": "Kalan sütü ve şekeri tencereye alıp kaynamaya başlayınca kısık ateşe alın.", "actionType": "boil", "durationInSeconds": 300},
+        {"description": "Nişastalı karışımı kaynar süte azar azar ekleyerek sürekli karıştırın. Koyulaşana kadar pişirin.", "actionType": "mix", "durationInSeconds": 600},
+        {"description": "Vanilya ve tereyağını ekleyip karıştırın. Ocaktan alın.", "actionType": "mix"},
+        {"description": "Kalın tabanlı bir tavaya 3 yemek kaşığı toz şeker serpin. Muhallebiyi dökün. Kısık ateşte altı kızarana kadar pişirin.", "actionType": "fry", "durationInSeconds": 600},
+        {"description": "Soğuyunca rulo şeklinde sarıp porsiyonlayarak servis yapın. Üzerine tarçın serpebilirsiniz.", "actionType": "arrange"}
+      ],
+      "tips": [
+        "Altını yakmak ile kızartmak arasında ince bir çizgi var. Ateş çok kısık olmalı ve sabırla beklemelisiniz.",
+        "Nişastayı mutlaka soğuk sütte eritin, sıcak süte direkt eklerseniz topak topak olur.",
+        "Muhallebi yeterince koyu olmalı, aksi halde rulo yapamazsınız. Spatula ile çizgi çektiğinizde iz kalmalıdır."
+      ]
+    },
+    {
+      "id": "trilece",
+      "name": "Trileçe",
+      "baseServings": 12,
+      "rating": 4.9,
+      "type": "Tatlı",
+      "mealType": "Ara Öğün",
+      "category": "Sütlü Tatlılar",
+      "difficulty": "Orta",
+      "prepTimeMinutes": 50,
+      "healthLabels": [],
+      "imageUrl": "https://images.unsplash.com/photo-1563805042-7684c019e1cb?auto=format&fit=crop&w=800&q=80",
+      "ingredients": {
+        "yumurta": {"amount": 4, "unit": "adet"},
+        "toz şeker": {"amount": 1, "unit": "su bardağı"},
+        "un": {"amount": 1, "unit": "su bardağı"},
+        "kabartma tozu": {"amount": 1, "unit": "paket"},
+        "süt": {"amount": 1, "unit": "su bardağı"},
+        "krema": {"amount": 1, "unit": "su bardağı"},
+        "yoğunlaştırılmış süt": {"amount": 1, "unit": "kutu"},
+        "karamel şekeri": {"amount": 0.5, "unit": "su bardağı"}
+      },
+      "steps": [
+        {"description": "Yumurta ve şekeri beyazlaşıp kabarana kadar 8-10 dakika mikserle çırpın.", "actionType": "whisk", "durationInSeconds": 600},
+        {"description": "Un ve kabartma tozunu eleyerek yavaşça spatula ile karıştırın. Hamuru fırın tepsisine dökün.", "actionType": "mix"},
+        {"description": "180 derece fırında 25-30 dakika pişirin. Keki fırından çıkarıp hafif soğutun.", "actionType": "bake", "durationInSeconds": 1800},
+        {"description": "Süt, krema ve yoğunlaştırılmış sütü karıştırıp sıcak kekin üzerine yavaşça dökün. Buzdolabında 4 saat bekletin.", "actionType": "pour"},
+        {"description": "Şekeri tavada karamelize edip üzerine gezdirin. Soğuyunca dilimleyerek servis yapın.", "actionType": "fry", "durationInSeconds": 300}
+      ],
+      "tips": [
+        "Kekin süt karışımını iyi emmesi için çatalla üzerini delik deşik yapabilirsiniz.",
+        "Karamel yaparken şekere su eklemeyin ve karıştırmayın, sadece tavayı sallayın. Karıştırırsanız kristalleşir.",
+        "En az 4 saat buzdolabında bekletmek şarttır, acele ederseniz kek yeterince ıslanmaz."
+      ]
+    },
+    {
+      "id": "brownie",
+      "name": "Çikolatalı Brownie",
+      "baseServings": 12,
+      "rating": 4.8,
+      "type": "Tatlı",
+      "mealType": "Ara Öğün",
+      "category": "Çikolatalı Tatlılar",
+      "difficulty": "Kolay",
+      "prepTimeMinutes": 35,
+      "healthLabels": [],
+      "imageUrl": "https://images.unsplash.com/photo-1606313564200-e75d5e30476c?auto=format&fit=crop&w=800&q=80",
+      "ingredients": {
+        "bitter çikolata": {"amount": 200, "unit": "gram"},
+        "tereyağı": {"amount": 150, "unit": "gram"},
+        "toz şeker": {"amount": 1, "unit": "su bardağı"},
+        "yumurta": {"amount": 3, "unit": "adet"},
+        "un": {"amount": 0.75, "unit": "su bardağı"},
+        "kakao": {"amount": 2, "unit": "yemek kaşığı"},
+        "ceviz içi": {"amount": 0.5, "unit": "su bardağı"},
+        "vanilya": {"amount": 1, "unit": "paket"},
+        "tuz": {"amount": 0.25, "unit": "tatlı kaşığı"}
+      },
+      "steps": [
+        {"description": "Çikolata ve tereyağını benmari usulü veya kısık ateşte eritin. Karıştırıp soğumaya bırakın.", "actionType": "melt", "durationInSeconds": 300},
+        {"description": "Ayrı bir kasede yumurta, şeker ve vanilya ekleyip köpürene kadar çırpın.", "actionType": "whisk", "durationInSeconds": 120},
+        {"description": "Ilıyan çikolata karışımını yumurtalı karışıma ekleyip karıştırın. Un, kakao ve tuzu eleyerek ekleyin.", "actionType": "mix"},
+        {"description": "Kırılmış cevizleri katıp yağlanmış fırın tepsisine dökün.", "actionType": "pour"},
+        {"description": "Önceden ısıtılmış 170 derece fırında 22-25 dakika pişirin. Ortası biraz nemli kalmalıdır.", "actionType": "bake", "durationInSeconds": 1500}
+      ],
+      "tips": [
+        "Brownie'nin sırrı fazla pişirmemektir. Kürdan hafif nemli çıkıyorsa çıkarın, soğuyunca sertleşecektir.",
+        "Çikolatanın kalitesi brownie'nin tadını doğrudan etkiler, en az %60 kakao içeren bitter çikolata kullanın.",
+        "Hamuru çok fazla çırpmayın, fazla çırpmak brownie'yi kek kıvamına getirir, yoğun ve nemli kalmasını engeller."
+      ]
+    },
+    {
+      "id": "muzlu-puding",
+      "name": "Muzlu Puding",
+      "baseServings": 4,
+      "rating": 4.5,
+      "type": "Tatlı",
+      "mealType": "Ara Öğün",
+      "category": "Sütlü Tatlılar",
+      "difficulty": "Kolay",
+      "prepTimeMinutes": 20,
+      "healthLabels": [],
+      "imageUrl": "https://images.unsplash.com/photo-1488477181946-6428a0291777?auto=format&fit=crop&w=800&q=80",
+      "ingredients": {
+        "süt": {"amount": 3, "unit": "su bardağı"},
+        "toz şeker": {"amount": 4, "unit": "yemek kaşığı"},
+        "nişasta": {"amount": 3, "unit": "yemek kaşığı"},
+        "muz": {"amount": 2, "unit": "adet"},
+        "vanilya": {"amount": 1, "unit": "paket"},
+        "bitter çikolata": {"amount": 50, "unit": "gram"}
+      },
+      "steps": [
+        {"description": "Nişasta ve şekeri 1 su bardağı soğuk sütte iyice çözün.", "actionType": "mix"},
+        {"description": "Kalan sütü tencereye alıp kaynama noktasına getirin.", "actionType": "boil", "durationInSeconds": 240},
+        {"description": "Nişastalı karışımı kaynar süte azar azar ekleyerek sürekli çırpın. Koyulaşana kadar pişirin.", "actionType": "whisk", "durationInSeconds": 300},
+        {"description": "Vanilya ekleyip ocaktan alın. Servis kaplarına yarısını dökün, dilimlenmiş muz dizin, kalanını dökün.", "actionType": "pour"},
+        {"description": "Çikolatayı rendeleyin veya eritip üzerine gezdirin. Buzdolabında en az 2 saat soğutun.", "actionType": "sprinkle"}
+      ],
+      "tips": [
+        "Nişastayı mutlaka soğuk sütte eritin, sıcak sütte topaklanır ve çözülmez.",
+        "Muzları pudingi dökerken dilimleyin, önceden doğrarsanız kararır ve görünüm bozulur.",
+        "Pudingin üzerini streç film ile kaplayarak soğutursanız üstünde deri oluşmaz."
+      ]
+    },
+    {
+      "id": "profiterol",
+      "name": "Profiterol",
+      "baseServings": 8,
+      "rating": 4.9,
+      "type": "Tatlı",
+      "mealType": "Ara Öğün",
+      "category": "Çikolatalı Tatlılar",
+      "difficulty": "Zor",
+      "prepTimeMinutes": 60,
+      "healthLabels": [],
+      "imageUrl": "https://images.unsplash.com/photo-1509365465985-25d11c17e812?auto=format&fit=crop&w=800&q=80",
+      "ingredients": {
+        "su": {"amount": 1, "unit": "su bardağı"},
+        "tereyağı": {"amount": 100, "unit": "gram"},
+        "un": {"amount": 1, "unit": "su bardağı"},
+        "yumurta": {"amount": 4, "unit": "adet"},
+        "tuz": {"amount": 0.25, "unit": "tatlı kaşığı"},
+        "bitter çikolata (sos)": {"amount": 200, "unit": "gram"},
+        "süt (sos)": {"amount": 0.5, "unit": "su bardağı"},
+        "krema (sos)": {"amount": 0.5, "unit": "su bardağı"},
+        "dondurma": {"amount": 400, "unit": "gram"}
+      },
+      "steps": [
+        {"description": "Tencereye su, tereyağı ve tuzu alıp kaynatın. Kaynayınca ateşi kısıp unu bir defada ekleyin ve tahta kaşıkla hızla karıştırın.", "actionType": "mix", "durationInSeconds": 180},
+        {"description": "Hamur tencereden ayrılıp topak haline gelince ocaktan alın. 5 dakika soğumaya bırakın.", "actionType": "rest", "durationInSeconds": 300},
+        {"description": "Yumurtaları birer birer ekleyerek her birini hamura iyice yedirin. Parlak ve kaygan bir hamur elde edin.", "actionType": "mix", "durationInSeconds": 240},
+        {"description": "Hamuru sıkma torbası veya kaşıkla yağlı kağıt serili tepsiye ceviz büyüklüğünde beze halinde sıkın.", "actionType": "arrange"},
+        {"description": "200 derece fırında 25-30 dakika pişirin. Fırın kapağını açmayın. Soğuyunca ortasını kesip dondurma doldurun.", "actionType": "bake", "durationInSeconds": 1800},
+        {"description": "Çikolata sosunu hazırlayın: Çikolatayı süt ve krema ile benmari usulü eritin. Profiterollerin üzerine dökün.", "actionType": "melt", "durationInSeconds": 180}
+      ],
+      "tips": [
+        "Fırın kapağını pişerken kesinlikle açmayın, bezelerin sönerek çökmesine neden olur.",
+        "Yumurtaları eklerken hamurun çok sıcak olmamasına dikkat edin, yoksa yumurta pişer ve hamur bozulur.",
+        "Bezelerin içi boş ve kurutulmuş olmalıdır, nemli kalırsa yumuşak kalır ve çikolata sosunu tutmaz."
+      ]
+    }
+  ]
+}
